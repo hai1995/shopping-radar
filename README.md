@@ -41,6 +41,7 @@ GitHub Pages 静态页面
 │   └── history.json             # 已推送过的 id 记录（用于标记「新发现」）
 ├── scripts/scan.py              # Python 3.11 抓取、过滤、生成脚本
 ├── config.json                  # RSS 源与过滤词配置
+├── favicon.ico                  # 站点小图标
 ├── index.html                   # 静态页面
 └── requirements.txt
 ```
@@ -130,11 +131,12 @@ python3 scripts/scan.py
 | 字段 | 作用 | 调整建议 |
 | --- | --- | --- |
 | `max_price_yuan` | 到手价上限，默认 `9.9` | 想更严格就改小（如 `5`）；想放宽就改大 |
+| `max_age_days` | 只保留最近多少天的线报，默认 `14` | 设为 `0` 可关闭时间过滤 |
 | `platform_words` | 平台词 | 增加「唯品会」「苏宁」等平台 |
 | `price_words` | 便宜信号词 | 增加「清仓」「补贴价」「1折」等 |
 | `category_words` | 实物品类词 | 增加「牙刷」「拖鞋」「垃圾袋」等 |
-| `exclude_words` | 排除词 | 增加「优惠券」「话费充值」等非实物词 |
-| `feeds` | RSS/Atom 源列表 | 默认使用「没得比」日用百货/家居家装分类 RSS，可换成你信任的公开线报源 |
+| `exclude_words` | 排除词 | 已包含「售罄」「过期」「已结束」，可继续补充非实物词 |
+| `feeds` | RSS/Atom 源列表 | 默认含「没得比」日用/家居分类，以及基于 SMZDM 搜索的拼多多 9.9/包邮/日用/1 元/垃圾袋/白菜关键词源 |
 | `max_items` | 页面最多展示条数，默认 200 | 数据太多时可调小 |
 | `sleep_seconds` | 源间休眠秒数，默认 0.8 | 保持不低于 0.8，避免打挂线报源 |
 | `request_timeout` | 单源请求超时秒数，默认 15 | 网络差可调大 |
@@ -195,6 +197,7 @@ python3 scripts/scan.py
 ## 五、常见问题
 
 - **抓取全部失败？** 默认使用「没得比」公开 RSS；如果对方限制访问或改版，请替换 `config.json` 中 `feeds` 的地址。脚本在所有源都失败时会保留上一次数据，页面不会突然清空。
+- **拼多多没有数据？** 拼多多源使用公共 RSSHub 镜像 `rsshub.woodland.cafe` 搜索什么值得买的关键词（如「拼多多 9.9」「拼多多 包邮」）。镜像不可用时可换成自建 RSSHub 的 `/smzdm/keyword/...` 路由，或调整 `feeds` 中的关键词。
 - **页面一直显示「暂无数据」？** 先到 Actions 页面确认扫描任务成功，再确认 `data/deals.json` 已提交到 `main`，最后检查 Pages 是否部署完成。
 - **没有收到推送？** 检查 `PUSH_WEBHOOK` Secret 名称是否正确、Webhook 是否有效；没有新条目时不会推送。
 

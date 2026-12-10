@@ -1,6 +1,7 @@
 {
   "max_price_yuan": 9.9,
   "max_items": 200,
+  "max_age_days": 14,
   "request_timeout": 15,
   "sleep_seconds": 0.8,
   "feeds": [
@@ -11,6 +12,30 @@
     {
       "name": "没得比 · 家居家装",
       "url": "https://www.meidebi.com/Rss/rss/type/cate/cateid/5.html"
+    },
+    {
+      "name": "拼多多 · 9.9 专区",
+      "url": "https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
+    },
+    {
+      "name": "拼多多 · 包邮",
+      "url": "https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
+    },
+    {
+      "name": "拼多多 · 日用",
+      "url": "https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
+    },
+    {
+      "name": "拼多多 · 1元",
+      "url": "https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
+    },
+    {
+      "name": "拼多多 · 垃圾袋",
+      "url": "https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
+    },
+    {
+      "name": "拼多多 · 白菜",
+      "url": "https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ],
   "platform_words": [
@@ -66,6 +91,9 @@
     "抽奖",
     "现金红包",
     "拉人头",
-    "邀请好友"
+    "邀请好友",
+    "售罄",
+    "过期",
+    "已结束"
   ]
 }

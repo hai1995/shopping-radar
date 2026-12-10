@@ -1,32 +1,9 @@
 {
-  "generated_at": "2026-12-10T14:50:35+08:00",
+  "generated_at": "2026-12-10T15:07:26+08:00",
   "count": 42,
-  "new_count": 42,
+  "new_count": 6,
   "max_price_yuan": 9.9,
   "deals": [
-    {
-      "id": "96ad4c014cc68528",
-      "title": "会员专享：立白 天然青柠洗洁精800g 【某宝】 【￥3.90】",
-      "url": "https://www.meidebi.com/m-6266370.html",
-      "description": "天猫精选此款目前活动售价10.91元，参与立减0.01元优惠活动，4元首礼金，我的淘宝-会员中心领5折秒杀券满6-3元，秒杀频道下单1件，实付低至3.9元。",
-      "source": "没得比 · 家居家装",
-      "platform": "淘宝",
-      "price": 3.9,
-      "price_text": "¥3.9",
-      "score": 10,
-      "tags": [
-        "0.01",
-        "1元",
-        "秒杀",
-        "淘宝",
-        "天猫",
-        "某宝",
-        "洗洁精"
-      ],
-      "published_at": "2026-11-19T05:06:38+08:00",
-      "published_ts": 1795035998,
-      "is_new": true
-    },
     {
       "id": "c8f93b97286271ca",
       "title": "洁净安心随意擦！启美 纯水湿厕纸80抽*3包 【某宝】 【￥7.78】",
@@ -47,7 +24,7 @@
       ],
       "published_at": "2026-12-04T23:14:38+08:00",
       "published_ts": 1796397278,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "74f375a5df4a8308",
@@ -69,7 +46,7 @@
       ],
       "published_at": "2026-12-07T01:20:55+08:00",
       "published_ts": 1796577655,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3d3bee8477db8612",
@@ -90,7 +67,7 @@
       ],
       "published_at": "2026-12-04T18:30:08+08:00",
       "published_ts": 1796380208,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3625d3c18a9b3520",
@@ -111,7 +88,7 @@
       ],
       "published_at": "2026-12-04T03:21:06+08:00",
       "published_ts": 1796325666,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "4118c834fd9e2fc8",
@@ -131,7 +108,7 @@
       ],
       "published_at": "2026-12-08T22:19:28+08:00",
       "published_ts": 1796739568,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "095625c2d8912696",
@@ -151,7 +128,7 @@
       ],
       "published_at": "2026-12-08T21:58:57+08:00",
       "published_ts": 1796738337,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2114aa4692aac051",
@@ -171,7 +148,7 @@
       ],
       "published_at": "2026-12-07T03:18:47+08:00",
       "published_ts": 1796584727,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "19d599eb79828878",
@@ -191,7 +168,7 @@
       ],
       "published_at": "2026-12-05T23:47:46+08:00",
       "published_ts": 1796485666,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "cfd02ae7c24ef7f3",
@@ -211,7 +188,7 @@
       ],
       "published_at": "2026-12-05T13:02:09+08:00",
       "published_ts": 1796446929,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "306459a92e441b16",
@@ -231,28 +208,7 @@
       ],
       "published_at": "2026-12-05T00:47:40+08:00",
       "published_ts": 1796402860,
-      "is_new": true
-    },
-    {
-      "id": "0288e28e5c31647a",
-      "title": "TAILI 太力 密封袋食品级保鲜袋小号 40只 【某宝】 【￥4.90】",
-      "url": "https://www.meidebi.com/m-6265437.html",
-      "description": "40只不到5块的白菜价又来了！冰箱冷冻专用收纳袋子，密封防漏，锁住新鲜！目前天猫商城太力官方旗舰店售价￥16.9，单品直降￥10，下拉详情点击“爆款补贴”进入下单可领￥2红包，实付史低￥4.9起包邮，小号40只此价，另有多规格可选，价格各有不同。",
-      "source": "没得比 · 家居家装",
-      "platform": "天猫",
-      "price": 4.9,
-      "price_text": "¥4.9",
-      "score": 6,
-      "tags": [
-        "白菜价",
-        "天猫",
-        "某宝",
-        "收纳",
-        "保鲜袋"
-      ],
-      "published_at": "2026-11-14T16:39:37+08:00",
-      "published_ts": 1794645577,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0d730715ef59a7ca",
@@ -272,7 +228,7 @@
       ],
       "published_at": "2026-12-10T07:52:30+08:00",
       "published_ts": 1796860350,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "8b8d0796ce7682c3",
@@ -291,7 +247,7 @@
       ],
       "published_at": "2026-12-07T05:48:08+08:00",
       "published_ts": 1796593688,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "94fdf97fe047b4ba",
@@ -310,7 +266,7 @@
       ],
       "published_at": "2026-12-07T01:13:35+08:00",
       "published_ts": 1796577215,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0d66f98dfddf132c",
@@ -329,7 +285,7 @@
       ],
       "published_at": "2026-12-06T21:48:27+08:00",
       "published_ts": 1796564907,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ad19b8bc31eaacc4",
@@ -348,6 +304,26 @@
       ],
       "published_at": "2026-12-06T18:54:31+08:00",
       "published_ts": 1796554471,
+      "is_new": false
+    },
+    {
+      "id": "51a730a3c1dc3043",
+      "title": "海氏海诺 一次性双头棉签家用挖耳掏耳朵化妆棉棒双圆头盒装棉花棒 - 1元",
+      "url": "https://www.smzdm.com/p/187171807/",
+      "description": "拼多多",
+      "source": "拼多多 · 1元",
+      "platform": "拼多多",
+      "price": 1.0,
+      "price_text": "¥1",
+      "score": 5,
+      "tags": [
+        "1元",
+        "拼多多",
+        "多多",
+        "一次性"
+      ],
+      "published_at": "2026-12-02T17:14:30+08:00",
+      "published_ts": 1796202870,
       "is_new": true
     },
     {
@@ -368,7 +344,7 @@
       ],
       "published_at": "2026-12-01T22:47:15+08:00",
       "published_ts": 1796136435,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3843460bf06ecb91",
@@ -388,47 +364,7 @@
       ],
       "published_at": "2026-11-29T19:41:32+08:00",
       "published_ts": 1795952492,
-      "is_new": true
-    },
-    {
-      "id": "f25dd9b98c75e0d5",
-      "title": "西武百货、沃尔玛定点供应商！玉沙 珊瑚绒毛毯 70*100cm*2条装 【某宝】 【￥7.90】",
-      "url": "https://www.meidebi.com/m-6265745.html",
-      "description": "天气变冷，小毛毯是时候重出江湖了！它家是迪士尼授权工厂，日本西武百货、米国沃尔玛定点供应商，婴幼儿适用A类标准，品质比三无厂家好很多。目前天猫商城玉沙家纺旗舰店 70*100cm*2条装售价￥19.9，领取￥12优惠券，实付￥7.9包邮，3款花色可选！另有其他规格可选，价格略有不同，办公室保暖、午后静坐小憩超实用。玉沙 珊瑚绒空调毯，双面法兰绒毯，正反都能盖，婴幼儿适用A类标准，细密均匀绒毛，柔软舒适，手感丰富细腻，亲肤不刺激，吸湿透气",
-      "source": "没得比 · 家居家装",
-      "platform": "天猫",
-      "price": 7.9,
-      "price_text": "¥7.9",
-      "score": 5,
-      "tags": [
-        "9.9",
-        "天猫",
-        "某宝",
-        "家居"
-      ],
-      "published_at": "2026-11-16T19:18:54+08:00",
-      "published_ts": 1794827934,
-      "is_new": true
-    },
-    {
-      "id": "51b904f3192cb12e",
-      "title": "PXO 挂脖热水袋 肩颈酸痛热敷 安全防漏 【某宝】 【￥8.64】",
-      "url": "https://www.meidebi.com/m-6265080.html",
-      "description": "天猫精选此商品售价69.8元，下单领取优惠劵，立减20元，淘宝加购去天猫app下单，实付到手最低8.64元。历史低价！ 领取优惠券",
-      "source": "没得比 · 家居家装",
-      "platform": "淘宝",
-      "price": 8.64,
-      "price_text": "¥8.64",
-      "score": 5,
-      "tags": [
-        "0元",
-        "淘宝",
-        "天猫",
-        "某宝"
-      ],
-      "published_at": "2026-11-12T19:16:54+08:00",
-      "published_ts": 1794482214,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "cb93c1cea541b44a",
@@ -447,7 +383,7 @@
       ],
       "published_at": "2026-12-10T22:20:47+08:00",
       "published_ts": 1796912447,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "73f2dc57c586c0f7",
@@ -466,7 +402,7 @@
       ],
       "published_at": "2026-12-09T22:20:59+08:00",
       "published_ts": 1796826059,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3bcd10ffdf391974",
@@ -485,7 +421,7 @@
       ],
       "published_at": "2026-12-09T17:22:43+08:00",
       "published_ts": 1796808163,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "737893bc98d9b356",
@@ -504,7 +440,7 @@
       ],
       "published_at": "2026-12-09T16:46:48+08:00",
       "published_ts": 1796806008,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ec6e723e4eb9228e",
@@ -523,7 +459,7 @@
       ],
       "published_at": "2026-12-08T22:36:03+08:00",
       "published_ts": 1796740563,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "225bee5e448a5f3a",
@@ -542,7 +478,7 @@
       ],
       "published_at": "2026-12-07T05:25:27+08:00",
       "published_ts": 1796592327,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c77062685a475f3e",
@@ -561,6 +497,44 @@
       ],
       "published_at": "2026-12-06T01:53:22+08:00",
       "published_ts": 1796493202,
+      "is_new": false
+    },
+    {
+      "id": "4bd8ddc2e2529e91",
+      "title": "飞傲 9.9限量活动 飞傲JF11有线耳机HIFI红透不带麦版入耳式 - 9.9元",
+      "url": "https://www.smzdm.com/p/187329892/",
+      "description": "拼多多",
+      "source": "拼多多 · 9.9 专区",
+      "platform": "拼多多",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 4,
+      "tags": [
+        "9.9",
+        "拼多多",
+        "多多"
+      ],
+      "published_at": "2026-12-05T17:16:54+08:00",
+      "published_ts": 1796462214,
+      "is_new": true
+    },
+    {
+      "id": "5dd498c201813a2e",
+      "title": "奥迪 天然新疆和田玉白菜白财招财手机链钥匙链 - 9.9元",
+      "url": "https://www.smzdm.com/p/187330901/",
+      "description": "拼多多",
+      "source": "拼多多 · 白菜",
+      "platform": "拼多多",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 4,
+      "tags": [
+        "9.9",
+        "拼多多",
+        "多多"
+      ],
+      "published_at": "2026-12-05T16:52:08+08:00",
+      "published_ts": 1796460728,
       "is_new": true
     },
     {
@@ -581,6 +555,25 @@
       ],
       "published_at": "2026-12-04T22:37:38+08:00",
       "published_ts": 1796395058,
+      "is_new": false
+    },
+    {
+      "id": "2d4850962da4d73c",
+      "title": "谭球球 天然新疆和田玉白菜白财招财手机链钥匙链 - 9.9元（需用券）",
+      "url": "https://www.smzdm.com/p/186833581/",
+      "description": "拼多多",
+      "source": "拼多多 · 白菜",
+      "platform": "拼多多",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 4,
+      "tags": [
+        "9.9",
+        "拼多多",
+        "多多"
+      ],
+      "published_at": "2026-11-26T21:49:16+08:00",
+      "published_ts": 1795700956,
       "is_new": true
     },
     {
@@ -600,7 +593,7 @@
       ],
       "published_at": "2026-12-10T18:54:01+08:00",
       "published_ts": 1796900041,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bdbcadced4efd79f",
@@ -618,7 +611,7 @@
       ],
       "published_at": "2026-12-10T03:29:58+08:00",
       "published_ts": 1796844598,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1fba4b53b621eaae",
@@ -637,7 +630,7 @@
       ],
       "published_at": "2026-12-10T01:02:55+08:00",
       "published_ts": 1796835775,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c56becaf2636e93d",
@@ -655,7 +648,7 @@
       ],
       "published_at": "2026-12-09T16:52:25+08:00",
       "published_ts": 1796806345,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "082cafa7499dca16",
@@ -673,7 +666,7 @@
       ],
       "published_at": "2026-12-09T00:43:10+08:00",
       "published_ts": 1796748190,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7c0448326d880280",
@@ -691,6 +684,25 @@
       ],
       "published_at": "2026-12-07T01:03:18+08:00",
       "published_ts": 1796576598,
+      "is_new": false
+    },
+    {
+      "id": "a366e1c2d44a27f6",
+      "title": "花王乐而雅零触感超薄透气好吸收量多日用卫生巾25cm32片姨妈巾 - 7.79元",
+      "url": "https://www.smzdm.com/p/187366525/",
+      "description": "拼多多",
+      "source": "拼多多 · 日用",
+      "platform": "拼多多",
+      "price": 7.79,
+      "price_text": "¥7.79",
+      "score": 3,
+      "tags": [
+        "拼多多",
+        "多多",
+        "日用"
+      ],
+      "published_at": "2026-12-06T11:03:32+08:00",
+      "published_ts": 1796526212,
       "is_new": true
     },
     {
@@ -709,7 +721,7 @@
       ],
       "published_at": "2026-12-06T06:06:06+08:00",
       "published_ts": 1796508366,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2940e789d47fd6b2",
@@ -727,7 +739,7 @@
       ],
       "published_at": "2026-12-05T00:42:50+08:00",
       "published_ts": 1796402570,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c780e2a475d89730",
@@ -745,7 +757,7 @@
       ],
       "published_at": "2026-12-04T21:25:13+08:00",
       "published_ts": 1796390713,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f2c5edb8143166e8",
@@ -763,6 +775,24 @@
       ],
       "published_at": "2026-12-04T17:29:51+08:00",
       "published_ts": 1796376591,
+      "is_new": false
+    },
+    {
+      "id": "681b3ab68caf0dd8",
+      "title": "可口可乐 雪碧0糖0脂肪柠檬味汽水500ml*5瓶零卡碳酸饮料汽水包邮 - 8.18元（多人团）",
+      "url": "https://www.smzdm.com/p/187577445/",
+      "description": "拼多多",
+      "source": "拼多多 · 包邮",
+      "platform": "拼多多",
+      "price": 8.18,
+      "price_text": "¥8.18",
+      "score": 2,
+      "tags": [
+        "拼多多",
+        "多多"
+      ],
+      "published_at": "2026-12-09T23:10:25+08:00",
+      "published_ts": 1796829025,
       "is_new": true
     },
     {
@@ -781,42 +811,7 @@
       ],
       "published_at": "2026-12-05T17:37:35+08:00",
       "published_ts": 1796463455,
-      "is_new": true
-    },
-    {
-      "id": "16f3b97327425567",
-      "title": "商超同款！象太郎 郎铁晾衣架 10个 【某宝】 【￥6.40】",
-      "url": "https://www.meidebi.com/m-6267251.html",
-      "description": "目前天猫商城象太郎旗舰店10只装售价￥12.9 ，下单2件可使用￥13优惠券，实付￥12.8包邮20只到手。 折6毛3/只入手低价！20年品牌，商超同款，铁质的，不是普通塑料的，拍2件到手20只，居家必备好物， 防滑+无痕设计，不担心鼓包，晾晒无痕。 领取13元优惠券",
-      "source": "没得比 · 家居家装",
-      "platform": "天猫",
-      "price": 6.4,
-      "price_text": "¥6.4",
-      "score": 2,
-      "tags": [
-        "天猫",
-        "某宝"
-      ],
-      "published_at": "2026-11-23T23:18:05+08:00",
-      "published_ts": 1795447085,
-      "is_new": true
-    },
-    {
-      "id": "9d2d108937d3fa53",
-      "title": "不到10块轻松搞定！八芽 小叶栀子花 含白裂纹金边陶瓷盆+紫砂托盘+苔藓铺好发货 【京东】 【￥9.18】",
-      "url": "https://www.meidebi.com/g-6266827.html",
-      "description": "小颗绿植还含陶瓷盆，不到10块轻松搞定！阳台、办公室都放上两盆，好看还能养眼清新空气~目前京东商城八芽园艺旗舰店售价￥13.3，领取满9元享6.9折优惠券，实付￥9.18包邮，赠白裂纹金边陶瓷盆+紫砂托盘+苔藓铺好发货。小叶栀子（拉丁学名：Gardenia jasminoides Ellis），别名为野栀子、黄栀子、栀子花、栀子等，是茜草科栀子属灌木植物。栀子花的花语是－－“永恒的爱与约定”。 领取满9元享6.9折优惠券",
-      "source": "没得比 · 家居家装",
-      "platform": "京东",
-      "price": 9.18,
-      "price_text": "¥9.18",
-      "score": 1,
-      "tags": [
-        "京东"
-      ],
-      "published_at": "2026-11-21T00:30:40+08:00",
-      "published_ts": 1795192240,
-      "is_new": true
+      "is_new": false
     }
   ]
 }

@@ -373,8 +373,15 @@ def build_deals(
     run_time: str,
 ) -> list[dict[str, Any]]:
     """过滤、去重、打分、排序，返回最终条目。"""
+    max_age_days = int(config.get("max_age_days", 0) or 0)
+    cutoff = datetime.now(TZ) - timedelta(days=max_age_days) if max_age_days > 0 else None
+
     best: dict[str, dict[str, Any]] = {}
     for raw in entries:
+        published = raw.get("published")
+        if cutoff is not None and published is not None and published < cutoff:
+            # 丢弃过旧线报，避免搜索类 RSS 返回几个月前的内容
+            continue
         deal = evaluate(raw, config)
         if not deal:
             continue
