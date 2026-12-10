@@ -49,6 +49,11 @@ USER_AGENT = (
 TAG_RE = re.compile(r"<[^>]+>")
 # 连续空白
 SPACE_RE = re.compile(r"\s+")
+# 标题中明确标注的成交价，如「【￥59.90】」「[¥9.9]」
+BRACKET_PRICE_RE = re.compile(r"[【\[（(]\s*[¥￥]\s*(\d+(?:\.\d+)?)\s*[】\]）)]")
+
+# 部分线报站会用「某宝 / 某猫」代称平台，展示时还原为常见名称
+PLATFORM_ALIASES = {"某宝": "淘宝", "某猫": "天猫", "某东": "京东", "某多": "拼多多"}
 
 # 价格解析规则：顺序不敏感，取全部命中值中的最小值
 PRICE_PATTERNS: list[tuple[re.Pattern[str], Any]] = [
@@ -224,6 +229,38 @@ def extract_price(text: str) -> float | None:
     return round(min(values), 2)
 
 
+def extract_deal_price(title: str, description: str) -> float | None:
+    """提取「到手价」。
+
+    线报网站的标题通常用「【￥59.90】」明确标注成交价，优先级最高；
+    其次解析标题中的价格；最后才回退到描述，避免把「1 元礼金」
+    「99.9%」这类描述里的数字误当成商品价格。
+    """
+    bracket_prices: list[float] = []
+    for match in BRACKET_PRICE_RE.finditer(title):
+        try:
+            bracket_prices.append(float(match.group(1)))
+        except (TypeError, ValueError):
+            continue
+    if bracket_prices:
+        return round(min(bracket_prices), 2)
+
+    title_price = extract_price(title)
+    if title_price is not None:
+        return title_price
+
+    description_brackets: list[float] = []
+    for match in BRACKET_PRICE_RE.finditer(description):
+        try:
+            description_brackets.append(float(match.group(1)))
+        except (TypeError, ValueError):
+            continue
+    if description_brackets:
+        return round(min(description_brackets), 2)
+
+    return extract_price(description)
+
+
 def make_id(title: str, url: str) -> str:
     """md5(title|url) 前 16 位，作为稳定去重 id。"""
     return hashlib.md5(f"{title}|{url}".encode("utf-8")).hexdigest()[:16]
@@ -257,7 +294,7 @@ def evaluate(raw: dict[str, Any], config: dict[str, Any]) -> dict[str, Any] | No
         return None
 
     # 2. 价格解析：解析价高于阈值直接丢弃（即使命中了便宜信号词）
-    price = extract_price(text)
+    price = extract_deal_price(title, description)
     if price is not None and price > max_price:
         return None
 
@@ -279,7 +316,7 @@ def evaluate(raw: dict[str, Any], config: dict[str, Any]) -> dict[str, Any] | No
     # 平台标签优先取最长命中词，避免「拼多多」被「多多」覆盖
     platform = ""
     for word in sorted(platform_hits, key=len, reverse=True):
-        platform = word
+        platform = PLATFORM_ALIASES.get(word, word)
         break
 
     tags: list[str] = []
@@ -460,6 +497,14 @@ def run_scan(config_path: Path, out_dir: Path) -> int:
     previous_ids = set(get_history_ids(history).keys())
 
     deals_path = out_dir / "deals.json"
+    previous_payload = load_json(deals_path, {})
+    if not all_entries and isinstance(previous_payload, dict) and previous_payload.get("deals"):
+        # 所有源都抓取失败时保留上次数据，避免页面突然变空
+        log(
+            "所有线报源均未返回内容，保留上一次的 "
+            f"{len(previous_payload['deals'])} 条数据，页面不会被清空"
+        )
+        return 0
 
     run_time = now_iso()
     all_deals = build_deals(all_entries, config, previous_ids, run_time)

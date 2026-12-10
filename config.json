@@ -5,16 +5,12 @@
   "sleep_seconds": 0.8,
   "feeds": [
     {
-      "name": "什么值得买 · 白菜党",
-      "url": "https://rsshub.app/smzdm/keyword/%E7%99%BD%E8%8F%9C"
+      "name": "没得比 · 日用百货",
+      "url": "https://www.meidebi.com/Rss/rss/type/cate/cateid/4.html"
     },
     {
-      "name": "什么值得买 · 9.9 元",
-      "url": "https://rsshub.app/smzdm/keyword/9.9"
-    },
-    {
-      "name": "什么值得买 · 优惠精选",
-      "url": "https://rsshub.app/smzdm/article/ranking"
+      "name": "没得比 · 家居家装",
+      "url": "https://www.meidebi.com/Rss/rss/type/cate/cateid/5.html"
     }
   ],
   "platform_words": [
@@ -25,7 +21,9 @@
     "京东",
     "淘宝",
     "天猫",
-    "淘特"
+    "淘特",
+    "某宝",
+    "某猫"
   ],
   "price_words": [
     "1分钱",
