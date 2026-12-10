@@ -1,7 +1,21 @@
 {
-  "generated_at": "",
+  "generated_at": "2026-12-10T14:18:52+08:00",
   "count": 0,
   "new_count": 0,
   "max_price_yuan": 9.9,
-  "deals": []
+  "deals": [],
+  "errors": [
+    {
+      "source": "什么值得买 · 白菜党",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.app/smzdm/keyword/%E7%99%BD%E8%8F%9C"
+    },
+    {
+      "source": "什么值得买 · 9.9 元",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.app/smzdm/keyword/9.9"
+    },
+    {
+      "source": "什么值得买 · 优惠精选",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.app/smzdm/article/ranking"
+    }
+  ]
 }
