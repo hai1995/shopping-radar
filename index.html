@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="购物捡漏雷达：聚合公开线报，帮你尽早发现 1 分钱、9.9 包邮的实用日用品。只做信息提醒，不代替下单。">
+  <meta name="theme-color" content="#080b12">
+  <title>购物捡漏雷达 · 便宜日用线报</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-ring"></span>
+          <span class="brand-dot"></span>
+        </span>
+        <div class="brand-text">
+          <h1>购物捡漏雷达</h1>
+          <p>聚合公开线报 · 只做发现与提醒 · 不代替下单</p>
+        </div>
+      </div>
+
+      <div class="stats" aria-label="数据统计">
+        <div class="stat">
+          <strong id="stat-total">--</strong>
+          <span>收录线报</span>
+        </div>
+        <div class="stat stat-new">
+          <strong id="stat-new">--</strong>
+          <span>新发现</span>
+        </div>
+        <div class="stat stat-time">
+          <strong id="stat-time">--</strong>
+          <span>生成时间</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="filters" aria-label="线报筛选">
+      <label class="field">
+        <span class="field-label">平台</span>
+        <span class="select-wrap">
+          <select id="filter-platform">
+            <option value="">全部平台</option>
+          </select>
+        </span>
+      </label>
+
+      <label class="field">
+        <span class="field-label">价格</span>
+        <span class="select-wrap">
+          <select id="filter-price">
+            <option value="">全部价格</option>
+            <option value="1">1 元内</option>
+            <option value="5">5 元内</option>
+            <option value="9.9">9.9 元内</option>
+          </select>
+        </span>
+      </label>
+
+      <label class="field field-search">
+        <span class="field-label">品类搜索</span>
+        <input id="filter-keyword" type="search" placeholder="如：纸巾、垃圾袋、洗衣液" autocomplete="off">
+      </label>
+
+      <label class="switch" for="filter-new">
+        <input id="filter-new" type="checkbox">
+        <span class="switch-track" aria-hidden="true"><span></span></span>
+        <span class="switch-label">只看新发现</span>
+      </label>
+
+      <button id="filter-reset" class="btn-reset" type="button">重置筛选</button>
+    </section>
+
+    <div class="result-bar">
+      <span id="result-count">正在加载线报…</span>
+      <span id="demo-note" class="demo-note" hidden></span>
+    </div>
+
+    <main id="deals" class="deals" aria-live="polite"></main>
+
+    <section id="empty" class="empty" hidden>
+      <div class="radar" aria-hidden="true">
+        <span class="radar-ring"></span>
+        <span class="radar-ring"></span>
+        <span class="radar-ring"></span>
+        <span class="radar-sweep"></span>
+        <span class="radar-dot"></span>
+      </div>
+      <h2 id="empty-title">雷达正在扫描</h2>
+      <p id="empty-text">还没有读取到线报数据，请稍后再试或手动触发一次 Actions。</p>
+      <button id="empty-action" class="btn-primary" type="button">重新加载</button>
+    </section>
+
+    <footer class="site-footer">
+      <p>
+        本工具仅聚合公开线报，<strong>不提供自动下单、自动领券、模拟登录或绕过风控</strong>的能力。
+        价格、库存与活动规则以平台页面为准，购买行为与风险请自行判断并完成。
+      </p>
+      <p class="footer-meta">数据由 GitHub Actions 定时生成 · 静态页面由 GitHub Pages 托管</p>
+    </footer>
+  </div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

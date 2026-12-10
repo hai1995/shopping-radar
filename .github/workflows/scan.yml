@@ -1,0 +1,57 @@
+name: 扫描线报
+
+# 默认 cron 为 */55，即每小时 :00 与 :55 触发；GitHub Actions 的 cron 最小粒度为 5 分钟。
+# 如需调整频率，修改下面的 cron 表达式即可（注意不要过于频繁，避免给线报源造成压力）。
+on:
+  schedule:
+    - cron: "*/55 * * * *"
+  workflow_dispatch: # 支持在 Actions 页面手动触发
+
+# 允许 workflow 把生成的数据提交回仓库
+permissions:
+  contents: write
+
+# 同一时间只跑一个扫描任务，避免并发推送冲突
+concurrency:
+  group: shopping-radar-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 检出 main 分支
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: 配置 Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: 安装依赖
+        run: pip install -r requirements.txt
+
+      - name: 抓取并筛选线报
+        env:
+          # 可选：Server酱 或 钉钉机器人 Webhook，在仓库 Secrets 中配置。
+          # 未配置时脚本会静默跳过推送；代码中不保存任何密钥。
+          PUSH_WEBHOOK: ${{ secrets.PUSH_WEBHOOK }}
+        run: python scripts/scan.py
+
+      - name: 提交生成的数据
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/deals.json data/history.json
+          if git diff --cached --quiet; then
+            echo "数据无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore: 更新线报数据（$(date -u '+%Y-%m-%d %H:%M UTC')）"
+          git pull --rebase origin main
+          git push origin HEAD:main
