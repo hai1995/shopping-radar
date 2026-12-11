@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T07:42:08+08:00",
-  "count": 37,
-  "new_count": 2,
+  "generated_at": "2026-12-11T21:03:26+08:00",
+  "count": 40,
+  "new_count": 3,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -24,28 +24,6 @@
       ],
       "published_at": "2026-12-11T00:20:35+08:00",
       "published_ts": 1796919635,
-      "is_new": true
-    },
-    {
-      "id": "c8f93b97286271ca",
-      "title": "洁净安心随意擦！启美 纯水湿厕纸80抽*3包 【某宝】 【￥7.78】",
-      "url": "https://www.meidebi.com/m-6269612.html",
-      "description": "目前80抽*3包天猫商城启美居家日用旗舰店售价￥19.9，领取￥10优惠券，浏览商品页面有概率天降9.3折限时折扣（不弹可先加购物车，多次进出商品页面或访问店铺首页试试），APP端详情页右上角点“...”-淘金币-足迹加抵-加购物车，淘金币可抵扣￥1.43，实付￥7.78包邮白菜价，保质期到27年9月，介意慎拍！ ￥2.59/包白菜价！专属十二生肖款，EDI超纯水配方，洁净安心随意擦，不连抽设计，节约用纸又环保，柔韧不掉屑，可冲马桶。 ",
-      "source": "没得比 · 日用百货",
-      "platform": "天猫",
-      "price": 7.78,
-      "price_text": "¥7.78",
-      "score": 9,
-      "tags": [
-        "9.9",
-        "白菜价",
-        "0元",
-        "天猫",
-        "某宝",
-        "日用"
-      ],
-      "published_at": "2026-12-04T23:14:38+08:00",
-      "published_ts": 1796397278,
       "is_new": false
     },
     {
@@ -71,27 +49,6 @@
       "is_new": false
     },
     {
-      "id": "3d3bee8477db8612",
-      "title": "淘金币可再抵1.2元！Texlabs 泰克斯乐 衣物家居除菌液 1.2L 【某宝】 【￥8.70】",
-      "url": "https://www.meidebi.com/m-6269555.html",
-      "description": "天猫泰克斯乐旗舰店活动价29.9元，领20元券，再用淘金币抵1.2元，实付8.7元包邮。1.2L瓶装，适合家里日常洗衣时按说明使用。 领取20元优惠券",
-      "source": "没得比 · 日用百货",
-      "platform": "天猫",
-      "price": 8.7,
-      "price_text": "¥8.7",
-      "score": 7,
-      "tags": [
-        "9.9",
-        "0元",
-        "天猫",
-        "某宝",
-        "家居"
-      ],
-      "published_at": "2026-12-04T18:30:08+08:00",
-      "published_ts": 1796380208,
-      "is_new": false
-    },
-    {
       "id": "fdee2e9f1ea2303b",
       "title": "10A级抗菌！三利 10A抗菌云朵糯曦吸水干发帽* 2条 【京东】 【￥4.95】",
       "url": "https://www.meidebi.com/g-6271051.html",
@@ -109,7 +66,7 @@
       ],
       "published_at": "2026-12-11T01:04:59+08:00",
       "published_ts": 1796922299,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "4118c834fd9e2fc8",
@@ -232,6 +189,26 @@
       "is_new": false
     },
     {
+      "id": "97aa49e10c137a2a",
+      "title": "太力 小号密封保鲜袋 40只 【某猫】 【￥4.90】",
+      "url": "https://www.meidebi.com/m-6271133.html",
+      "description": "天猫太力官方旗舰店选小号40只装，售价16.90元，单品直降10元。下滑商品详情页，点「爆款补贴」进入下单并领2元红包，实付4.90元包邮。其他规格价格以所选款为准。",
+      "source": "没得比 · 家居家装",
+      "platform": "天猫",
+      "price": 4.9,
+      "price_text": "¥4.9",
+      "score": 5,
+      "tags": [
+        "0元",
+        "天猫",
+        "某猫",
+        "保鲜袋"
+      ],
+      "published_at": "2026-12-11T17:09:24+08:00",
+      "published_ts": 1796980164,
+      "is_new": true
+    },
+    {
       "id": "0d730715ef59a7ca",
       "title": "洁云 纯水加厚湿巾 80抽×5包 【某猫】 【￥4.88】",
       "url": "https://www.meidebi.com/m-6270901.html",
@@ -325,6 +302,26 @@
       ],
       "published_at": "2026-12-06T18:54:31+08:00",
       "published_ts": 1796554471,
+      "is_new": false
+    },
+    {
+      "id": "51a730a3c1dc3043",
+      "title": "海氏海诺 一次性双头棉签家用挖耳掏耳朵化妆棉棒双圆头盒装棉花棒 - 1元",
+      "url": "https://www.smzdm.com/p/187171807/",
+      "description": "拼多多",
+      "source": "拼多多 · 1元",
+      "platform": "拼多多",
+      "price": 1.0,
+      "price_text": "¥1",
+      "score": 5,
+      "tags": [
+        "1元",
+        "拼多多",
+        "多多",
+        "一次性"
+      ],
+      "published_at": "2026-12-02T17:14:30+08:00",
+      "published_ts": 1796202870,
       "is_new": false
     },
     {
@@ -501,23 +498,41 @@
       "is_new": false
     },
     {
-      "id": "775b32fe380adc5f",
-      "title": "清洁+消毒+消炎三合一！Kingstar 金士达 碘伏一次性棉签 50支*2盒 【某宝】 【￥9.86】",
-      "url": "https://www.meidebi.com/m-6269590.html",
-      "description": "独立包装，自带碘伏，轻轻一折即可涂抹，快速消毒，家里备几支非常实用。目前50支*2盒装天猫商城kingstar旗舰店售价￥17，叠加￥7优惠券，APP端商品详情页右上角点“...”-淘金币-足迹加抵-加购物车，淘金币可抵扣￥0.14，实付￥9.86包邮好价，100支大盒装同价，相比整瓶‌碘伏开封后保质期通常为1个月左右‌的保存时间，独立包装的碘伏棉签用完就扔，相对来说整体保质期更长。Kingstar 金士达 碘伏/酒精一次性棉签，采用独",
-      "source": "没得比 · 日用百货",
-      "platform": "天猫",
-      "price": 9.86,
-      "price_text": "¥9.86",
+      "id": "4bd8ddc2e2529e91",
+      "title": "飞傲 9.9限量活动 飞傲JF11有线耳机HIFI红透不带麦版入耳式 - 9.9元",
+      "url": "https://www.smzdm.com/p/187329892/",
+      "description": "拼多多",
+      "source": "拼多多 · 9.9 专区",
+      "platform": "拼多多",
+      "price": 9.9,
+      "price_text": "¥9.9",
       "score": 4,
       "tags": [
-        "天猫",
-        "某宝",
-        "一次性",
-        "清洁"
+        "9.9",
+        "拼多多",
+        "多多"
       ],
-      "published_at": "2026-12-04T22:37:38+08:00",
-      "published_ts": 1796395058,
+      "published_at": "2026-12-05T17:16:54+08:00",
+      "published_ts": 1796462214,
+      "is_new": false
+    },
+    {
+      "id": "5dd498c201813a2e",
+      "title": "奥迪 天然新疆和田玉白菜白财招财手机链钥匙链 - 9.9元",
+      "url": "https://www.smzdm.com/p/187330901/",
+      "description": "拼多多",
+      "source": "拼多多 · 白菜",
+      "platform": "拼多多",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 4,
+      "tags": [
+        "9.9",
+        "拼多多",
+        "多多"
+      ],
+      "published_at": "2026-12-05T16:52:08+08:00",
+      "published_ts": 1796460728,
       "is_new": false
     },
     {
@@ -631,6 +646,25 @@
       "is_new": false
     },
     {
+      "id": "a366e1c2d44a27f6",
+      "title": "花王乐而雅零触感超薄透气好吸收量多日用卫生巾25cm32片姨妈巾 - 7.79元",
+      "url": "https://www.smzdm.com/p/187366525/",
+      "description": "拼多多",
+      "source": "拼多多 · 日用",
+      "platform": "拼多多",
+      "price": 7.79,
+      "price_text": "¥7.79",
+      "score": 3,
+      "tags": [
+        "拼多多",
+        "多多",
+        "日用"
+      ],
+      "published_at": "2026-12-06T11:03:32+08:00",
+      "published_ts": 1796526212,
+      "is_new": false
+    },
+    {
       "id": "81227b43dc0af933",
       "title": "SANTECO 圣迪谷 不锈钢本色保温杯 350ml 【京东】 【￥9.90】",
       "url": "https://www.meidebi.com/g-6269930.html",
@@ -667,39 +701,57 @@
       "is_new": false
     },
     {
-      "id": "c780e2a475d89730",
-      "title": "SANTECO 圣迪谷 儿童保温杯 不锈钢直饮吸管式 350ml 【京东】 【￥9.90】",
-      "url": "https://www.meidebi.com/g-6269588.html",
-      "description": "京东此款目前活动售价123元，将换购品加入购物车进行换购，下单1件，实付低至9.9元。",
+      "id": "f46e5548c0d8a671",
+      "title": "洁成 保鲜袋 点断式 大卷装 20*30cm*400只 【京东】 【￥6.80】",
+      "url": "https://www.meidebi.com/g-6271231.html",
+      "description": "京东此款目前活动售价9.8元，下单领取满9减3元优惠券，下单1件，实付低至6.8元，到手共400只，历史低价。 领取9减3优惠券",
       "source": "没得比 · 日用百货",
       "platform": "京东",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 3,
+      "price": 6.8,
+      "price_text": "¥6.8",
+      "score": 2,
       "tags": [
-        "9.9",
-        "京东"
+        "京东",
+        "保鲜袋"
       ],
-      "published_at": "2026-12-04T21:25:13+08:00",
-      "published_ts": 1796390713,
-      "is_new": false
+      "published_at": "2026-12-11T23:43:54+08:00",
+      "published_ts": 1797003834,
+      "is_new": true
     },
     {
-      "id": "f2c5edb8143166e8",
-      "title": "按压切换排水，带滤网！米良品 洗手盆弹跳芯 2个装 【京东】 【￥9.90】",
-      "url": "https://www.meidebi.com/g-6269526.html",
-      "description": "京东活动价14.9元，领满10减5元券，到手低至9.9元。一组2个，带滤网拦头发，适合换洗手盆下水配件时用，买前可以先核对下水口尺寸。 领取5元优惠券",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 3,
+      "id": "5b189f020bd296fa",
+      "title": "可口可乐 零度可乐330ml*6罐0糖0脂听装拉罐无糖可乐碳酸饮料包邮 - 4.55元（需用券）（多人团）",
+      "url": "https://www.smzdm.com/p/187654288/",
+      "description": "拼多多",
+      "source": "拼多多 · 包邮",
+      "platform": "拼多多",
+      "price": 4.55,
+      "price_text": "¥4.55",
+      "score": 2,
       "tags": [
-        "9.9",
-        "京东"
+        "拼多多",
+        "多多"
       ],
-      "published_at": "2026-12-04T17:29:51+08:00",
-      "published_ts": 1796376591,
+      "published_at": "2026-12-11T10:10:38+08:00",
+      "published_ts": 1796955038,
+      "is_new": true
+    },
+    {
+      "id": "681b3ab68caf0dd8",
+      "title": "可口可乐 雪碧0糖0脂肪柠檬味汽水500ml*5瓶零卡碳酸饮料汽水包邮 - 8.18元（多人团）",
+      "url": "https://www.smzdm.com/p/187577445/",
+      "description": "拼多多",
+      "source": "拼多多 · 包邮",
+      "platform": "拼多多",
+      "price": 8.18,
+      "price_text": "¥8.18",
+      "score": 2,
+      "tags": [
+        "拼多多",
+        "多多"
+      ],
+      "published_at": "2026-12-09T23:10:25+08:00",
+      "published_ts": 1796829025,
       "is_new": false
     },
     {
@@ -719,32 +771,6 @@
       "published_at": "2026-12-05T17:37:35+08:00",
       "published_ts": 1796463455,
       "is_new": false
-    }
-  ],
-  "errors": [
-    {
-      "source": "拼多多 · 9.9 专区",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
-    },
-    {
-      "source": "拼多多 · 包邮",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
-    },
-    {
-      "source": "拼多多 · 日用",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
-    },
-    {
-      "source": "拼多多 · 1元",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
-    },
-    {
-      "source": "拼多多 · 垃圾袋",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
-    },
-    {
-      "source": "拼多多 · 白菜",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
