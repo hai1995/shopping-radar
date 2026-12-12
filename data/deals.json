@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T21:03:26+08:00",
-  "count": 40,
-  "new_count": 3,
+  "generated_at": "2026-12-12T14:53:18+08:00",
+  "count": 37,
+  "new_count": 2,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -47,6 +47,26 @@
       "published_at": "2026-12-07T01:20:55+08:00",
       "published_ts": 1796577655,
       "is_new": false
+    },
+    {
+      "id": "664ff5e9d24a4504",
+      "title": "禧天龙 防肩角加粗衣架 灰色10只装 【京东】 【￥7.92】",
+      "url": "https://www.meidebi.com/g-6271394.html",
+      "description": "京东选灰色升级款加粗衣架10只装，活动价19.90元。先领满1元享8折补贴券，叠加单件减8元，下单1套实付7.92元。 满1元享8折补贴券",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 7.92,
+      "price_text": "¥7.92",
+      "score": 7,
+      "tags": [
+        "1元",
+        "9.9",
+        "0元",
+        "京东"
+      ],
+      "published_at": "2026-12-12T18:43:20+08:00",
+      "published_ts": 1797072200,
+      "is_new": true
     },
     {
       "id": "fdee2e9f1ea2303b",
@@ -129,66 +149,6 @@
       "is_new": false
     },
     {
-      "id": "19d599eb79828878",
-      "title": "洗菜后直接沥水，禧天龙双层沥水篮 4.2L可壁挂 【京东】 【￥9.90】",
-      "url": "https://www.meidebi.com/g-6269836.html",
-      "description": "京东这款禧天龙沥水篮活动价29.9元，领满29减20元券，下单1件低至9.9元包邮。内篮洗完菜可以提起来沥水，外盆接水，用完还能挂起来收纳。 满29减20元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 6,
-      "tags": [
-        "9.9",
-        "0元",
-        "京东",
-        "收纳"
-      ],
-      "published_at": "2026-12-05T23:47:46+08:00",
-      "published_ts": 1796485666,
-      "is_new": false
-    },
-    {
-      "id": "cfd02ae7c24ef7f3",
-      "title": "洁成 加厚背心式保鲜袋 35×30cm 100只装 【京东】 【￥2.98】",
-      "url": "https://www.meidebi.com/g-6269761.html",
-      "description": "京东活动价5.93元，领满29减10元券，叠加满1件84折。下单5件实付低至14.91元，共500只。 这款是背心袋样式，装好后可以用提手打结。一次要买5包，更适合平时分装用得多的家庭。 满29减10元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 2.98,
-      "price_text": "¥2.98",
-      "score": 6,
-      "tags": [
-        "1元",
-        "0元",
-        "京东",
-        "保鲜袋"
-      ],
-      "published_at": "2026-12-05T13:02:09+08:00",
-      "published_ts": 1796446929,
-      "is_new": false
-    },
-    {
-      "id": "306459a92e441b16",
-      "title": "哪不舒服贴哪！金玛神 麝香壮骨膏膏药 10贴 【某宝】 【￥4.90】",
-      "url": "https://www.meidebi.com/m-6269655.html",
-      "description": "药房同款，国药准字，药监备案！添加当归、苍术、麝香等多种中药成分，止痛效果好，哪不舒服贴哪。目前10贴天猫商城金玛神大药房旗舰店售价￥9.9，下单立减叠加￥4优惠券，叠加1元首单礼金，实付￥4.9元包邮，新老包装随机发货。金马神 麝香壮骨筋骨贴，药房同款，国药准字，药监备案，添加当归、苍术、麝香等多种中药成分，风湿痛关节痛 ，神经痛， 肌肉酸痛， 扭伤挫伤。 满7元减4元",
-      "source": "没得比 · 日用百货",
-      "platform": "天猫",
-      "price": 4.9,
-      "price_text": "¥4.9",
-      "score": 6,
-      "tags": [
-        "1元",
-        "9.9",
-        "天猫",
-        "某宝"
-      ],
-      "published_at": "2026-12-05T00:47:40+08:00",
-      "published_ts": 1796402860,
-      "is_new": false
-    },
-    {
       "id": "97aa49e10c137a2a",
       "title": "太力 小号密封保鲜袋 40只 【某猫】 【￥4.90】",
       "url": "https://www.meidebi.com/m-6271133.html",
@@ -206,7 +166,7 @@
       ],
       "published_at": "2026-12-11T17:09:24+08:00",
       "published_ts": 1796980164,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0d730715ef59a7ca",
@@ -365,6 +325,25 @@
       "is_new": false
     },
     {
+      "id": "f164d122d5174560",
+      "title": "三利 7A抗菌纯棉毛巾 30×60cm/条（需买4条） 【京东】 【￥6.40】",
+      "url": "https://www.meidebi.com/g-6271374.html",
+      "description": "京东选皓月灰30×60cm单条装，每条11.90元。先领满47减22元店铺券，一次下单4条实付25.60元，折合6.40元/条。 满47减22元店铺券",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 6.4,
+      "price_text": "¥6.4",
+      "score": 4,
+      "tags": [
+        "0元",
+        "京东",
+        "毛巾"
+      ],
+      "published_at": "2026-12-12T17:40:46+08:00",
+      "published_ts": 1797068446,
+      "is_new": true
+    },
+    {
       "id": "cb93c1cea541b44a",
       "title": "稻草熊 桌面杂物收纳篮 超大号 【京东】 【￥6.45】",
       "url": "https://www.meidebi.com/g-6271003.html",
@@ -476,25 +455,6 @@
       ],
       "published_at": "2026-12-07T05:25:27+08:00",
       "published_ts": 1796592327,
-      "is_new": false
-    },
-    {
-      "id": "c77062685a475f3e",
-      "title": "三利 童趣纯棉儿童方巾 10A抗菌 紫色鹅款 【京东】 【￥6.15】",
-      "url": "https://www.meidebi.com/g-6269870.html",
-      "description": "京东三利家居旗舰店的紫色鹅10A抗菌纯棉方巾，单条11.90元。领满47减23元券，同款买4条低至24.60元，折合6.15元一条。可以给孩子备几条当日常洗脸巾，方便换洗。 满47减23元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 6.15,
-      "price_text": "¥6.15",
-      "score": 4,
-      "tags": [
-        "0元",
-        "京东",
-        "家居"
-      ],
-      "published_at": "2026-12-06T01:53:22+08:00",
-      "published_ts": 1796493202,
       "is_new": false
     },
     {
@@ -683,24 +643,6 @@
       "is_new": false
     },
     {
-      "id": "2940e789d47fd6b2",
-      "title": "SANTECO 圣迪谷 590mL 大容量保冰杯 樱花粉 【京东】 【￥9.90】",
-      "url": "https://www.meidebi.com/g-6269652.html",
-      "description": "需换购！把换购品加入购物车去换购，实付低至9.9元。",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 3,
-      "tags": [
-        "9.9",
-        "京东"
-      ],
-      "published_at": "2026-12-05T00:42:50+08:00",
-      "published_ts": 1796402570,
-      "is_new": false
-    },
-    {
       "id": "f46e5548c0d8a671",
       "title": "洁成 保鲜袋 点断式 大卷装 20*30cm*400只 【京东】 【￥6.80】",
       "url": "https://www.meidebi.com/g-6271231.html",
@@ -716,7 +658,7 @@
       ],
       "published_at": "2026-12-11T23:43:54+08:00",
       "published_ts": 1797003834,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5b189f020bd296fa",
@@ -734,7 +676,7 @@
       ],
       "published_at": "2026-12-11T10:10:38+08:00",
       "published_ts": 1796955038,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "681b3ab68caf0dd8",
