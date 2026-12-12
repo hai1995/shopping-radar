@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T14:53:18+08:00",
+  "generated_at": "2026-12-13T06:57:28+08:00",
   "count": 37,
-  "new_count": 2,
+  "new_count": 3,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -66,7 +66,7 @@
       ],
       "published_at": "2026-12-12T18:43:20+08:00",
       "published_ts": 1797072200,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "fdee2e9f1ea2303b",
@@ -147,6 +147,26 @@
       "published_at": "2026-12-07T03:18:47+08:00",
       "published_ts": 1796584727,
       "is_new": false
+    },
+    {
+      "id": "5f88a9d5a9d07953",
+      "title": "88VIP：五月花 抽取式厨房纸 1提3大卷 【某猫】 【￥9.57】",
+      "url": "https://www.meidebi.com/m-6271565.html",
+      "description": "天猫选五月花抽取式厨房纸1提3大卷，活动价10.90元。88VIP领取满480减60元消费券，在购物车界面自行凑满券门槛下单，厨房纸分摊优惠1.29元，叠加0.04元淘金币抵扣后，1提分摊9.57元。 88VIP会员消费补贴满减",
+      "source": "没得比 · 日用百货",
+      "platform": "天猫",
+      "price": 9.57,
+      "price_text": "¥9.57",
+      "score": 5,
+      "tags": [
+        "0元",
+        "天猫",
+        "某猫",
+        "厨房"
+      ],
+      "published_at": "2026-12-13T06:11:27+08:00",
+      "published_ts": 1797113487,
+      "is_new": true
     },
     {
       "id": "97aa49e10c137a2a",
@@ -246,25 +266,6 @@
       "is_new": false
     },
     {
-      "id": "ad19b8bc31eaacc4",
-      "title": "禧天龙 加粗无痕晾衣架 高级灰10只装 【京东】 【￥9.90】",
-      "url": "https://www.meidebi.com/g-6270006.html",
-      "description": "京东高级灰10只装售价19.90元，领满19减10元补贴券，下单1套实付低至9.90元。衣架加粗、肩部加宽，换掉几只窄肩细衣架时可以考虑这套。 满19减10元补贴券",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 5,
-      "tags": [
-        "9.9",
-        "0元",
-        "京东"
-      ],
-      "published_at": "2026-12-06T18:54:31+08:00",
-      "published_ts": 1796554471,
-      "is_new": false
-    },
-    {
       "id": "51a730a3c1dc3043",
       "title": "海氏海诺 一次性双头棉签家用挖耳掏耳朵化妆棉棒双圆头盒装棉花棒 - 1元",
       "url": "https://www.smzdm.com/p/187171807/",
@@ -325,6 +326,25 @@
       "is_new": false
     },
     {
+      "id": "e6f0466b32e048b1",
+      "title": "洁成 加厚手提背心垃圾袋 45×62cm 50只/份（需买2份） 【京东】 【￥2.91】",
+      "url": "https://www.meidebi.com/g-6271576.html",
+      "description": "京东领取满9减3元券后，下单2份，叠加满1件打9折活动，合计实付5.82元。两份共100只，折合2.91元/份。 满9减3元券",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 2.91,
+      "price_text": "¥2.91",
+      "score": 4,
+      "tags": [
+        "1元",
+        "京东",
+        "垃圾袋"
+      ],
+      "published_at": "2026-12-13T07:02:02+08:00",
+      "published_ts": 1797116522,
+      "is_new": true
+    },
+    {
       "id": "f164d122d5174560",
       "title": "三利 7A抗菌纯棉毛巾 30×60cm/条（需买4条） 【京东】 【￥6.40】",
       "url": "https://www.meidebi.com/g-6271374.html",
@@ -341,7 +361,7 @@
       ],
       "published_at": "2026-12-12T17:40:46+08:00",
       "published_ts": 1797068446,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "cb93c1cea541b44a",
@@ -625,21 +645,39 @@
       "is_new": false
     },
     {
-      "id": "81227b43dc0af933",
-      "title": "SANTECO 圣迪谷 不锈钢本色保温杯 350ml 【京东】 【￥9.90】",
-      "url": "https://www.meidebi.com/g-6269930.html",
-      "description": "京东此款目前活动售价78元，先加购凑单品，购物车里选中凑单品点击右下方换购，搜索保温杯，选中目标产品加购一起下单1件，实付低至9.9元。 凑单品1",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 3,
+      "id": "dd0f0bfaba8c9f84",
+      "title": "可口可乐 美汁源酷儿橙汁450ml*5瓶橙味果汁饮料果味饮料正品包邮 - 7.69元",
+      "url": "https://www.smzdm.com/p/187743158/",
+      "description": "拼多多",
+      "source": "拼多多 · 包邮",
+      "platform": "拼多多",
+      "price": 7.69,
+      "price_text": "¥7.69",
+      "score": 2,
       "tags": [
-        "9.9",
-        "京东"
+        "拼多多",
+        "多多"
       ],
-      "published_at": "2026-12-06T06:06:06+08:00",
-      "published_ts": 1796508366,
+      "published_at": "2026-12-12T23:47:25+08:00",
+      "published_ts": 1797090445,
+      "is_new": true
+    },
+    {
+      "id": "5b189f020bd296fa",
+      "title": "可口可乐 零度可乐330ml*6罐0糖0脂听装拉罐无糖可乐碳酸饮料包邮 - 4.55元（需用券）（多人团）",
+      "url": "https://www.smzdm.com/p/187654288/",
+      "description": "拼多多",
+      "source": "拼多多 · 包邮",
+      "platform": "拼多多",
+      "price": 4.55,
+      "price_text": "¥4.55",
+      "score": 2,
+      "tags": [
+        "拼多多",
+        "多多"
+      ],
+      "published_at": "2026-12-12T15:21:18+08:00",
+      "published_ts": 1797060078,
       "is_new": false
     },
     {
@@ -658,42 +696,6 @@
       ],
       "published_at": "2026-12-11T23:43:54+08:00",
       "published_ts": 1797003834,
-      "is_new": false
-    },
-    {
-      "id": "5b189f020bd296fa",
-      "title": "可口可乐 零度可乐330ml*6罐0糖0脂听装拉罐无糖可乐碳酸饮料包邮 - 4.55元（需用券）（多人团）",
-      "url": "https://www.smzdm.com/p/187654288/",
-      "description": "拼多多",
-      "source": "拼多多 · 包邮",
-      "platform": "拼多多",
-      "price": 4.55,
-      "price_text": "¥4.55",
-      "score": 2,
-      "tags": [
-        "拼多多",
-        "多多"
-      ],
-      "published_at": "2026-12-11T10:10:38+08:00",
-      "published_ts": 1796955038,
-      "is_new": false
-    },
-    {
-      "id": "681b3ab68caf0dd8",
-      "title": "可口可乐 雪碧0糖0脂肪柠檬味汽水500ml*5瓶零卡碳酸饮料汽水包邮 - 8.18元（多人团）",
-      "url": "https://www.smzdm.com/p/187577445/",
-      "description": "拼多多",
-      "source": "拼多多 · 包邮",
-      "platform": "拼多多",
-      "price": 8.18,
-      "price_text": "¥8.18",
-      "score": 2,
-      "tags": [
-        "拼多多",
-        "多多"
-      ],
-      "published_at": "2026-12-09T23:10:25+08:00",
-      "published_ts": 1796829025,
       "is_new": false
     },
     {
