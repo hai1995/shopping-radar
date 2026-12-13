@@ -1,9 +1,32 @@
 {
-  "generated_at": "2026-12-13T06:57:28+08:00",
-  "count": 37,
+  "generated_at": "2026-12-13T17:58:34+08:00",
+  "count": 38,
   "new_count": 3,
   "max_price_yuan": 9.9,
   "deals": [
+    {
+      "id": "5fb66c7a174da639",
+      "title": "鸥露 加厚厨房纸巾 60抽×6包 【某猫】 【￥8.91】",
+      "url": "https://www.meidebi.com/m-6271666.html",
+      "description": "天猫鸥露旗舰店活动价23.90元，享官方限时补贴14元。打开淘宝 App，下拉商品详情，点击「百亿9折金刚券」图片领券，选60抽×6包装下单1件，实付8.91元包邮。",
+      "source": "没得比 · 日用百货",
+      "platform": "淘宝",
+      "price": 8.91,
+      "price_text": "¥8.91",
+      "score": 9,
+      "tags": [
+        "1元",
+        "0元",
+        "淘宝",
+        "天猫",
+        "某猫",
+        "纸巾",
+        "厨房"
+      ],
+      "published_at": "2026-12-14T00:08:37+08:00",
+      "published_ts": 1797178117,
+      "is_new": true
+    },
     {
       "id": "af81280d2829c181",
       "title": "秋冬不冻手！萱草 穿戴式暖手宝暖贴 20片 【某猫】 【￥4.36】",
@@ -149,6 +172,25 @@
       "is_new": false
     },
     {
+      "id": "a3d5c5aadbbe02f1",
+      "title": "米良品 全铜重力防臭地漏芯 【京东】 【￥9.90】",
+      "url": "https://www.meidebi.com/g-6271690.html",
+      "description": "京东活动价14.90元，领取满10减5元券后下单1件，实付9.90元。该款为全铜重力防臭地漏芯。 满10减5元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 5,
+      "tags": [
+        "9.9",
+        "0元",
+        "京东"
+      ],
+      "published_at": "2026-12-14T00:34:24+08:00",
+      "published_ts": 1797179664,
+      "is_new": true
+    },
+    {
       "id": "5f88a9d5a9d07953",
       "title": "88VIP：五月花 抽取式厨房纸 1提3大卷 【某猫】 【￥9.57】",
       "url": "https://www.meidebi.com/m-6271565.html",
@@ -166,7 +208,7 @@
       ],
       "published_at": "2026-12-13T06:11:27+08:00",
       "published_ts": 1797113487,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "97aa49e10c137a2a",
@@ -266,26 +308,6 @@
       "is_new": false
     },
     {
-      "id": "51a730a3c1dc3043",
-      "title": "海氏海诺 一次性双头棉签家用挖耳掏耳朵化妆棉棒双圆头盒装棉花棒 - 1元",
-      "url": "https://www.smzdm.com/p/187171807/",
-      "description": "拼多多",
-      "source": "拼多多 · 1元",
-      "platform": "拼多多",
-      "price": 1.0,
-      "price_text": "¥1",
-      "score": 5,
-      "tags": [
-        "1元",
-        "拼多多",
-        "多多",
-        "一次性"
-      ],
-      "published_at": "2026-12-02T17:14:30+08:00",
-      "published_ts": 1796202870,
-      "is_new": false
-    },
-    {
       "id": "623bcf3b2a0f0f86",
       "title": "约合￥3.97/条！洁丽雅 一次性加厚珍珠纹浴巾 70*140cm（90g/㎡）3条装 【某宝】 【￥9.90】",
       "url": "https://www.meidebi.com/m-6268882.html",
@@ -326,6 +348,25 @@
       "is_new": false
     },
     {
+      "id": "58923ec39d7a82ba",
+      "title": "三利 7A抗菌纯棉毛巾 雾霾蓝 30×60cm（需买4条） 【京东】 【￥6.40】",
+      "url": "https://www.meidebi.com/g-6271592.html",
+      "description": "京东选雾霾蓝单条装，活动价11.90元/条。领取满47减22元券后下单4条，合计实付25.60元，折合6.40元/条。 满47减22元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 6.4,
+      "price_text": "¥6.4",
+      "score": 4,
+      "tags": [
+        "0元",
+        "京东",
+        "毛巾"
+      ],
+      "published_at": "2026-12-13T18:02:01+08:00",
+      "published_ts": 1797156121,
+      "is_new": true
+    },
+    {
       "id": "e6f0466b32e048b1",
       "title": "洁成 加厚手提背心垃圾袋 45×62cm 50只/份（需买2份） 【京东】 【￥2.91】",
       "url": "https://www.meidebi.com/g-6271576.html",
@@ -342,7 +383,7 @@
       ],
       "published_at": "2026-12-13T07:02:02+08:00",
       "published_ts": 1797116522,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f164d122d5174560",
@@ -608,24 +649,6 @@
       "is_new": false
     },
     {
-      "id": "7c0448326d880280",
-      "title": "维达 超韧无香手帕纸 4层8片×18包 需买2件 【京东】 【￥2.90】",
-      "url": "https://www.meidebi.com/g-6270083.html",
-      "description": "先在京东打开商品页浏览，再从「京东超级补贴」的「加倍补」或「推荐」里找到这款手帕纸。超级补贴价6.90元/件，买2件参加每满11减2元。每件立返3元京东超市卡，计入返卡后两件折合5.80元，约2.90元/件。",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 2.9,
-      "price_text": "¥2.9",
-      "score": 3,
-      "tags": [
-        "0元",
-        "京东"
-      ],
-      "published_at": "2026-12-07T01:03:18+08:00",
-      "published_ts": 1796576598,
-      "is_new": false
-    },
-    {
       "id": "a366e1c2d44a27f6",
       "title": "花王乐而雅零触感超薄透气好吸收量多日用卫生巾25cm32片姨妈巾 - 7.79元",
       "url": "https://www.smzdm.com/p/187366525/",
@@ -660,7 +683,7 @@
       ],
       "published_at": "2026-12-12T23:47:25+08:00",
       "published_ts": 1797090445,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5b189f020bd296fa",
