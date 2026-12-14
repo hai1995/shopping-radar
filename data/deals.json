@@ -1,9 +1,32 @@
 {
-  "generated_at": "2026-12-13T17:58:34+08:00",
-  "count": 38,
+  "generated_at": "2026-12-14T09:48:37+08:00",
+  "count": 31,
   "new_count": 3,
   "max_price_yuan": 9.9,
   "deals": [
+    {
+      "id": "7f80c2ca2aae61d4",
+      "title": "源自1986家庭清洁国民品牌！传化 经典配方洗洁精 1.31kg 【某猫】 【￥3.51】",
+      "url": "https://www.meidebi.com/m-6271743.html",
+      "description": "平常12元以上！源自1986家庭清洁国民品牌，A类食品级，果蔬可用，目前天猫传化官方旗舰店售价13.9元，下单立减1.6元，限时补贴0.71元，下拉详情点击领淘宝秒杀红包跳转领3.48元红包，天降礼金4.6元，实付￥3.51包邮白菜价，到手2.62斤。传化 经典配方洗洁精是传化日化线的常青款，主打高效去油、除菌除腥、温和不伤手，柠檬香型，无磷配方，果蔬餐具都能用。",
+      "source": "没得比 · 日用百货",
+      "platform": "淘宝",
+      "price": 3.51,
+      "price_text": "¥3.51",
+      "score": 11,
+      "tags": [
+        "1元",
+        "白菜价",
+        "秒杀",
+        "淘宝",
+        "天猫",
+        "某猫",
+        "洗洁精"
+      ],
+      "published_at": "2026-12-14T05:05:12+08:00",
+      "published_ts": 1797195912,
+      "is_new": true
+    },
     {
       "id": "5fb66c7a174da639",
       "title": "鸥露 加厚厨房纸巾 60抽×6包 【某猫】 【￥8.91】",
@@ -25,7 +48,7 @@
       ],
       "published_at": "2026-12-14T00:08:37+08:00",
       "published_ts": 1797178117,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "af81280d2829c181",
@@ -50,26 +73,26 @@
       "is_new": false
     },
     {
-      "id": "74f375a5df4a8308",
-      "title": "药监认证，医用品质！维德医疗 灭菌级一次性医用外科口罩 独立包装 活力柔护版 50只 【某猫】 【￥6.09】",
-      "url": "https://www.meidebi.com/m-6270095.html",
-      "description": "灭菌+医用外科+独立装的，平常低价也要10+/盒！赣械注准 20202140043号，执行标准号为YY0469-2011，经环氧乙烷灭菌，可进手术室级别。目前天猫超市100只售价￥16.5，品牌新客减3元，详情页右上角点“...”，弹出窗口中选择淘金币，跳转淘金币页面后可淘金币抵扣0.16元，如下图位置：从淘宝APP-我的-会员中心-中间一排领券的地方往右划-找到淘宝秒杀领取6-3元红包，返回商品下拉详情点击“领淘宝秒杀红包”进入找到本",
+      "id": "6588a2c76188e33f",
+      "title": "3M 312-1250 泡棉降噪耳塞 5副装 送收纳盒 【某猫】 【￥6.11】",
+      "url": "https://www.meidebi.com/m-6271749.html",
+      "description": "天猫3M中环力诺专卖店，5副装活动价10.90元。先领满8减2元券，再在淘宝App商品详情页点右上角「…」，进入「淘金币 → 足迹加抵」加购1套，可抵0.39元。叠加官方立减1.40元和1元首单礼金，实付6.11元包邮，送耳塞盒。 满8元减2元",
       "source": "没得比 · 日用百货",
       "platform": "淘宝",
-      "price": 6.09,
-      "price_text": "¥6.09",
+      "price": 6.11,
+      "price_text": "¥6.11",
       "score": 8,
       "tags": [
-        "白菜价",
-        "秒杀",
+        "1元",
+        "0元",
         "淘宝",
         "天猫",
         "某猫",
-        "一次性"
+        "收纳"
       ],
-      "published_at": "2026-12-07T01:20:55+08:00",
-      "published_ts": 1796577655,
-      "is_new": false
+      "published_at": "2026-12-14T05:39:51+08:00",
+      "published_ts": 1797197991,
+      "is_new": true
     },
     {
       "id": "664ff5e9d24a4504",
@@ -152,24 +175,24 @@
       "is_new": false
     },
     {
-      "id": "2114aa4692aac051",
-      "title": "维德 一次性医用外科口罩 白色50只装 需买2件 【京东】 【￥7.40】",
-      "url": "https://www.meidebi.com/g-6270113.html",
-      "description": "京东维德这款白色医用外科口罩活动价9.90元，50只装。领满19减5元券，下单2件实付14.80元，折合每件7.40元，共100只。 满19减5元",
+      "id": "4e7467bc131b8f31",
+      "title": "洁云 纯水加厚湿巾 80抽×5包 【某猫】 【￥7.75】",
+      "url": "https://www.meidebi.com/m-6271717.html",
+      "description": "先领满6减6元券和3元新客福袋，再到淘宝App「我的淘宝 → 会员中心」领满5减5元券。加购80抽×5包的湿巾1组，在天猫App购物车结算，叠加立减24.90元和0.16元，实付10.75元。计入付款后返的3元买返红包，折合7.75元。 满6元减6元",
       "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 7.4,
-      "price_text": "¥7.4",
-      "score": 6,
+      "platform": "淘宝",
+      "price": 7.75,
+      "price_text": "¥7.75",
+      "score": 5,
       "tags": [
-        "9.9",
         "0元",
-        "京东",
-        "一次性"
+        "淘宝",
+        "天猫",
+        "某猫"
       ],
-      "published_at": "2026-12-07T03:18:47+08:00",
-      "published_ts": 1796584727,
-      "is_new": false
+      "published_at": "2026-12-14T03:04:41+08:00",
+      "published_ts": 1797188681,
+      "is_new": true
     },
     {
       "id": "a3d5c5aadbbe02f1",
@@ -188,7 +211,7 @@
       ],
       "published_at": "2026-12-14T00:34:24+08:00",
       "published_ts": 1797179664,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5f88a9d5a9d07953",
@@ -251,44 +274,6 @@
       "is_new": false
     },
     {
-      "id": "8b8d0796ce7682c3",
-      "title": "维达 超韧无香手帕纸 4层8片×18包 【京东】 【￥1.83】",
-      "url": "https://www.meidebi.com/g-6270126.html",
-      "description": "从京东超级补贴频道加购1件无香款，频道价6.90元，再从同一频道加购1件山茶花香款（4层7片×18包）。两款一起下单，参加每满11减2元活动，叠加1元首单优惠，无香款实付低至4.83元，计入返的3元京东超市卡后，折合1.83元。 凑单品1",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 1.83,
-      "price_text": "¥1.83",
-      "score": 5,
-      "tags": [
-        "1元",
-        "0元",
-        "京东"
-      ],
-      "published_at": "2026-12-07T05:48:08+08:00",
-      "published_ts": 1796593688,
-      "is_new": false
-    },
-    {
-      "id": "94fdf97fe047b4ba",
-      "title": "维达 超韧山茶花香手帕纸 4层7片×18包 需买2件 【京东】 【￥1.50】",
-      "url": "https://www.meidebi.com/g-6270093.html",
-      "description": "先把这款手帕纸加入京东购物车，再到「超级补贴」频道找到同款，补贴价6元/件。下单2件参加每满11减2元，叠加1元首单礼金。两件共返6元京东超市卡，计入返卡后折合3元，约1.50元/件。",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 1.5,
-      "price_text": "¥1.5",
-      "score": 5,
-      "tags": [
-        "1元",
-        "0元",
-        "京东"
-      ],
-      "published_at": "2026-12-07T01:13:35+08:00",
-      "published_ts": 1796577215,
-      "is_new": false
-    },
-    {
       "id": "0d66f98dfddf132c",
       "title": "按压充气！米良品 便携U型护颈枕 【京东】 【￥9.90】",
       "url": "https://www.meidebi.com/g-6270038.html",
@@ -328,26 +313,6 @@
       "is_new": false
     },
     {
-      "id": "3843460bf06ecb91",
-      "title": "德力西 电气螺丝刀套装21合一 【某宝】 【￥3.50】",
-      "url": "https://www.meidebi.com/m-6268454.html",
-      "description": "天猫精选此款目前活动售价10.64元，参与立减2.19元优惠活动，我的淘宝-会员中心领5折秒杀券（满6减3元，如下方截图所示），下拉详情页进入秒杀频道下单1件，补贴1.95元，实付低至3.5元。",
-      "source": "没得比 · 家居家装",
-      "platform": "淘宝",
-      "price": 3.5,
-      "price_text": "¥3.5",
-      "score": 5,
-      "tags": [
-        "秒杀",
-        "淘宝",
-        "天猫",
-        "某宝"
-      ],
-      "published_at": "2026-11-29T19:41:32+08:00",
-      "published_ts": 1795952492,
-      "is_new": false
-    },
-    {
       "id": "58923ec39d7a82ba",
       "title": "三利 7A抗菌纯棉毛巾 雾霾蓝 30×60cm（需买4条） 【京东】 【￥6.40】",
       "url": "https://www.meidebi.com/g-6271592.html",
@@ -364,7 +329,7 @@
       ],
       "published_at": "2026-12-13T18:02:01+08:00",
       "published_ts": 1797156121,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e6f0466b32e048b1",
@@ -500,44 +465,6 @@
       "is_new": false
     },
     {
-      "id": "225bee5e448a5f3a",
-      "title": "洋臣 滚筒粘毛器 1柄＋8卷替换纸 共240撕 【京东】 【￥6.90】",
-      "url": "https://www.meidebi.com/g-6270122.html",
-      "description": "京东这款粘毛器售价10.90元，领满9减4元券，下单1套实付低至6.90元包邮。到手1个滚筒和8卷纸，合计240撕，可用来清理毛衣、抓绒衣上粘的头发或宠物毛。 满9减4元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 6.9,
-      "price_text": "¥6.9",
-      "score": 4,
-      "tags": [
-        "0元",
-        "京东",
-        "卷纸"
-      ],
-      "published_at": "2026-12-07T05:25:27+08:00",
-      "published_ts": 1796592327,
-      "is_new": false
-    },
-    {
-      "id": "4bd8ddc2e2529e91",
-      "title": "飞傲 9.9限量活动 飞傲JF11有线耳机HIFI红透不带麦版入耳式 - 9.9元",
-      "url": "https://www.smzdm.com/p/187329892/",
-      "description": "拼多多",
-      "source": "拼多多 · 9.9 专区",
-      "platform": "拼多多",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 4,
-      "tags": [
-        "9.9",
-        "拼多多",
-        "多多"
-      ],
-      "published_at": "2026-12-05T17:16:54+08:00",
-      "published_ts": 1796462214,
-      "is_new": false
-    },
-    {
       "id": "5dd498c201813a2e",
       "title": "奥迪 天然新疆和田玉白菜白财招财手机链钥匙链 - 9.9元",
       "url": "https://www.smzdm.com/p/187330901/",
@@ -649,61 +576,6 @@
       "is_new": false
     },
     {
-      "id": "a366e1c2d44a27f6",
-      "title": "花王乐而雅零触感超薄透气好吸收量多日用卫生巾25cm32片姨妈巾 - 7.79元",
-      "url": "https://www.smzdm.com/p/187366525/",
-      "description": "拼多多",
-      "source": "拼多多 · 日用",
-      "platform": "拼多多",
-      "price": 7.79,
-      "price_text": "¥7.79",
-      "score": 3,
-      "tags": [
-        "拼多多",
-        "多多",
-        "日用"
-      ],
-      "published_at": "2026-12-06T11:03:32+08:00",
-      "published_ts": 1796526212,
-      "is_new": false
-    },
-    {
-      "id": "dd0f0bfaba8c9f84",
-      "title": "可口可乐 美汁源酷儿橙汁450ml*5瓶橙味果汁饮料果味饮料正品包邮 - 7.69元",
-      "url": "https://www.smzdm.com/p/187743158/",
-      "description": "拼多多",
-      "source": "拼多多 · 包邮",
-      "platform": "拼多多",
-      "price": 7.69,
-      "price_text": "¥7.69",
-      "score": 2,
-      "tags": [
-        "拼多多",
-        "多多"
-      ],
-      "published_at": "2026-12-12T23:47:25+08:00",
-      "published_ts": 1797090445,
-      "is_new": false
-    },
-    {
-      "id": "5b189f020bd296fa",
-      "title": "可口可乐 零度可乐330ml*6罐0糖0脂听装拉罐无糖可乐碳酸饮料包邮 - 4.55元（需用券）（多人团）",
-      "url": "https://www.smzdm.com/p/187654288/",
-      "description": "拼多多",
-      "source": "拼多多 · 包邮",
-      "platform": "拼多多",
-      "price": 4.55,
-      "price_text": "¥4.55",
-      "score": 2,
-      "tags": [
-        "拼多多",
-        "多多"
-      ],
-      "published_at": "2026-12-12T15:21:18+08:00",
-      "published_ts": 1797060078,
-      "is_new": false
-    },
-    {
       "id": "f46e5548c0d8a671",
       "title": "洁成 保鲜袋 点断式 大卷装 20*30cm*400只 【京东】 【￥6.80】",
       "url": "https://www.meidebi.com/g-6271231.html",
@@ -738,6 +610,28 @@
       "published_at": "2026-12-05T17:37:35+08:00",
       "published_ts": 1796463455,
       "is_new": false
+    }
+  ],
+  "errors": [
+    {
+      "source": "拼多多 · 9.9 专区",
+      "error": "HTTPSConnectionPool(host='rsshub.woodland.cafe', port=443): Read timed out. (read timeout=15)"
+    },
+    {
+      "source": "拼多多 · 包邮",
+      "error": "HTTPSConnectionPool(host='rsshub.woodland.cafe', port=443): Read timed out. (read timeout=15)"
+    },
+    {
+      "source": "拼多多 · 日用",
+      "error": "HTTPSConnectionPool(host='rsshub.woodland.cafe', port=443): Read timed out. (read timeout=15)"
+    },
+    {
+      "source": "拼多多 · 1元",
+      "error": "HTTPSConnectionPool(host='rsshub.woodland.cafe', port=443): Read timed out. (read timeout=15)"
+    },
+    {
+      "source": "拼多多 · 垃圾袋",
+      "error": "HTTPSConnectionPool(host='rsshub.woodland.cafe', port=443): Read timed out. (read timeout=15)"
     }
   ]
 }
