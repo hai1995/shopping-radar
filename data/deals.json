@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T14:52:25+08:00",
-  "count": 37,
+  "generated_at": "2026-12-17T01:46:58+08:00",
+  "count": 44,
   "new_count": 4,
   "max_price_yuan": 9.9,
   "deals": [
@@ -136,6 +136,26 @@
       "is_new": false
     },
     {
+      "id": "64fd798a8345c81b",
+      "title": "双面加密加绒！三利 塔芙绒双面毛毯 200×230cm（需买2条） 【京东】 【￥4.95】",
+      "url": "https://www.meidebi.com/g-6272405.html",
+      "description": "目前京东商城三利毛巾浴巾旗舰店 单条售价9.95元，领取19-10元优惠券，下单2件，实付低至9.9元，折4.95元/条新低价。 A面塔芙绒，B面羊羔绒，双面加密加绒！ 领取19减10优惠券",
+      "source": "没得比 · 家居家装",
+      "platform": "京东",
+      "price": 4.95,
+      "price_text": "¥4.95",
+      "score": 6,
+      "tags": [
+        "9.9",
+        "0元",
+        "京东",
+        "毛巾"
+      ],
+      "published_at": "2026-12-17T00:25:25+08:00",
+      "published_ts": 1797438325,
+      "is_new": true
+    },
+    {
       "id": "ac523da13e18bda9",
       "title": "满室留香！网易严选 浴室空气清新香氛400mL 【某猫】 【￥4.85】",
       "url": "https://www.meidebi.com/m-6272262.html",
@@ -153,7 +173,7 @@
       ],
       "published_at": "2026-12-16T17:27:29+08:00",
       "published_ts": 1797413249,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "fdee2e9f1ea2303b",
@@ -193,7 +213,7 @@
       ],
       "published_at": "2026-12-16T17:25:01+08:00",
       "published_ts": 1797413101,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "d439d7d2c5faf8d5",
@@ -349,7 +369,7 @@
       ],
       "published_at": "2026-12-16T18:53:04+08:00",
       "published_ts": 1797418384,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3ff2c3af8bb971d9",
@@ -504,6 +524,62 @@
       "is_new": false
     },
     {
+      "id": "4bd8ddc2e2529e91",
+      "title": "飞傲 9.9限量活动 飞傲JF11有线耳机HIFI红透不带麦版入耳式 - 9.9元",
+      "url": "https://www.smzdm.com/p/187329892/",
+      "description": "拼多多",
+      "source": "拼多多 · 9.9 专区",
+      "platform": "拼多多",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 4,
+      "tags": [
+        "9.9",
+        "拼多多",
+        "多多"
+      ],
+      "published_at": "2026-12-05T17:16:54+08:00",
+      "published_ts": 1796462214,
+      "is_new": false
+    },
+    {
+      "id": "5dd498c201813a2e",
+      "title": "奥迪 天然新疆和田玉白菜白财招财手机链钥匙链 - 9.9元",
+      "url": "https://www.smzdm.com/p/187330901/",
+      "description": "拼多多",
+      "source": "拼多多 · 白菜",
+      "platform": "拼多多",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 4,
+      "tags": [
+        "9.9",
+        "拼多多",
+        "多多"
+      ],
+      "published_at": "2026-12-05T16:52:08+08:00",
+      "published_ts": 1796460728,
+      "is_new": false
+    },
+    {
+      "id": "0ce77387e6a02f42",
+      "title": "得宝 棉柔洗脸巾 10抽*4包 【京东】 【￥5.90】",
+      "url": "https://www.meidebi.com/g-6272366.html",
+      "description": "京东此款目前活动售价9.9元，下单领取小程序满4.9减4元优惠券，（需在小程序下单）找不到的，京东首页最上边，特价就可以看到了，下单1件，实付低至5.9元。",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 5.9,
+      "price_text": "¥5.9",
+      "score": 3,
+      "tags": [
+        "9.9",
+        "京东"
+      ],
+      "published_at": "2026-12-16T22:58:16+08:00",
+      "published_ts": 1797433096,
+      "is_new": true
+    },
+    {
       "id": "43841f5b076ac783",
       "title": "最生活 儿童纯棉小方巾 28×28cm（需买6条） 【京东】 【￥5.73】",
       "url": "https://www.meidebi.com/g-6272298.html",
@@ -519,7 +595,7 @@
       ],
       "published_at": "2026-12-16T18:49:43+08:00",
       "published_ts": 1797418183,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "796f6cbd96a542b5",
@@ -652,22 +728,41 @@
       "is_new": false
     },
     {
-      "id": "082cafa7499dca16",
-      "title": "PLUS会员：！心相印 柔宠棉洗脸巾 140抽 【京东】 【￥6.31】",
-      "url": "https://www.meidebi.com/g-6270524.html",
-      "description": "京东PLUS会员先把140抽装加购1件，再进京东「超级补贴」频道的「加倍补」找同款。符合频道首购条件时，频道价为6.31元，直接从商品页购买可能显示其他价格。",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 6.31,
-      "price_text": "¥6.31",
+      "id": "a366e1c2d44a27f6",
+      "title": "花王乐而雅零触感超薄透气好吸收量多日用卫生巾25cm32片姨妈巾 - 7.79元",
+      "url": "https://www.smzdm.com/p/187366525/",
+      "description": "拼多多",
+      "source": "拼多多 · 日用",
+      "platform": "拼多多",
+      "price": 7.79,
+      "price_text": "¥7.79",
       "score": 3,
       "tags": [
-        "1元",
-        "京东"
+        "拼多多",
+        "多多",
+        "日用"
       ],
-      "published_at": "2026-12-09T00:43:10+08:00",
-      "published_ts": 1796748190,
+      "published_at": "2026-12-06T11:03:32+08:00",
+      "published_ts": 1796526212,
       "is_new": false
+    },
+    {
+      "id": "12e32048087499ab",
+      "title": "得宝 珍珠纹乳霜口袋一次性洗脸巾 5抽×6包 【京东】 【￥5.89】",
+      "url": "https://www.meidebi.com/g-6272397.html",
+      "description": "下单领取小程序满4.9减4元优惠券，（需在小程序下单）找不到的，京东首页最上边，特价就可以看到了，下单1件，实付低至5.89元。 领取4.9减4优惠券",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 5.89,
+      "price_text": "¥5.89",
+      "score": 2,
+      "tags": [
+        "京东",
+        "一次性"
+      ],
+      "published_at": "2026-12-17T00:01:35+08:00",
+      "published_ts": 1797436895,
+      "is_new": true
     },
     {
       "id": "8401d380e94710b7",
@@ -685,6 +780,24 @@
       ],
       "published_at": "2026-12-14T18:31:42+08:00",
       "published_ts": 1797244302,
+      "is_new": false
+    },
+    {
+      "id": "dd0f0bfaba8c9f84",
+      "title": "可口可乐 美汁源酷儿橙汁450ml*5瓶橙味果汁饮料果味饮料正品包邮 - 7.69元",
+      "url": "https://www.smzdm.com/p/187743158/",
+      "description": "拼多多",
+      "source": "拼多多 · 包邮",
+      "platform": "拼多多",
+      "price": 7.69,
+      "price_text": "¥7.69",
+      "score": 2,
+      "tags": [
+        "拼多多",
+        "多多"
+      ],
+      "published_at": "2026-12-12T23:47:25+08:00",
+      "published_ts": 1797090445,
       "is_new": false
     },
     {
@@ -722,32 +835,23 @@
       "published_at": "2026-12-05T17:37:35+08:00",
       "published_ts": 1796463455,
       "is_new": false
-    }
-  ],
-  "errors": [
-    {
-      "source": "拼多多 · 9.9 专区",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
     },
     {
-      "source": "拼多多 · 包邮",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
-    },
-    {
-      "source": "拼多多 · 日用",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
-    },
-    {
-      "source": "拼多多 · 1元",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
-    },
-    {
-      "source": "拼多多 · 垃圾袋",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
-    },
-    {
-      "source": "拼多多 · 白菜",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
+      "id": "14daacb131760108",
+      "title": "维德 等渗海盐水鼻腔喷雾 100ml/瓶（需买2瓶） 【京东】 【￥8.40】",
+      "url": "https://www.meidebi.com/g-6272418.html",
+      "description": "京东活动价14.9元，领取满29减13元优惠券，下单2件实付16.8元，折合8.4元/瓶。儿童款和成人款可选，等渗配方，规格为100ml/瓶。 满29减13元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 8.4,
+      "price_text": "¥8.4",
+      "score": 1,
+      "tags": [
+        "京东"
+      ],
+      "published_at": "2026-12-17T01:05:08+08:00",
+      "published_ts": 1797440708,
+      "is_new": true
     }
   ]
 }
