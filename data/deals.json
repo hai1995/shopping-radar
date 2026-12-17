@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T01:29:45+08:00",
-  "count": 41,
+  "generated_at": "2026-12-18T05:40:31+08:00",
+  "count": 39,
   "new_count": 0,
   "max_price_yuan": 9.9,
   "deals": [
@@ -544,25 +544,6 @@
       "is_new": false
     },
     {
-      "id": "5dd498c201813a2e",
-      "title": "奥迪 天然新疆和田玉白菜白财招财手机链钥匙链 - 9.9元",
-      "url": "https://www.smzdm.com/p/187330901/",
-      "description": "拼多多",
-      "source": "拼多多 · 白菜",
-      "platform": "拼多多",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 4,
-      "tags": [
-        "9.9",
-        "拼多多",
-        "多多"
-      ],
-      "published_at": "2026-12-05T16:52:08+08:00",
-      "published_ts": 1796460728,
-      "is_new": false
-    },
-    {
       "id": "0ce77387e6a02f42",
       "title": "得宝 棉柔洗脸巾 10抽*4包 【京东】 【￥5.90】",
       "url": "https://www.meidebi.com/g-6272366.html",
@@ -674,25 +655,6 @@
       "is_new": false
     },
     {
-      "id": "a366e1c2d44a27f6",
-      "title": "花王乐而雅零触感超薄透气好吸收量多日用卫生巾25cm32片姨妈巾 - 7.79元",
-      "url": "https://www.smzdm.com/p/187366525/",
-      "description": "拼多多",
-      "source": "拼多多 · 日用",
-      "platform": "拼多多",
-      "price": 7.79,
-      "price_text": "¥7.79",
-      "score": 3,
-      "tags": [
-        "拼多多",
-        "多多",
-        "日用"
-      ],
-      "published_at": "2026-12-06T11:03:32+08:00",
-      "published_ts": 1796526212,
-      "is_new": false
-    },
-    {
       "id": "1cf8dcae2e0f1e7d",
       "title": "袋鼠 纯棉毛巾 120g 34×74cm（需买2条） 【京东】 【￥9.70】",
       "url": "https://www.meidebi.com/g-6272523.html",
@@ -798,6 +760,28 @@
       "published_at": "2026-12-17T01:05:08+08:00",
       "published_ts": 1797440708,
       "is_new": false
+    }
+  ],
+  "errors": [
+    {
+      "source": "拼多多 · 包邮",
+      "error": "503 Server Error: Service Unavailable for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
+    },
+    {
+      "source": "拼多多 · 日用",
+      "error": "503 Server Error: Service Unavailable for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
+    },
+    {
+      "source": "拼多多 · 1元",
+      "error": "503 Server Error: Service Unavailable for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
+    },
+    {
+      "source": "拼多多 · 垃圾袋",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
+    },
+    {
+      "source": "拼多多 · 白菜",
+      "error": "503 Server Error: Service Unavailable for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
