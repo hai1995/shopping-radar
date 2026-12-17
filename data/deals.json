@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T07:41:05+08:00",
-  "count": 40,
-  "new_count": 0,
+  "generated_at": "2026-12-17T12:07:13+08:00",
+  "count": 44,
+  "new_count": 1,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -505,22 +505,41 @@
       "is_new": false
     },
     {
-      "id": "737893bc98d9b356",
-      "title": "臻和亦康 远红外磁疗镇痛贴 10贴×3盒 【某猫】 【￥9.60】",
-      "url": "https://www.meidebi.com/m-6270648.html",
-      "description": "天猫臻和亦康旗舰店选10贴×3盒装，领取满39减30元券，叠加天降限时9.7折券，下单1组实付9.60元包邮。 满39元减30元",
-      "source": "没得比 · 日用百货",
-      "platform": "天猫",
-      "price": 9.6,
-      "price_text": "¥9.6",
+      "id": "4bd8ddc2e2529e91",
+      "title": "飞傲 9.9限量活动 飞傲JF11有线耳机HIFI红透不带麦版入耳式 - 9.9元",
+      "url": "https://www.smzdm.com/p/187329892/",
+      "description": "拼多多",
+      "source": "拼多多 · 9.9 专区",
+      "platform": "拼多多",
+      "price": 9.9,
+      "price_text": "¥9.9",
       "score": 4,
       "tags": [
-        "0元",
-        "天猫",
-        "某猫"
+        "9.9",
+        "拼多多",
+        "多多"
       ],
-      "published_at": "2026-12-09T16:46:48+08:00",
-      "published_ts": 1796806008,
+      "published_at": "2026-12-05T17:16:54+08:00",
+      "published_ts": 1796462214,
+      "is_new": false
+    },
+    {
+      "id": "5dd498c201813a2e",
+      "title": "奥迪 天然新疆和田玉白菜白财招财手机链钥匙链 - 9.9元",
+      "url": "https://www.smzdm.com/p/187330901/",
+      "description": "拼多多",
+      "source": "拼多多 · 白菜",
+      "platform": "拼多多",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 4,
+      "tags": [
+        "9.9",
+        "拼多多",
+        "多多"
+      ],
+      "published_at": "2026-12-05T16:52:08+08:00",
+      "published_ts": 1796460728,
       "is_new": false
     },
     {
@@ -690,6 +709,43 @@
       "is_new": false
     },
     {
+      "id": "a366e1c2d44a27f6",
+      "title": "花王乐而雅零触感超薄透气好吸收量多日用卫生巾25cm32片姨妈巾 - 7.79元",
+      "url": "https://www.smzdm.com/p/187366525/",
+      "description": "拼多多",
+      "source": "拼多多 · 日用",
+      "platform": "拼多多",
+      "price": 7.79,
+      "price_text": "¥7.79",
+      "score": 3,
+      "tags": [
+        "拼多多",
+        "多多",
+        "日用"
+      ],
+      "published_at": "2026-12-06T11:03:32+08:00",
+      "published_ts": 1796526212,
+      "is_new": false
+    },
+    {
+      "id": "1cf8dcae2e0f1e7d",
+      "title": "袋鼠 纯棉毛巾 120g 34×74cm（需买2条） 【京东】 【￥9.70】",
+      "url": "https://www.meidebi.com/g-6272523.html",
+      "description": "京东此款售价13.7元，领取满18减8元优惠券，下单2条实付19.4元，折合9.7元/条。毛巾尺寸约34×74cm，单条重120g。 满18减8元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 9.7,
+      "price_text": "¥9.7",
+      "score": 2,
+      "tags": [
+        "京东",
+        "毛巾"
+      ],
+      "published_at": "2026-12-17T17:24:11+08:00",
+      "published_ts": 1797499451,
+      "is_new": true
+    },
+    {
       "id": "12e32048087499ab",
       "title": "得宝 珍珠纹乳霜口袋一次性洗脸巾 5抽×6包 【京东】 【￥5.89】",
       "url": "https://www.meidebi.com/g-6272397.html",
@@ -723,6 +779,24 @@
       ],
       "published_at": "2026-12-14T18:31:42+08:00",
       "published_ts": 1797244302,
+      "is_new": false
+    },
+    {
+      "id": "dd0f0bfaba8c9f84",
+      "title": "可口可乐 美汁源酷儿橙汁450ml*5瓶橙味果汁饮料果味饮料正品包邮 - 7.69元",
+      "url": "https://www.smzdm.com/p/187743158/",
+      "description": "拼多多",
+      "source": "拼多多 · 包邮",
+      "platform": "拼多多",
+      "price": 7.69,
+      "price_text": "¥7.69",
+      "score": 2,
+      "tags": [
+        "拼多多",
+        "多多"
+      ],
+      "published_at": "2026-12-12T23:47:25+08:00",
+      "published_ts": 1797090445,
       "is_new": false
     },
     {
@@ -777,32 +851,6 @@
       "published_at": "2026-12-17T01:05:08+08:00",
       "published_ts": 1797440708,
       "is_new": false
-    }
-  ],
-  "errors": [
-    {
-      "source": "拼多多 · 9.9 专区",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
-    },
-    {
-      "source": "拼多多 · 包邮",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
-    },
-    {
-      "source": "拼多多 · 日用",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
-    },
-    {
-      "source": "拼多多 · 1元",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
-    },
-    {
-      "source": "拼多多 · 垃圾袋",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
-    },
-    {
-      "source": "拼多多 · 白菜",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
