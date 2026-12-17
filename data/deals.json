@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T12:07:13+08:00",
-  "count": 44,
-  "new_count": 1,
+  "generated_at": "2026-12-17T19:23:51+08:00",
+  "count": 41,
+  "new_count": 3,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -134,6 +134,26 @@
       "published_at": "2026-12-12T18:43:20+08:00",
       "published_ts": 1797072200,
       "is_new": false
+    },
+    {
+      "id": "6e59414e6b53e7fc",
+      "title": "洁成 垃圾袋 45×50cm×90只 【京东】 【￥3.59】",
+      "url": "https://www.meidebi.com/g-6272572.html",
+      "description": "降价了！共270只 京东售价9.9元，领取29-10元优惠券，参与满1件打7折，下单拍3件，折3.59元/件，到手10.79元。 领取29减10优惠券",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 3.59,
+      "price_text": "¥3.59",
+      "score": 6,
+      "tags": [
+        "9.9",
+        "0元",
+        "京东",
+        "垃圾袋"
+      ],
+      "published_at": "2026-12-17T21:01:10+08:00",
+      "published_ts": 1797512470,
+      "is_new": true
     },
     {
       "id": "64fd798a8345c81b",
@@ -353,6 +373,44 @@
       "is_new": false
     },
     {
+      "id": "c68bc4fa37cbe49d",
+      "title": "洁云 5包*80抽 纯水湿巾0敏配方温和亲肤手口 【某猫】 【￥8.41】",
+      "url": "https://www.meidebi.com/m-6272610.html",
+      "description": "6券， 3元新客福袋， 我的淘宝-会员中心（省钱卡）领15-3， 猫超超级补贴频道搜洁云， 付款到手11.41元， 付款返3元猫超红包=8.41元 满6元减6元",
+      "source": "没得比 · 日用百货",
+      "platform": "淘宝",
+      "price": 8.41,
+      "price_text": "¥8.41",
+      "score": 4,
+      "tags": [
+        "1元",
+        "淘宝",
+        "某猫"
+      ],
+      "published_at": "2026-12-17T22:45:33+08:00",
+      "published_ts": 1797518733,
+      "is_new": true
+    },
+    {
+      "id": "b0378353225795f5",
+      "title": "洁成 加厚手提背心式垃圾袋45*62cm*50只拍5共250支 【京东】 【￥2.28】",
+      "url": "https://www.meidebi.com/g-6272588.html",
+      "description": "京东此款目前活动售价5.9元，下单领取满29减10优惠券，参与满1件打7.6折，首购礼金减1元优惠活动，下单5件，实付低至11.42元。 领取29减10优惠券",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 2.28,
+      "price_text": "¥2.28",
+      "score": 4,
+      "tags": [
+        "1元",
+        "京东",
+        "垃圾袋"
+      ],
+      "published_at": "2026-12-17T22:15:43+08:00",
+      "published_ts": 1797516943,
+      "is_new": true
+    },
+    {
       "id": "c7dc09afc1ef5aa5",
       "title": "88VIP、淘金币可用！维德 医用外科口罩灭菌级 活力柔护版 独立装50只/盒 【某猫】 【￥6.25】",
       "url": "https://www.meidebi.com/m-6272302.html",
@@ -464,44 +522,6 @@
       ],
       "published_at": "2026-12-10T22:20:47+08:00",
       "published_ts": 1796912447,
-      "is_new": false
-    },
-    {
-      "id": "73f2dc57c586c0f7",
-      "title": "babycare 清洁卫生湿巾 7抽×6包 【京东】 【￥1.90】",
-      "url": "https://www.meidebi.com/g-6270779.html",
-      "description": "打开京东App，在「特价 → 领券中心 → 推荐」领取部分婴童洗护商品可用的满6减5元券。选babycare清洁卫生湿巾7抽×6包装，活动价6.90元，下单1件券后实付1.90元。",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 1.9,
-      "price_text": "¥1.9",
-      "score": 4,
-      "tags": [
-        "0元",
-        "京东",
-        "清洁"
-      ],
-      "published_at": "2026-12-09T22:20:59+08:00",
-      "published_ts": 1796826059,
-      "is_new": false
-    },
-    {
-      "id": "3bcd10ffdf391974",
-      "title": "佳帮手 一次性抗菌保鲜膜套 100只 【京东】 【￥6.10】",
-      "url": "https://www.meidebi.com/g-6270665.html",
-      "description": "京东此款目前活动售价10.71元，下单领取满7减3元优惠券，参与满1件打8.5折优惠活动，下单1件，实付低至6.1元。 领取7减3优惠券",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 6.1,
-      "price_text": "¥6.1",
-      "score": 4,
-      "tags": [
-        "1元",
-        "京东",
-        "一次性"
-      ],
-      "published_at": "2026-12-09T17:22:43+08:00",
-      "published_ts": 1796808163,
       "is_new": false
     },
     {
@@ -654,61 +674,6 @@
       "is_new": false
     },
     {
-      "id": "bdbcadced4efd79f",
-      "title": "babycare 婴童纯水湿厕纸 7抽×6包 【京东】 【￥2.90】",
-      "url": "https://www.meidebi.com/g-6270837.html",
-      "description": "在京东App领券中心领取满6减5元券，选babycare婴童纯水湿厕纸7抽×6包便携装，活动价7.90元，下单1件券后实付2.90元。",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 2.9,
-      "price_text": "¥2.9",
-      "score": 3,
-      "tags": [
-        "0元",
-        "京东"
-      ],
-      "published_at": "2026-12-10T03:29:58+08:00",
-      "published_ts": 1796844598,
-      "is_new": false
-    },
-    {
-      "id": "1fba4b53b621eaae",
-      "title": "会员专享！洁云 5包*80抽 加大加厚敏感肌可用 湿巾 【某猫】 【￥7.47】",
-      "url": "https://www.meidebi.com/m-6270818.html",
-      "description": "6元券，新客福袋3 我的淘宝-会员中心（省钱卡）领15-3或者3-3 天猫app搜“超神卡”领9折家清券 猫超首页超级补贴频道搜索洁云付款到手10.47元，付款后返3元买返红包=7.47元 满6元减6元",
-      "source": "没得比 · 日用百货",
-      "platform": "淘宝",
-      "price": 7.47,
-      "price_text": "¥7.47",
-      "score": 3,
-      "tags": [
-        "淘宝",
-        "天猫",
-        "某猫"
-      ],
-      "published_at": "2026-12-10T01:02:55+08:00",
-      "published_ts": 1796835775,
-      "is_new": false
-    },
-    {
-      "id": "c56becaf2636e93d",
-      "title": "三利 纯棉儿童方巾 绿色鳄10A抗菌款 【京东】 【￥6.15】",
-      "url": "https://www.meidebi.com/g-6270654.html",
-      "description": "京东选绿色鳄款三利纯棉儿童方巾，领取满47减23元券，买4条实付24.60元，折合6.15元一条。 满47减23元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 6.15,
-      "price_text": "¥6.15",
-      "score": 3,
-      "tags": [
-        "0元",
-        "京东"
-      ],
-      "published_at": "2026-12-09T16:52:25+08:00",
-      "published_ts": 1796806345,
-      "is_new": false
-    },
-    {
       "id": "a366e1c2d44a27f6",
       "title": "花王乐而雅零触感超薄透气好吸收量多日用卫生巾25cm32片姨妈巾 - 7.79元",
       "url": "https://www.smzdm.com/p/187366525/",
@@ -743,7 +708,7 @@
       ],
       "published_at": "2026-12-17T17:24:11+08:00",
       "published_ts": 1797499451,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "12e32048087499ab",
@@ -779,24 +744,6 @@
       ],
       "published_at": "2026-12-14T18:31:42+08:00",
       "published_ts": 1797244302,
-      "is_new": false
-    },
-    {
-      "id": "dd0f0bfaba8c9f84",
-      "title": "可口可乐 美汁源酷儿橙汁450ml*5瓶橙味果汁饮料果味饮料正品包邮 - 7.69元",
-      "url": "https://www.smzdm.com/p/187743158/",
-      "description": "拼多多",
-      "source": "拼多多 · 包邮",
-      "platform": "拼多多",
-      "price": 7.69,
-      "price_text": "¥7.69",
-      "score": 2,
-      "tags": [
-        "拼多多",
-        "多多"
-      ],
-      "published_at": "2026-12-12T23:47:25+08:00",
-      "published_ts": 1797090445,
       "is_new": false
     },
     {
