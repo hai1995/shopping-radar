@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T09:08:23+08:00",
+  "generated_at": "2026-12-18T15:36:12+08:00",
   "count": 41,
-  "new_count": 0,
+  "new_count": 1,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -334,26 +334,6 @@
       "is_new": false
     },
     {
-      "id": "0d730715ef59a7ca",
-      "title": "洁云 纯水加厚湿巾 80抽×5包 【某猫】 【￥4.88】",
-      "url": "https://www.meidebi.com/m-6270901.html",
-      "description": "先领满6减6元券，新客领取3元福袋后加购80抽×5包一组。在淘宝「我的淘宝 → 会员中心」领天猫 App 满5减5元券，再到天猫 App 搜「超神卡」，领家清9折券。叠加立减24.90元和0.16元、3元新人券及3元新客福袋，付款7.88元。付款后返3元红包，计入红包后折合4.88元。 满6元减6元",
-      "source": "没得比 · 日用百货",
-      "platform": "淘宝",
-      "price": 4.88,
-      "price_text": "¥4.88",
-      "score": 5,
-      "tags": [
-        "0元",
-        "淘宝",
-        "天猫",
-        "某猫"
-      ],
-      "published_at": "2026-12-10T07:52:30+08:00",
-      "published_ts": 1796860350,
-      "is_new": false
-    },
-    {
       "id": "0d66f98dfddf132c",
       "title": "按压充气！米良品 便携U型护颈枕 【京东】 【￥9.90】",
       "url": "https://www.meidebi.com/g-6270038.html",
@@ -561,6 +541,24 @@
       "published_at": "2026-12-05T16:52:08+08:00",
       "published_ts": 1796460728,
       "is_new": false
+    },
+    {
+      "id": "81ab35dc1923a6e1",
+      "title": "希宝 猫夹心酥磨牙棒 海陆盛宴 360g 【京东】 【￥6.93】",
+      "url": "https://www.meidebi.com/g-6272779.html",
+      "description": "①需要Plus券 ②需要黑五券 ③建档领满100打9折券 ④拍一件返超市卡20 ⑤需要首购礼金3，无礼金贵3块 黑五满200减20元 领取9折优惠券 凑单品1",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 6.93,
+      "price_text": "¥6.93",
+      "score": 3,
+      "tags": [
+        "0元",
+        "京东"
+      ],
+      "published_at": "2026-12-18T18:43:49+08:00",
+      "published_ts": 1797590629,
+      "is_new": true
     },
     {
       "id": "0ce77387e6a02f42",
