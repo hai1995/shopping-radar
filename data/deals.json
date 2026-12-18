@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T15:36:12+08:00",
-  "count": 41,
-  "new_count": 1,
+  "generated_at": "2026-12-18T22:35:05+08:00",
+  "count": 40,
+  "new_count": 0,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -558,7 +558,7 @@
       ],
       "published_at": "2026-12-18T18:43:49+08:00",
       "published_ts": 1797590629,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0ce77387e6a02f42",
@@ -650,25 +650,6 @@
       ],
       "published_at": "2026-12-15T17:41:36+08:00",
       "published_ts": 1797327696,
-      "is_new": false
-    },
-    {
-      "id": "14d12cd06eecfc0e",
-      "title": "医用级认证！Kingstar 金士达 生理性海水鼻腔喷雾60mL 【某猫】 【￥9.88】",
-      "url": "https://www.meidebi.com/m-6270964.html",
-      "description": "医用级认证，舒适温和，轻松清洁，健康洗鼻，不伤鼻，0.9%浓度等渗，孕妇/成人/儿童适用。目前60mL单瓶装天猫商城Kingstar旗舰店售价￥23，叠加￥13优惠券，淘金币可抵扣0.12元，券后实付￥9.88包邮，入手好价。这款Kingstar 金士达 生理性海盐水鼻腔喷雾，生理性海盐水成分，不含药物，可有效缓解鼻干鼻痒、鼻塞打喷嚏、鼻炎等，可拆洗喷头，清洁方便。 满22元减13元",
-      "source": "没得比 · 日用百货",
-      "platform": "天猫",
-      "price": 9.88,
-      "price_text": "¥9.88",
-      "score": 3,
-      "tags": [
-        "天猫",
-        "某猫",
-        "清洁"
-      ],
-      "published_at": "2026-12-10T18:54:01+08:00",
-      "published_ts": 1796900041,
       "is_new": false
     },
     {
