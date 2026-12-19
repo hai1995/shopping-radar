@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T17:47:19+08:00",
-  "count": 37,
-  "new_count": 4,
+  "generated_at": "2026-12-19T23:17:24+08:00",
+  "count": 40,
+  "new_count": 2,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -71,6 +71,26 @@
       "published_at": "2026-12-14T05:39:51+08:00",
       "published_ts": 1797197991,
       "is_new": false
+    },
+    {
+      "id": "7a5f687f15b4ecda",
+      "title": "PLUS会员：京东鲜花 随机品种玫瑰 45cm以上 10枝 【京东】 【￥9.90】",
+      "url": "https://www.meidebi.com/g-6273061.html",
+      "description": "京东自营这款玫瑰百亿补贴价19.90元，PLUS会员领取满11减10元鲜花专享券，下单1份10枝实付9.90元包邮。玫瑰品种随机，签收后如有损坏，可在24小时内联系客服申请赔付。 满11元减10元",
+      "source": "没得比 · 家居家装",
+      "platform": "京东",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 7,
+      "tags": [
+        "1元",
+        "9.9",
+        "0元",
+        "京东"
+      ],
+      "published_at": "2026-12-20T04:44:05+08:00",
+      "published_ts": 1797713045,
+      "is_new": true
     },
     {
       "id": "9edda074ec341569",
@@ -191,7 +211,7 @@
       ],
       "published_at": "2026-12-19T22:26:04+08:00",
       "published_ts": 1797690364,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "a7ff2432c7fa6ed0",
@@ -347,7 +367,7 @@
       ],
       "published_at": "2026-12-19T22:30:53+08:00",
       "published_ts": 1797690653,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c68bc4fa37cbe49d",
@@ -499,7 +519,7 @@
       ],
       "published_at": "2026-12-19T21:44:07+08:00",
       "published_ts": 1797687847,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b23c7670bd68373e",
@@ -518,7 +538,7 @@
       ],
       "published_at": "2026-12-19T21:20:53+08:00",
       "published_ts": 1797686453,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "81ab35dc1923a6e1",
@@ -631,6 +651,43 @@
       "is_new": false
     },
     {
+      "id": "a366e1c2d44a27f6",
+      "title": "花王乐而雅零触感超薄透气好吸收量多日用卫生巾25cm32片姨妈巾 - 7.79元",
+      "url": "https://www.smzdm.com/p/187366525/",
+      "description": "拼多多",
+      "source": "拼多多 · 日用",
+      "platform": "拼多多",
+      "price": 7.79,
+      "price_text": "¥7.79",
+      "score": 3,
+      "tags": [
+        "拼多多",
+        "多多",
+        "日用"
+      ],
+      "published_at": "2026-12-06T11:03:32+08:00",
+      "published_ts": 1796526212,
+      "is_new": false
+    },
+    {
+      "id": "7ea46f6303d9a815",
+      "title": "青悦 10A抗菌全棉毛巾 34×74cm 100g/条（需买2条） 【京东】 【￥8.60】",
+      "url": "https://www.meidebi.com/g-6273099.html",
+      "description": "京东这款蓝色全棉毛巾售价12.6元/条，领取满24元减8元券后下单2条，合计实付17.2元，折合8.6元/条。 24元减8元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 8.6,
+      "price_text": "¥8.6",
+      "score": 2,
+      "tags": [
+        "京东",
+        "毛巾"
+      ],
+      "published_at": "2026-12-20T06:35:02+08:00",
+      "published_ts": 1797719702,
+      "is_new": true
+    },
+    {
       "id": "1cf8dcae2e0f1e7d",
       "title": "袋鼠 纯棉毛巾 120g 34×74cm（需买2条） 【京东】 【￥9.70】",
       "url": "https://www.meidebi.com/g-6272523.html",
@@ -718,32 +775,6 @@
       "published_at": "2026-12-17T01:05:08+08:00",
       "published_ts": 1797440708,
       "is_new": false
-    }
-  ],
-  "errors": [
-    {
-      "source": "拼多多 · 9.9 专区",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
-    },
-    {
-      "source": "拼多多 · 包邮",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
-    },
-    {
-      "source": "拼多多 · 日用",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
-    },
-    {
-      "source": "拼多多 · 1元",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
-    },
-    {
-      "source": "拼多多 · 垃圾袋",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
-    },
-    {
-      "source": "拼多多 · 白菜",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
