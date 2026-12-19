@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T11:24:07+08:00",
-  "count": 40,
-  "new_count": 0,
+  "generated_at": "2026-12-19T17:47:19+08:00",
+  "count": 37,
+  "new_count": 4,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -48,28 +48,6 @@
       ],
       "published_at": "2026-12-14T00:08:37+08:00",
       "published_ts": 1797178117,
-      "is_new": false
-    },
-    {
-      "id": "af81280d2829c181",
-      "title": "秋冬不冻手！萱草 穿戴式暖手宝暖贴 20片 【某猫】 【￥4.36】",
-      "url": "https://www.meidebi.com/m-6271040.html",
-      "description": "目前天猫商城萱草旗舰店20片售价￥49.9，限时立减￥31，领取￥9优惠券，浏览页面/打开详情天降限时9.8折优惠，“淘宝app-我的-顶部会员中心-一键领取天猫app21元红包”，现价购物车，再前往天猫app下单，实付新低￥4.36包邮，折0.2/片新低白菜价！ 今天可以叠加天猫app红包，低至2毛钱一片超值白菜价！口碑品牌！！这两天全国降温，多亏有这个穿戴式暖手宝，打字写字不冻手！免贴设计，使用方便，超长发热10小时，约45°C均习",
-      "source": "没得比 · 日用百货",
-      "platform": "淘宝",
-      "price": 4.36,
-      "price_text": "¥4.36",
-      "score": 9,
-      "tags": [
-        "1元",
-        "9.9",
-        "白菜价",
-        "淘宝",
-        "天猫",
-        "某猫"
-      ],
-      "published_at": "2026-12-11T00:20:35+08:00",
-      "published_ts": 1796919635,
       "is_new": false
     },
     {
@@ -196,24 +174,24 @@
       "is_new": false
     },
     {
-      "id": "fdee2e9f1ea2303b",
-      "title": "10A级抗菌！三利 10A抗菌云朵糯曦吸水干发帽* 2条 【京东】 【￥4.95】",
-      "url": "https://www.meidebi.com/g-6271051.html",
-      "description": "10A级抗菌，速吸护发，秋冬洗头刚需！目前京东商城三利毛巾浴巾旗舰店 2条售价19.9元，领取19-10元优惠券，下单2件，实付低至9.9元，折4.95元/条新低价。三利 10A抗菌云朵糯曦吸水干发帽，货号：vh241-1，10A级抗菌科技，100次耐水洗。采用桔瓣式技术将长丝分成8瓣，使纤维面积增大，织物中空隙增多，借助毛细管芯作用增强吸水效果。采用活性环保印染，不易掉色，是宝宝也能用的安全毛巾。国家A类标准，4大不添加。 领取19减",
+      "id": "ccb1492380316a42",
+      "title": "施巴 U先 净颜洁肤沐浴露50mL＋控油养护洗发露50mL 【某猫】 【￥7.84】",
+      "url": "https://www.meidebi.com/m-6272969.html",
+      "description": "天猫施巴官方旗舰店这套洗护组合活动价29.9元。先领满29元减22元券，再用淘宝App打开商品详情页，点右上角「…」，进入「淘金币」里的「足迹加抵」，将套装加入购物车。下单1套，用淘金币再抵0.06元，实付7.84元包邮。 满29元减22元",
       "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 4.95,
-      "price_text": "¥4.95",
-      "score": 6,
+      "platform": "淘宝",
+      "price": 7.84,
+      "price_text": "¥7.84",
+      "score": 5,
       "tags": [
         "9.9",
-        "0元",
-        "京东",
-        "毛巾"
+        "淘宝",
+        "天猫",
+        "某猫"
       ],
-      "published_at": "2026-12-11T01:04:59+08:00",
-      "published_ts": 1796922299,
-      "is_new": false
+      "published_at": "2026-12-19T22:26:04+08:00",
+      "published_ts": 1797690364,
+      "is_new": true
     },
     {
       "id": "a7ff2432c7fa6ed0",
@@ -353,6 +331,25 @@
       "is_new": false
     },
     {
+      "id": "64eb5caa8a7bb747",
+      "title": "稻草熊 杂物收纳篮 象牙白大号 2个装 【京东】 【￥7.45】",
+      "url": "https://www.meidebi.com/g-6272972.html",
+      "description": "京东百亿补贴活动价14.9元，选择象牙白大号2个装，领取满1元打5折优惠券，下单1组，2个收纳篮合计实付7.45元包邮。 满1元打5折",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 7.45,
+      "price_text": "¥7.45",
+      "score": 4,
+      "tags": [
+        "1元",
+        "京东",
+        "收纳"
+      ],
+      "published_at": "2026-12-19T22:30:53+08:00",
+      "published_ts": 1797690653,
+      "is_new": true
+    },
+    {
       "id": "c68bc4fa37cbe49d",
       "title": "洁云 5包*80抽 纯水湿巾0敏配方温和亲肤手口 【某猫】 【￥8.41】",
       "url": "https://www.meidebi.com/m-6272610.html",
@@ -486,61 +483,42 @@
       "is_new": false
     },
     {
-      "id": "cb93c1cea541b44a",
-      "title": "稻草熊 桌面杂物收纳篮 超大号 【京东】 【￥6.45】",
-      "url": "https://www.meidebi.com/g-6271003.html",
-      "description": "百亿补贴：京东旗舰店限时秒杀，10号0点开始，领取5折券，5折到手6.45元，近期好价包邮到家！ 友情提示：喜欢的一定记得先点收藏再点值，防止活动开始错过。 领取5折优惠券",
+      "id": "7249fac832e90c00",
+      "title": "简禾 厨房清洁湿巾 80抽/包（需买3包） 【京东】 【￥4.33】",
+      "url": "https://www.meidebi.com/g-6272966.html",
+      "description": "京东选择220×180mm的80抽单包装，每包6.66元。领取满17减7元优惠券后下单3包，合计实付12.98元，折合4.33元/包。 满17减7元",
       "source": "没得比 · 日用百货",
       "platform": "京东",
-      "price": 6.45,
-      "price_text": "¥6.45",
-      "score": 4,
+      "price": 4.33,
+      "price_text": "¥4.33",
+      "score": 3,
       "tags": [
-        "秒杀",
         "京东",
-        "收纳"
+        "厨房",
+        "清洁"
       ],
-      "published_at": "2026-12-10T22:20:47+08:00",
-      "published_ts": 1796912447,
-      "is_new": false
+      "published_at": "2026-12-19T21:44:07+08:00",
+      "published_ts": 1797687847,
+      "is_new": true
     },
     {
-      "id": "4bd8ddc2e2529e91",
-      "title": "飞傲 9.9限量活动 飞傲JF11有线耳机HIFI红透不带麦版入耳式 - 9.9元",
-      "url": "https://www.smzdm.com/p/187329892/",
-      "description": "拼多多",
-      "source": "拼多多 · 9.9 专区",
-      "platform": "拼多多",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 4,
+      "id": "b23c7670bd68373e",
+      "title": "新客专享：洁云 纯水湿巾 80抽×5包 【某猫】 【￥6.57】",
+      "url": "https://www.meidebi.com/m-6272962.html",
+      "description": "先领满6减6元优惠券和3元新客福袋，再到“我的淘宝”进入会员中心，从省钱卡领取满15减3元券。在天猫App搜索“超神卡”领家清9折券，进入天猫超市超级补贴频道搜索“洁云”，选80抽×5包装下单1件，享24.9元补贴。付款9.57元后返3元猫超红包，折合6.57元。 满6元减6元",
+      "source": "没得比 · 日用百货",
+      "platform": "淘宝",
+      "price": 6.57,
+      "price_text": "¥6.57",
+      "score": 3,
       "tags": [
-        "9.9",
-        "拼多多",
-        "多多"
+        "淘宝",
+        "天猫",
+        "某猫"
       ],
-      "published_at": "2026-12-05T17:16:54+08:00",
-      "published_ts": 1796462214,
-      "is_new": false
-    },
-    {
-      "id": "5dd498c201813a2e",
-      "title": "奥迪 天然新疆和田玉白菜白财招财手机链钥匙链 - 9.9元",
-      "url": "https://www.smzdm.com/p/187330901/",
-      "description": "拼多多",
-      "source": "拼多多 · 白菜",
-      "platform": "拼多多",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 4,
-      "tags": [
-        "9.9",
-        "拼多多",
-        "多多"
-      ],
-      "published_at": "2026-12-05T16:52:08+08:00",
-      "published_ts": 1796460728,
-      "is_new": false
+      "published_at": "2026-12-19T21:20:53+08:00",
+      "published_ts": 1797686453,
+      "is_new": true
     },
     {
       "id": "81ab35dc1923a6e1",
@@ -653,25 +631,6 @@
       "is_new": false
     },
     {
-      "id": "a366e1c2d44a27f6",
-      "title": "花王乐而雅零触感超薄透气好吸收量多日用卫生巾25cm32片姨妈巾 - 7.79元",
-      "url": "https://www.smzdm.com/p/187366525/",
-      "description": "拼多多",
-      "source": "拼多多 · 日用",
-      "platform": "拼多多",
-      "price": 7.79,
-      "price_text": "¥7.79",
-      "score": 3,
-      "tags": [
-        "拼多多",
-        "多多",
-        "日用"
-      ],
-      "published_at": "2026-12-06T11:03:32+08:00",
-      "published_ts": 1796526212,
-      "is_new": false
-    },
-    {
       "id": "1cf8dcae2e0f1e7d",
       "title": "袋鼠 纯棉毛巾 120g 34×74cm（需买2条） 【京东】 【￥9.70】",
       "url": "https://www.meidebi.com/g-6272523.html",
@@ -744,24 +703,6 @@
       "is_new": false
     },
     {
-      "id": "0b3793efdc422a4b",
-      "title": "把26年一切不如意统统蹭掉！国货严选 新年水晶绒入户门地垫 多款 【某宝】 【￥8.62】",
-      "url": "https://www.meidebi.com/m-6269781.html",
-      "description": "目前天猫商城国货严选旗舰店售价￥33.64起，可使用￥23优惠券，APP端下拉至详情页面至点击享大额补贴图片处进入购买，淘金币可抵扣2.02元，实付￥8.62包邮起，多款多规格可选，价格略有不同。 红色喜庆水晶绒入户门垫，加厚防滑底+高密绒面，踩感柔软不掉毛，回家就要蹭一蹭，把26年一切不如意统统蹭掉！ 满33元减23元",
-      "source": "没得比 · 家居家装",
-      "platform": "天猫",
-      "price": 8.62,
-      "price_text": "¥8.62",
-      "score": 2,
-      "tags": [
-        "天猫",
-        "某宝"
-      ],
-      "published_at": "2026-12-05T17:37:35+08:00",
-      "published_ts": 1796463455,
-      "is_new": false
-    },
-    {
       "id": "14daacb131760108",
       "title": "维德 等渗海盐水鼻腔喷雾 100ml/瓶（需买2瓶） 【京东】 【￥8.40】",
       "url": "https://www.meidebi.com/g-6272418.html",
@@ -777,6 +718,32 @@
       "published_at": "2026-12-17T01:05:08+08:00",
       "published_ts": 1797440708,
       "is_new": false
+    }
+  ],
+  "errors": [
+    {
+      "source": "拼多多 · 9.9 专区",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
+    },
+    {
+      "source": "拼多多 · 包邮",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
+    },
+    {
+      "source": "拼多多 · 日用",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
+    },
+    {
+      "source": "拼多多 · 1元",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
+    },
+    {
+      "source": "拼多多 · 垃圾袋",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
+    },
+    {
+      "source": "拼多多 · 白菜",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
