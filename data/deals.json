@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T15:27:08+08:00",
-  "count": 40,
-  "new_count": 1,
+  "generated_at": "2026-12-20T21:59:37+08:00",
+  "count": 43,
+  "new_count": 5,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -71,6 +71,27 @@
       "published_at": "2026-12-14T05:39:51+08:00",
       "published_ts": 1797197991,
       "is_new": false
+    },
+    {
+      "id": "c5bec5d82db8c2e7",
+      "title": "88VIP：立白 小苍兰香氛洗衣液 1kg 【某猫】 【￥7.95】",
+      "url": "https://www.meidebi.com/m-6273194.html",
+      "description": "先领0.45元淘礼金，再打开淘宝App，进入「我的淘宝」→「88VIP会员中心」→「淘宝秒杀」，领取满6减3元补贴券。下拉商品详情页，从「淘宝秒杀」频道加购1件，叠加秒杀直降3.5元，实付7.95元。再用淘金币抵0.14元，到手7.81元。 0.45元淘礼金",
+      "source": "没得比 · 日用百货",
+      "platform": "淘宝",
+      "price": 7.95,
+      "price_text": "¥7.95",
+      "score": 7,
+      "tags": [
+        "1元",
+        "秒杀",
+        "淘宝",
+        "某猫",
+        "洗衣液"
+      ],
+      "published_at": "2026-12-21T04:15:27+08:00",
+      "published_ts": 1797797727,
+      "is_new": true
     },
     {
       "id": "7a5f687f15b4ecda",
@@ -192,6 +213,44 @@
       "published_at": "2026-12-16T17:27:29+08:00",
       "published_ts": 1797413249,
       "is_new": false
+    },
+    {
+      "id": "f1c0c8ac2df1471b",
+      "title": "米良品 万向防溅水龙头延长管 1个装 【京东】 【￥9.90】",
+      "url": "https://www.meidebi.com/g-6273155.html",
+      "description": "京东这款水龙头延长管售价14.90元，先领满10减5元优惠券，再下单1件，实付9.90元。 满10减5元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 5,
+      "tags": [
+        "9.9",
+        "0元",
+        "京东"
+      ],
+      "published_at": "2026-12-21T00:44:52+08:00",
+      "published_ts": 1797785092,
+      "is_new": true
+    },
+    {
+      "id": "2d85980c67ce0e8b",
+      "title": "米良品 16合1折叠螺丝刀套装 【京东】 【￥9.90】",
+      "url": "https://www.meidebi.com/g-6273154.html",
+      "description": "京东这款米良品折叠螺丝刀套装售价14.90元，领取满10减5元优惠券，下单1套实付9.90元。 满10减5元",
+      "source": "没得比 · 家居家装",
+      "platform": "京东",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 5,
+      "tags": [
+        "9.9",
+        "0元",
+        "京东"
+      ],
+      "published_at": "2026-12-21T00:43:37+08:00",
+      "published_ts": 1797785017,
+      "is_new": true
     },
     {
       "id": "ccb1492380316a42",
@@ -332,23 +391,23 @@
       "is_new": false
     },
     {
-      "id": "0d66f98dfddf132c",
-      "title": "按压充气！米良品 便携U型护颈枕 【京东】 【￥9.90】",
-      "url": "https://www.meidebi.com/g-6270038.html",
-      "description": "京东U型枕单件售价14.90元，领满10减5元券，买1件实付9.90元。按压充气，适合坐飞机、长途车或午休时随身备一个。 满10减5元",
-      "source": "没得比 · 家居家装",
+      "id": "f68d6f152e746586",
+      "title": "洁成 点断式保鲜袋 20×30cm 400只/卷（需买3卷） 【京东】 【￥6.47】",
+      "url": "https://www.meidebi.com/g-6273159.html",
+      "description": "京东这款保鲜袋售价9.80元/卷，先领满29减10元优惠券，再下单3卷，实付19.40元，折合每卷6.47元。每卷400只，3卷共1200只。 满29减10元",
+      "source": "没得比 · 日用百货",
       "platform": "京东",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 5,
+      "price": 6.47,
+      "price_text": "¥6.47",
+      "score": 4,
       "tags": [
-        "9.9",
         "0元",
-        "京东"
+        "京东",
+        "保鲜袋"
       ],
-      "published_at": "2026-12-06T21:48:27+08:00",
-      "published_ts": 1796564907,
-      "is_new": false
+      "published_at": "2026-12-21T01:05:15+08:00",
+      "published_ts": 1797786315,
+      "is_new": true
     },
     {
       "id": "a78f7b618f045981",
@@ -367,7 +426,7 @@
       ],
       "published_at": "2026-12-20T21:21:46+08:00",
       "published_ts": 1797772906,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "64eb5caa8a7bb747",
@@ -670,6 +729,24 @@
       "is_new": false
     },
     {
+      "id": "333aa66863cfec85",
+      "title": "维德 黑色一次性医用外科口罩 50只/份（需买2份） 【京东】 【￥8.00】",
+      "url": "https://www.meidebi.com/g-6273183.html",
+      "description": "京东黑色款每份10.5元，先领满19减5元优惠券，下单2份实付16元，折合每份8元。每份5包，共到手10包、100只。 满19减5元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 8.0,
+      "price_text": "¥8",
+      "score": 2,
+      "tags": [
+        "京东",
+        "一次性"
+      ],
+      "published_at": "2026-12-21T03:25:14+08:00",
+      "published_ts": 1797794714,
+      "is_new": true
+    },
+    {
       "id": "7ea46f6303d9a815",
       "title": "青悦 10A抗菌全棉毛巾 34×74cm 100g/条（需买2条） 【京东】 【￥8.60】",
       "url": "https://www.meidebi.com/g-6273099.html",
@@ -742,24 +819,6 @@
       "is_new": false
     },
     {
-      "id": "f46e5548c0d8a671",
-      "title": "洁成 保鲜袋 点断式 大卷装 20*30cm*400只 【京东】 【￥6.80】",
-      "url": "https://www.meidebi.com/g-6271231.html",
-      "description": "京东此款目前活动售价9.8元，下单领取满9减3元优惠券，下单1件，实付低至6.8元，到手共400只，历史低价。 领取9减3优惠券",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 6.8,
-      "price_text": "¥6.8",
-      "score": 2,
-      "tags": [
-        "京东",
-        "保鲜袋"
-      ],
-      "published_at": "2026-12-11T23:43:54+08:00",
-      "published_ts": 1797003834,
-      "is_new": false
-    },
-    {
       "id": "14daacb131760108",
       "title": "维德 等渗海盐水鼻腔喷雾 100ml/瓶（需买2瓶） 【京东】 【￥8.40】",
       "url": "https://www.meidebi.com/g-6272418.html",
@@ -775,6 +834,16 @@
       "published_at": "2026-12-17T01:05:08+08:00",
       "published_ts": 1797440708,
       "is_new": false
+    }
+  ],
+  "errors": [
+    {
+      "source": "拼多多 · 1元",
+      "error": "HTTPSConnectionPool(host='rsshub.woodland.cafe', port=443): Read timed out. (read timeout=15)"
+    },
+    {
+      "source": "拼多多 · 垃圾袋",
+      "error": "HTTPSConnectionPool(host='rsshub.woodland.cafe', port=443): Read timed out. (read timeout=15)"
     }
   ]
 }
