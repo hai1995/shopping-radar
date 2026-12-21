@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T16:13:51+08:00",
-  "count": 46,
-  "new_count": 4,
+  "generated_at": "2026-12-22T02:29:51+08:00",
+  "count": 48,
+  "new_count": 2,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -48,7 +48,7 @@
       ],
       "published_at": "2026-12-21T18:09:58+08:00",
       "published_ts": 1797847798,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5fb66c7a174da639",
@@ -94,6 +94,27 @@
       "published_at": "2026-12-14T05:39:51+08:00",
       "published_ts": 1797197991,
       "is_new": false
+    },
+    {
+      "id": "54c1424d369852f4",
+      "title": "洁成 加厚背心式垃圾袋 50×65cm 50只/包（需买5包） 【京东】 【￥2.52】",
+      "url": "https://www.meidebi.com/g-6273453.html",
+      "description": "京东这款洁成垃圾袋售价5.90元/包，先领满29元减10元清洁用具券，再加入店铺会员享立减1元。选择50×65cm双面2丝款，下单5包叠加满1件打8折优惠，250只共实付12.60元，折合每包2.52元。 满29元减10元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 2.52,
+      "price_text": "¥2.52",
+      "score": 7,
+      "tags": [
+        "1元",
+        "0元",
+        "京东",
+        "垃圾袋",
+        "清洁"
+      ],
+      "published_at": "2026-12-22T03:45:08+08:00",
+      "published_ts": 1797882308,
+      "is_new": true
     },
     {
       "id": "c5bec5d82db8c2e7",
@@ -394,6 +415,25 @@
       "is_new": false
     },
     {
+      "id": "98aa4ae347f4fd15",
+      "title": "卡布 星空城堡 婴儿手口湿巾 80抽 【某猫】 【￥1.90】",
+      "url": "https://www.meidebi.com/m-6273418.html",
+      "description": "天猫卡布母婴专营店这款80抽手口湿巾活动价3.90元，先领2元淘礼金，再下单1包，实付1.90元。淘礼金每日限量，领完即止。 2元淘礼金",
+      "source": "没得比 · 日用百货",
+      "platform": "天猫",
+      "price": 1.9,
+      "price_text": "¥1.9",
+      "score": 4,
+      "tags": [
+        "0元",
+        "天猫",
+        "某猫"
+      ],
+      "published_at": "2026-12-22T01:30:01+08:00",
+      "published_ts": 1797874201,
+      "is_new": true
+    },
+    {
       "id": "9c359079d6024dff",
       "title": "袋鼠 A类新疆全棉加厚毛巾 34×74cm 100g/条（需买2条） 【京东】 【￥8.80】",
       "url": "https://www.meidebi.com/g-6273284.html",
@@ -410,7 +450,7 @@
       ],
       "published_at": "2026-12-21T18:25:09+08:00",
       "published_ts": 1797848709,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f68d6f152e746586",
@@ -600,7 +640,7 @@
       ],
       "published_at": "2026-12-21T23:04:50+08:00",
       "published_ts": 1797865490,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "50a82e96d7be29fe",
@@ -873,7 +913,7 @@
       ],
       "published_at": "2026-12-21T18:52:42+08:00",
       "published_ts": 1797850362,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "14daacb131760108",
@@ -891,6 +931,32 @@
       "published_at": "2026-12-17T01:05:08+08:00",
       "published_ts": 1797440708,
       "is_new": false
+    }
+  ],
+  "errors": [
+    {
+      "source": "拼多多 · 9.9 专区",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
+    },
+    {
+      "source": "拼多多 · 包邮",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
+    },
+    {
+      "source": "拼多多 · 日用",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
+    },
+    {
+      "source": "拼多多 · 1元",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
+    },
+    {
+      "source": "拼多多 · 垃圾袋",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
+    },
+    {
+      "source": "拼多多 · 白菜",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
