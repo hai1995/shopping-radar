@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T09:45:39+08:00",
-  "count": 44,
-  "new_count": 1,
+  "generated_at": "2026-12-21T16:13:51+08:00",
+  "count": 46,
+  "new_count": 4,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -26,6 +26,29 @@
       "published_at": "2026-12-14T05:05:12+08:00",
       "published_ts": 1797195912,
       "is_new": false
+    },
+    {
+      "id": "cef7549b171fd404",
+      "title": "乔迁之喜、过年待客都可以用上！富强 加厚喜庆一次性纸杯 100只 【某猫】 【￥8.90】",
+      "url": "https://www.meidebi.com/m-6273277.html",
+      "description": "目前天猫旗舰店100个售价￥19.9，可使用11元优惠券，实付新低￥8.9包邮。另有家居款可用10元券，折后同价！ 乔迁之喜、过年待客都可以用上！隔热防烫，健康无味，沸水不怕软，隔热能拿住，喜庆有温度。 满11元减11元",
+      "source": "没得比 · 日用百货",
+      "platform": "天猫",
+      "price": 8.9,
+      "price_text": "¥8.9",
+      "score": 10,
+      "tags": [
+        "1元",
+        "9.9",
+        "0元",
+        "天猫",
+        "某猫",
+        "一次性",
+        "家居"
+      ],
+      "published_at": "2026-12-21T18:09:58+08:00",
+      "published_ts": 1797847798,
+      "is_new": true
     },
     {
       "id": "5fb66c7a174da639",
@@ -132,26 +155,6 @@
       ],
       "published_at": "2026-12-15T18:23:18+08:00",
       "published_ts": 1797330198,
-      "is_new": false
-    },
-    {
-      "id": "664ff5e9d24a4504",
-      "title": "禧天龙 防肩角加粗衣架 灰色10只装 【京东】 【￥7.92】",
-      "url": "https://www.meidebi.com/g-6271394.html",
-      "description": "京东选灰色升级款加粗衣架10只装，活动价19.90元。先领满1元享8折补贴券，叠加单件减8元，下单1套实付7.92元。 满1元享8折补贴券",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 7.92,
-      "price_text": "¥7.92",
-      "score": 7,
-      "tags": [
-        "1元",
-        "9.9",
-        "0元",
-        "京东"
-      ],
-      "published_at": "2026-12-12T18:43:20+08:00",
-      "published_ts": 1797072200,
       "is_new": false
     },
     {
@@ -391,6 +394,25 @@
       "is_new": false
     },
     {
+      "id": "9c359079d6024dff",
+      "title": "袋鼠 A类新疆全棉加厚毛巾 34×74cm 100g/条（需买2条） 【京东】 【￥8.80】",
+      "url": "https://www.meidebi.com/g-6273284.html",
+      "description": "京东售价11.80元/条，领取满22减6元店铺券，选择34×74cm、100g款下单2条，券后实付17.60元，折合每条8.80元。 满22减6元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 8.8,
+      "price_text": "¥8.8",
+      "score": 4,
+      "tags": [
+        "0元",
+        "京东",
+        "毛巾"
+      ],
+      "published_at": "2026-12-21T18:25:09+08:00",
+      "published_ts": 1797848709,
+      "is_new": true
+    },
+    {
       "id": "f68d6f152e746586",
       "title": "洁成 点断式保鲜袋 20×30cm 400只/卷（需买3卷） 【京东】 【￥6.47】",
       "url": "https://www.meidebi.com/g-6273159.html",
@@ -562,23 +584,23 @@
       "is_new": false
     },
     {
-      "id": "f164d122d5174560",
-      "title": "三利 7A抗菌纯棉毛巾 30×60cm/条（需买4条） 【京东】 【￥6.40】",
-      "url": "https://www.meidebi.com/g-6271374.html",
-      "description": "京东选皓月灰30×60cm单条装，每条11.90元。先领满47减22元店铺券，一次下单4条实付25.60元，折合6.40元/条。 满47减22元店铺券",
+      "id": "c9382b797b4b6889",
+      "title": "蜀中秀坊 香氛内衣洗衣液 深层洁净款 520克 整袋装 【某猫】 【￥1.19】",
+      "url": "https://www.meidebi.com/m-6273363.html",
+      "description": "天猫精选此款目前活动售价5.19元，新增淘礼金（10-24点），立减2元，实付低至1.19元",
       "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 6.4,
-      "price_text": "¥6.4",
-      "score": 4,
+      "platform": "天猫",
+      "price": 1.19,
+      "price_text": "¥1.19",
+      "score": 3,
       "tags": [
-        "0元",
-        "京东",
-        "毛巾"
+        "天猫",
+        "某猫",
+        "洗衣液"
       ],
-      "published_at": "2026-12-12T17:40:46+08:00",
-      "published_ts": 1797068446,
-      "is_new": false
+      "published_at": "2026-12-21T23:04:50+08:00",
+      "published_ts": 1797865490,
+      "is_new": true
     },
     {
       "id": "50a82e96d7be29fe",
@@ -596,7 +618,7 @@
       ],
       "published_at": "2026-12-21T17:35:19+08:00",
       "published_ts": 1797845719,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7249fac832e90c00",
@@ -837,6 +859,23 @@
       "is_new": false
     },
     {
+      "id": "3cf0e17c5058f8ce",
+      "title": "京东试用：西门子 皓彩雅白 10A正五孔插座面板 【京东】 【￥2.87】",
+      "url": "https://www.meidebi.com/g-6273290.html",
+      "description": "京东活动价11.64元。复制「西门子 皓彩雅白 10A正五孔插座面板」，进入京东「试用领取」频道搜索，找到对应款后从频道下单1件，实付2.87元。",
+      "source": "没得比 · 家居家装",
+      "platform": "京东",
+      "price": 2.87,
+      "price_text": "¥2.87",
+      "score": 1,
+      "tags": [
+        "京东"
+      ],
+      "published_at": "2026-12-21T18:52:42+08:00",
+      "published_ts": 1797850362,
+      "is_new": true
+    },
+    {
       "id": "14daacb131760108",
       "title": "维德 等渗海盐水鼻腔喷雾 100ml/瓶（需买2瓶） 【京东】 【￥8.40】",
       "url": "https://www.meidebi.com/g-6272418.html",
@@ -852,32 +891,6 @@
       "published_at": "2026-12-17T01:05:08+08:00",
       "published_ts": 1797440708,
       "is_new": false
-    }
-  ],
-  "errors": [
-    {
-      "source": "拼多多 · 9.9 专区",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
-    },
-    {
-      "source": "拼多多 · 包邮",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
-    },
-    {
-      "source": "拼多多 · 日用",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
-    },
-    {
-      "source": "拼多多 · 1元",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
-    },
-    {
-      "source": "拼多多 · 垃圾袋",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
-    },
-    {
-      "source": "拼多多 · 白菜",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
