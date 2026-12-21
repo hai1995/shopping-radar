@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T06:03:05+08:00",
-  "count": 43,
-  "new_count": 0,
+  "generated_at": "2026-12-21T09:45:39+08:00",
+  "count": 44,
+  "new_count": 1,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -579,6 +579,24 @@
       "published_at": "2026-12-12T17:40:46+08:00",
       "published_ts": 1797068446,
       "is_new": false
+    },
+    {
+      "id": "50a82e96d7be29fe",
+      "title": "盒边 豆腐猫砂 2kg 【京东】 【￥9.90】",
+      "url": "https://www.meidebi.com/g-6273256.html",
+      "description": "京东此款目前活动售价13.9元，参与55减16元优惠活动，下单4件，实付低至39.6元。",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 3,
+      "tags": [
+        "9.9",
+        "京东"
+      ],
+      "published_at": "2026-12-21T17:35:19+08:00",
+      "published_ts": 1797845719,
+      "is_new": true
     },
     {
       "id": "7249fac832e90c00",
