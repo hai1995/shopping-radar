@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T16:18:56+08:00",
+  "generated_at": "2026-12-23T00:24:24+08:00",
   "count": 50,
-  "new_count": 5,
+  "new_count": 1,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -48,7 +48,7 @@
       ],
       "published_at": "2026-12-22T19:47:44+08:00",
       "published_ts": 1797940064,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "cef7549b171fd404",
@@ -71,29 +71,6 @@
       ],
       "published_at": "2026-12-21T18:09:58+08:00",
       "published_ts": 1797847798,
-      "is_new": false
-    },
-    {
-      "id": "5fb66c7a174da639",
-      "title": "鸥露 加厚厨房纸巾 60抽×6包 【某猫】 【￥8.91】",
-      "url": "https://www.meidebi.com/m-6271666.html",
-      "description": "天猫鸥露旗舰店活动价23.90元，享官方限时补贴14元。打开淘宝 App，下拉商品详情，点击「百亿9折金刚券」图片领券，选60抽×6包装下单1件，实付8.91元包邮。",
-      "source": "没得比 · 日用百货",
-      "platform": "淘宝",
-      "price": 8.91,
-      "price_text": "¥8.91",
-      "score": 9,
-      "tags": [
-        "1元",
-        "0元",
-        "淘宝",
-        "天猫",
-        "某猫",
-        "纸巾",
-        "厨房"
-      ],
-      "published_at": "2026-12-14T00:08:37+08:00",
-      "published_ts": 1797178117,
       "is_new": false
     },
     {
@@ -219,7 +196,7 @@
       ],
       "published_at": "2026-12-22T22:59:59+08:00",
       "published_ts": 1797951599,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6e59414e6b53e7fc",
@@ -282,6 +259,26 @@
       "is_new": false
     },
     {
+      "id": "03a6050fcece0fba",
+      "title": "斑布 6D立体压花竹浆抽纸 S码 3层60抽×8包 【某猫】 【￥5.90】",
+      "url": "https://www.meidebi.com/m-6273705.html",
+      "description": "天猫斑布旗舰店这款抽纸售价29.9元，先领取2元淘礼金，选择S码3层60抽×8包装下单1件，叠加22元限时补贴，实付5.9元包邮。",
+      "source": "没得比 · 日用百货",
+      "platform": "天猫",
+      "price": 5.9,
+      "price_text": "¥5.9",
+      "score": 5,
+      "tags": [
+        "9.9",
+        "天猫",
+        "某猫",
+        "抽纸"
+      ],
+      "published_at": "2026-12-23T04:37:01+08:00",
+      "published_ts": 1797971821,
+      "is_new": true
+    },
+    {
       "id": "03e1537efffc54b6",
       "title": "限新客：洁云 纯水湿巾 80抽×5包 【某猫】 【￥8.41】",
       "url": "https://www.meidebi.com/m-6273588.html",
@@ -299,7 +296,7 @@
       ],
       "published_at": "2026-12-22T20:04:24+08:00",
       "published_ts": 1797941064,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f1c0c8ac2df1471b",
@@ -474,7 +471,7 @@
       ],
       "published_at": "2026-12-22T18:22:07+08:00",
       "published_ts": 1797934927,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "98aa4ae347f4fd15",
@@ -664,7 +661,7 @@
       ],
       "published_at": "2026-12-22T18:07:10+08:00",
       "published_ts": 1797934030,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c9382b797b4b6889",
