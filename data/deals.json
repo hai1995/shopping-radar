@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T00:11:55+08:00",
+  "generated_at": "2026-12-24T05:45:37+08:00",
   "count": 51,
-  "new_count": 1,
+  "new_count": 0,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -615,7 +615,7 @@
       ],
       "published_at": "2026-12-24T07:03:41+08:00",
       "published_ts": 1798067021,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c0cc827de7c30f14",
