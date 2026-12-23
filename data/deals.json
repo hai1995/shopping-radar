@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T05:46:40+08:00",
-  "count": 50,
-  "new_count": 0,
+  "generated_at": "2026-12-23T09:54:48+08:00",
+  "count": 51,
+  "new_count": 2,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -177,6 +177,26 @@
       "published_at": "2026-12-15T18:23:18+08:00",
       "published_ts": 1797330198,
       "is_new": false
+    },
+    {
+      "id": "26b82d563e3b2bd6",
+      "title": "洁成 加厚手提垃圾袋 50×65cm 50只 【京东】 【￥2.71】",
+      "url": "https://www.meidebi.com/g-6273785.html",
+      "description": "京东此款目前活动售价5.97元，领取29-10元优惠券，下单拍5件，折2.71元/件，实付低至13.58元。 领取29减10优惠券",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 2.71,
+      "price_text": "¥2.71",
+      "score": 6,
+      "tags": [
+        "1元",
+        "0元",
+        "京东",
+        "垃圾袋"
+      ],
+      "published_at": "2026-12-23T17:45:02+08:00",
+      "published_ts": 1798019102,
+      "is_new": true
     },
     {
       "id": "ff2818ace1de2f3c",
@@ -416,25 +436,6 @@
       "is_new": false
     },
     {
-      "id": "a3d5c5aadbbe02f1",
-      "title": "米良品 全铜重力防臭地漏芯 【京东】 【￥9.90】",
-      "url": "https://www.meidebi.com/g-6271690.html",
-      "description": "京东活动价14.90元，领取满10减5元券后下单1件，实付9.90元。该款为全铜重力防臭地漏芯。 满10减5元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 5,
-      "tags": [
-        "9.9",
-        "0元",
-        "京东"
-      ],
-      "published_at": "2026-12-14T00:34:24+08:00",
-      "published_ts": 1797179664,
-      "is_new": false
-    },
-    {
       "id": "97aa49e10c137a2a",
       "title": "太力 小号密封保鲜袋 40只 【某猫】 【￥4.90】",
       "url": "https://www.meidebi.com/m-6271133.html",
@@ -453,6 +454,25 @@
       "published_at": "2026-12-11T17:09:24+08:00",
       "published_ts": 1796980164,
       "is_new": false
+    },
+    {
+      "id": "c8334cb1470a3406",
+      "title": "爱尔卫 加厚抽绳垃圾袋 5卷75只 45×50cm 【京东】 【￥8.80】",
+      "url": "https://www.meidebi.com/g-6273777.html",
+      "description": "京东此款11.8元，领取20-6元优惠券，拍2件到手17.6元，折8.80元一件，好价可入。 满20减6元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 8.8,
+      "price_text": "¥8.8",
+      "score": 4,
+      "tags": [
+        "0元",
+        "京东",
+        "垃圾袋"
+      ],
+      "published_at": "2026-12-23T17:33:04+08:00",
+      "published_ts": 1798018384,
+      "is_new": true
     },
     {
       "id": "69eaf332d6520164",
