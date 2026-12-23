@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T16:31:47+08:00",
-  "count": 50,
-  "new_count": 2,
+  "generated_at": "2026-12-24T00:11:55+08:00",
+  "count": 51,
+  "new_count": 1,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -600,6 +600,24 @@
       "is_new": false
     },
     {
+      "id": "baedbb4adb346101",
+      "title": "立白 大师香氛女士内衣洗衣皂 102g×4块 【京东】 【￥6.56】",
+      "url": "https://www.meidebi.com/g-6274011.html",
+      "description": "京东这款立白内衣洗衣皂售价9.9元，先在商品详情页领取满3.01减3元优惠券，选择102g×4块装下单1件，叠加5%国家补贴后实付6.56元，折合每块1.64元。",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 6.56,
+      "price_text": "¥6.56",
+      "score": 3,
+      "tags": [
+        "9.9",
+        "京东"
+      ],
+      "published_at": "2026-12-24T07:03:41+08:00",
+      "published_ts": 1798067021,
+      "is_new": true
+    },
+    {
       "id": "c0cc827de7c30f14",
       "title": "吸油加厚厨房纸巾 280张×1提 【京东】 【￥1.39】",
       "url": "https://www.meidebi.com/g-6273551.html",
@@ -819,7 +837,7 @@
       ],
       "published_at": "2026-12-23T18:28:33+08:00",
       "published_ts": 1798021713,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "333aa66863cfec85",
@@ -926,7 +944,7 @@
       ],
       "published_at": "2026-12-23T22:37:58+08:00",
       "published_ts": 1798036678,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3cf0e17c5058f8ce",
