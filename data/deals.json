@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T10:08:49+08:00",
-  "count": 55,
-  "new_count": 4,
+  "generated_at": "2026-12-24T17:42:34+08:00",
+  "count": 56,
+  "new_count": 2,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -234,6 +234,26 @@
       "is_new": false
     },
     {
+      "id": "120a63fadc138055",
+      "title": "洁成 加厚背心式垃圾袋 中号 45×62cm 50只/包（需买5包） 【京东】 【￥2.48】",
+      "url": "https://www.meidebi.com/g-6274091.html",
+      "description": "京东售价5.9元/包，先领满29减10元清洁用具券，领取后3天内选中号50只装下单5包，叠加满1件打7.6折活动，合计250只实付12.42元，折合约2.48元/包。 满29减10元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 2.48,
+      "price_text": "¥2.48",
+      "score": 5,
+      "tags": [
+        "0元",
+        "京东",
+        "垃圾袋",
+        "清洁"
+      ],
+      "published_at": "2026-12-24T19:26:39+08:00",
+      "published_ts": 1798111599,
+      "is_new": true
+    },
+    {
       "id": "03a6050fcece0fba",
       "title": "斑布 6D立体压花竹浆抽纸 S码 3层60抽×8包 【某猫】 【￥5.90】",
       "url": "https://www.meidebi.com/m-6273705.html",
@@ -352,25 +372,6 @@
       "is_new": false
     },
     {
-      "id": "d439d7d2c5faf8d5",
-      "title": "夕纪 加厚毛绒马桶坐垫 粉色小狗 1个装（需买2件） 【京东】 【￥9.90】",
-      "url": "https://www.meidebi.com/g-6272014.html",
-      "description": "京东这款夕纪加厚毛绒马桶坐垫售价19.90元/个。先领满39减20元店铺券，选择粉色小狗1个装，下单2件实付19.80元，折合9.90元/个。 满39减20元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 5,
-      "tags": [
-        "9.9",
-        "0元",
-        "京东"
-      ],
-      "published_at": "2026-12-15T08:16:16+08:00",
-      "published_ts": 1797293776,
-      "is_new": false
-    },
-    {
       "id": "97aa49e10c137a2a",
       "title": "太力 小号密封保鲜袋 40只 【某猫】 【￥4.90】",
       "url": "https://www.meidebi.com/m-6271133.html",
@@ -391,6 +392,25 @@
       "is_new": false
     },
     {
+      "id": "2d0008eaada8fa95",
+      "title": "够用一年！洁成 加厚1丝免撕抽绳垃圾袋 50*45cm/150只 【京东】 【￥9.90】",
+      "url": "https://www.meidebi.com/g-6274074.html",
+      "description": "目前225只京东商城洁成官方旗舰店售价￥14.9，可领￥29-10优惠券，下单2件，实付19.8元包邮，够用一年！ 双面2丝韧性强抗穿刺，免撕拉绳一拉一提自动收口不脏手！ 领取29减10优惠券",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 4,
+      "tags": [
+        "9.9",
+        "京东",
+        "垃圾袋"
+      ],
+      "published_at": "2026-12-24T18:51:40+08:00",
+      "published_ts": 1798109500,
+      "is_new": true
+    },
+    {
       "id": "c9e83cd9507f80cd",
       "title": "臻和亦康 灭菌级医用脱脂棉签 10cm 50支×6包 【某猫】 【￥5.90】",
       "url": "https://www.meidebi.com/m-6274039.html",
@@ -407,7 +427,7 @@
       ],
       "published_at": "2026-12-24T17:03:19+08:00",
       "published_ts": 1798102999,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c8334cb1470a3406",
@@ -856,7 +876,7 @@
       ],
       "published_at": "2026-12-24T17:55:06+08:00",
       "published_ts": 1798106106,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "75545b4a94b2324a",
@@ -874,7 +894,7 @@
       ],
       "published_at": "2026-12-24T17:20:39+08:00",
       "published_ts": 1798104039,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "46659a9fa7335fe4",
@@ -999,7 +1019,7 @@
       ],
       "published_at": "2026-12-24T16:45:18+08:00",
       "published_ts": 1798101918,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "86e3ce5339cbd207",
