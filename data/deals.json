@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T00:57:52+08:00",
+  "generated_at": "2026-12-25T05:56:33+08:00",
   "count": 55,
-  "new_count": 3,
+  "new_count": 0,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -614,7 +614,7 @@
       ],
       "published_at": "2026-12-25T06:49:17+08:00",
       "published_ts": 1798152557,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b14dab927ce7399d",
@@ -632,7 +632,7 @@
       ],
       "published_at": "2026-12-25T06:27:36+08:00",
       "published_ts": 1798151256,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "baedbb4adb346101",
@@ -835,7 +835,7 @@
       ],
       "published_at": "2026-12-25T01:43:37+08:00",
       "published_ts": 1798134217,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "d4fe863ce9816d11",
@@ -1048,32 +1048,6 @@
       "published_at": "2026-12-17T01:05:08+08:00",
       "published_ts": 1797440708,
       "is_new": false
-    }
-  ],
-  "errors": [
-    {
-      "source": "拼多多 · 9.9 专区",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
-    },
-    {
-      "source": "拼多多 · 包邮",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
-    },
-    {
-      "source": "拼多多 · 日用",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
-    },
-    {
-      "source": "拼多多 · 1元",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
-    },
-    {
-      "source": "拼多多 · 垃圾袋",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
-    },
-    {
-      "source": "拼多多 · 白菜",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
