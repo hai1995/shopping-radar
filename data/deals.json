@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T17:42:34+08:00",
-  "count": 56,
-  "new_count": 2,
+  "generated_at": "2026-12-25T00:57:52+08:00",
+  "count": 55,
+  "new_count": 3,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -110,27 +110,6 @@
       ],
       "published_at": "2026-12-20T04:44:05+08:00",
       "published_ts": 1797713045,
-      "is_new": false
-    },
-    {
-      "id": "9edda074ec341569",
-      "title": "88VIP：名创优品 五星级酒店香系列浴室空间香氛 300mL 【某猫】 【￥8.87】",
-      "url": "https://www.meidebi.com/m-6272061.html",
-      "description": "天猫超市售价22.9元，秒杀直降10元。88VIP会员先领2元优惠券，再打开淘宝App商品详情页，点右上角「…」，依次进入「淘金币」「足迹加抵」，将300mL装加入购物车。下单1件，用淘金币抵扣1.48元，叠加会员95折，实付8.87元包邮。三款香型可选，部分地区有货。 2元优惠券",
-      "source": "没得比 · 日用百货",
-      "platform": "淘宝",
-      "price": 8.87,
-      "price_text": "¥8.87",
-      "score": 7,
-      "tags": [
-        "秒杀",
-        "0元",
-        "淘宝",
-        "天猫",
-        "某猫"
-      ],
-      "published_at": "2026-12-15T18:23:18+08:00",
-      "published_ts": 1797330198,
       "is_new": false
     },
     {
@@ -251,7 +230,7 @@
       ],
       "published_at": "2026-12-24T19:26:39+08:00",
       "published_ts": 1798111599,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "03a6050fcece0fba",
@@ -408,7 +387,7 @@
       ],
       "published_at": "2026-12-24T18:51:40+08:00",
       "published_ts": 1798109500,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c9e83cd9507f80cd",
@@ -620,23 +599,40 @@
       "is_new": false
     },
     {
-      "id": "3ff2c3af8bb971d9",
-      "title": "胖东来同款！皇宇 衣物去油王 250ml 【某猫】 【￥9.90】",
-      "url": "https://www.meidebi.com/m-6272059.html",
-      "description": "目前天猫商城皇宇施桦专卖店售价￥32.9，下单立减叠加可使用￥13优惠券，实付￥9.9包邮。 胖东来也在卖的品牌，一滴去顽固油渍，2倍溶油配方，7重活性去污酶，适合各种油污，温和配方，不伤衣，不伤手。 满22元减13元",
-      "source": "没得比 · 日用百货",
-      "platform": "天猫",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 4,
+      "id": "059859d92aebb073",
+      "title": "云选花礼 戴安娜玫瑰10枝 赠康乃馨10枝及黄莺10枝（需凑单） 【京东】 【￥8.98】",
+      "url": "https://www.meidebi.com/g-6274283.html",
+      "description": "京东售价31.9元，先领满30减15元券和黑五满200减20元补贴券，再到京东App首页搜索「云南消费券」，领取满100减15元消费券。将鲜花和两款凑单品各加购1件，一起结算用券。退掉两件凑单品后，鲜花实付8.98元包邮，含赠品共30枝。 满30减15元 黑五满200减20元 凑单品2 京地达新鲜天麻2斤 凑单品1",
+      "source": "没得比 · 家居家装",
+      "platform": "京东",
+      "price": 8.98,
+      "price_text": "¥8.98",
+      "score": 3,
       "tags": [
-        "9.9",
-        "天猫",
-        "某猫"
+        "0元",
+        "京东"
       ],
-      "published_at": "2026-12-15T18:17:20+08:00",
-      "published_ts": 1797329840,
-      "is_new": false
+      "published_at": "2026-12-25T06:49:17+08:00",
+      "published_ts": 1798152557,
+      "is_new": true
+    },
+    {
+      "id": "b14dab927ce7399d",
+      "title": "云选花礼 富贵竹 20枝（需凑单） 【京东】 【￥7.95】",
+      "url": "https://www.meidebi.com/g-6274272.html",
+      "description": "京东自营售价30.9元，先领满30减15元券和黑五满200减20元购物券，再到京东App商品标题下方领取满100减15元政府消费券，也可在首页搜索「政府消费券」，进入「云南彩云」领取。选1份富贵竹，凑单小碗良食莱阳梨膏（220g×3桶）和京东京造经典58滇红茶（250g）各1件一起下单。退掉两件凑单品后，20枝富贵竹实付7.95元包邮。 黑五满200减20元 满30元减15元 小碗良食 莱阳梨膏 220g×3桶 1件 京东京造 经典58",
+      "source": "没得比 · 家居家装",
+      "platform": "京东",
+      "price": 7.95,
+      "price_text": "¥7.95",
+      "score": 3,
+      "tags": [
+        "0元",
+        "京东"
+      ],
+      "published_at": "2026-12-25T06:27:36+08:00",
+      "published_ts": 1798151256,
+      "is_new": true
     },
     {
       "id": "baedbb4adb346101",
@@ -824,41 +820,22 @@
       "is_new": false
     },
     {
-      "id": "cd5d719ed174ed2f",
-      "title": "网易严选 0感空气除味倒置香氛 佛手柑桔 360ml 【京东】 【￥9.43】",
-      "url": "https://www.meidebi.com/g-6272122.html",
-      "description": "京东此款目前活动售价24.9元，下单领取满49减20元，plus立减，首购礼金优惠券，下单2件，实付低至18.85元。 满49减20元",
+      "id": "8b07a9f1e4761670",
+      "title": "洁成 长柄椰壳丝锅刷 2只装 【京东】 【￥6.60】",
+      "url": "https://www.meidebi.com/g-6274220.html",
+      "description": "京东活动价9.6元，先领满9减3元清洁用具券，领券后3天内下单1件，2只实付6.6元，折合3.3元/只。 满9元减3元",
       "source": "没得比 · 日用百货",
       "platform": "京东",
-      "price": 9.43,
-      "price_text": "¥9.43",
-      "score": 3,
+      "price": 6.6,
+      "price_text": "¥6.6",
+      "score": 2,
       "tags": [
-        "0元",
-        "京东"
+        "京东",
+        "清洁"
       ],
-      "published_at": "2026-12-15T22:36:58+08:00",
-      "published_ts": 1797345418,
-      "is_new": false
-    },
-    {
-      "id": "148006aff99661a1",
-      "title": "88VIP：碧浪 免搓洗衣粉（限直播间新客） 【某猫】 【￥5.90】",
-      "url": "https://www.meidebi.com/m-6272049.html",
-      "description": "88VIP会员进入天猫超市家居馆直播间，找到活动价7.9元的碧浪免搓洗衣粉，从直播间加购1件。直播间新客首单立减2元，实付5.9元。",
-      "source": "没得比 · 日用百货",
-      "platform": "天猫",
-      "price": 5.9,
-      "price_text": "¥5.9",
-      "score": 3,
-      "tags": [
-        "天猫",
-        "某猫",
-        "家居"
-      ],
-      "published_at": "2026-12-15T17:41:36+08:00",
-      "published_ts": 1797327696,
-      "is_new": false
+      "published_at": "2026-12-25T01:43:37+08:00",
+      "published_ts": 1798134217,
+      "is_new": true
     },
     {
       "id": "d4fe863ce9816d11",
@@ -1071,6 +1048,32 @@
       "published_at": "2026-12-17T01:05:08+08:00",
       "published_ts": 1797440708,
       "is_new": false
+    }
+  ],
+  "errors": [
+    {
+      "source": "拼多多 · 9.9 专区",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
+    },
+    {
+      "source": "拼多多 · 包邮",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
+    },
+    {
+      "source": "拼多多 · 日用",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
+    },
+    {
+      "source": "拼多多 · 1元",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
+    },
+    {
+      "source": "拼多多 · 垃圾袋",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
+    },
+    {
+      "source": "拼多多 · 白菜",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
