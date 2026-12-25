@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T17:45:07+08:00",
-  "count": 55,
-  "new_count": 4,
+  "generated_at": "2026-12-26T00:58:14+08:00",
+  "count": 53,
+  "new_count": 0,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -69,7 +69,7 @@
       ],
       "published_at": "2026-12-25T19:14:56+08:00",
       "published_ts": 1798197296,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6bfbdb1685b9ceac",
@@ -90,7 +90,7 @@
       ],
       "published_at": "2026-12-26T00:10:44+08:00",
       "published_ts": 1798215044,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "54c1424d369852f4",
@@ -252,7 +252,7 @@
       ],
       "published_at": "2026-12-25T19:20:38+08:00",
       "published_ts": 1798197638,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "120a63fadc138055",
@@ -389,7 +389,7 @@
       ],
       "published_at": "2026-12-26T00:05:39+08:00",
       "published_ts": 1798214739,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "aec4fa0612eb59ed",
@@ -804,24 +804,6 @@
       "is_new": false
     },
     {
-      "id": "0ce77387e6a02f42",
-      "title": "得宝 棉柔洗脸巾 10抽*4包 【京东】 【￥5.90】",
-      "url": "https://www.meidebi.com/g-6272366.html",
-      "description": "京东此款目前活动售价9.9元，下单领取小程序满4.9减4元优惠券，（需在小程序下单）找不到的，京东首页最上边，特价就可以看到了，下单1件，实付低至5.9元。",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 5.9,
-      "price_text": "¥5.9",
-      "score": 3,
-      "tags": [
-        "9.9",
-        "京东"
-      ],
-      "published_at": "2026-12-16T22:58:16+08:00",
-      "published_ts": 1797433096,
-      "is_new": false
-    },
-    {
       "id": "8b07a9f1e4761670",
       "title": "洁成 长柄椰壳丝锅刷 2只装 【京东】 【￥6.60】",
       "url": "https://www.meidebi.com/g-6274220.html",
@@ -945,24 +927,6 @@
       ],
       "published_at": "2026-12-17T17:24:11+08:00",
       "published_ts": 1797499451,
-      "is_new": false
-    },
-    {
-      "id": "12e32048087499ab",
-      "title": "得宝 珍珠纹乳霜口袋一次性洗脸巾 5抽×6包 【京东】 【￥5.89】",
-      "url": "https://www.meidebi.com/g-6272397.html",
-      "description": "下单领取小程序满4.9减4元优惠券，（需在小程序下单）找不到的，京东首页最上边，特价就可以看到了，下单1件，实付低至5.89元。 领取4.9减4优惠券",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 5.89,
-      "price_text": "¥5.89",
-      "score": 2,
-      "tags": [
-        "京东",
-        "一次性"
-      ],
-      "published_at": "2026-12-17T00:01:35+08:00",
-      "published_ts": 1797436895,
       "is_new": false
     },
     {
