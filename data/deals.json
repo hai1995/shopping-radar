@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T17:18:12+08:00",
-  "count": 54,
-  "new_count": 3,
+  "generated_at": "2026-12-26T23:59:05+08:00",
+  "count": 52,
+  "new_count": 1,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -90,7 +90,7 @@
       ],
       "published_at": "2026-12-26T19:21:56+08:00",
       "published_ts": 1798284116,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6bfbdb1685b9ceac",
@@ -216,26 +216,6 @@
       "is_new": false
     },
     {
-      "id": "6e59414e6b53e7fc",
-      "title": "洁成 垃圾袋 45×50cm×90只 【京东】 【￥3.59】",
-      "url": "https://www.meidebi.com/g-6272572.html",
-      "description": "降价了！共270只 京东售价9.9元，领取29-10元优惠券，参与满1件打7折，下单拍3件，折3.59元/件，到手10.79元。 领取29减10优惠券",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 3.59,
-      "price_text": "¥3.59",
-      "score": 6,
-      "tags": [
-        "9.9",
-        "0元",
-        "京东",
-        "垃圾袋"
-      ],
-      "published_at": "2026-12-17T21:01:10+08:00",
-      "published_ts": 1797512470,
-      "is_new": false
-    },
-    {
       "id": "64fd798a8345c81b",
       "title": "双面加密加绒！三利 塔芙绒双面毛毯 200×230cm（需买2条） 【京东】 【￥4.95】",
       "url": "https://www.meidebi.com/g-6272405.html",
@@ -254,6 +234,25 @@
       "published_at": "2026-12-17T00:25:25+08:00",
       "published_ts": 1797438325,
       "is_new": false
+    },
+    {
+      "id": "ce339d5f61fa77e1",
+      "title": "优可舒 悬挂式洗脸巾 110抽 90g 【京东】 【￥4.35】",
+      "url": "https://www.meidebi.com/g-6274617.html",
+      "description": "微信打开京东小程序，在「特价」页面领取满4.9减4元优惠券，再进入秒杀频道，选择110抽款下单1件。秒杀价9.28元，叠加满1元打9折的政府消费券再减0.93元，实付4.35元。",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 4.35,
+      "price_text": "¥4.35",
+      "score": 5,
+      "tags": [
+        "1元",
+        "秒杀",
+        "京东"
+      ],
+      "published_at": "2026-12-27T01:23:01+08:00",
+      "published_ts": 1798305781,
+      "is_new": true
     },
     {
       "id": "4428cb2e656ed08d",
@@ -603,44 +602,6 @@
       "is_new": false
     },
     {
-      "id": "c68bc4fa37cbe49d",
-      "title": "洁云 5包*80抽 纯水湿巾0敏配方温和亲肤手口 【某猫】 【￥8.41】",
-      "url": "https://www.meidebi.com/m-6272610.html",
-      "description": "6券， 3元新客福袋， 我的淘宝-会员中心（省钱卡）领15-3， 猫超超级补贴频道搜洁云， 付款到手11.41元， 付款返3元猫超红包=8.41元 满6元减6元",
-      "source": "没得比 · 日用百货",
-      "platform": "淘宝",
-      "price": 8.41,
-      "price_text": "¥8.41",
-      "score": 4,
-      "tags": [
-        "1元",
-        "淘宝",
-        "某猫"
-      ],
-      "published_at": "2026-12-17T22:45:33+08:00",
-      "published_ts": 1797518733,
-      "is_new": false
-    },
-    {
-      "id": "b0378353225795f5",
-      "title": "洁成 加厚手提背心式垃圾袋45*62cm*50只拍5共250支 【京东】 【￥2.28】",
-      "url": "https://www.meidebi.com/g-6272588.html",
-      "description": "京东此款目前活动售价5.9元，下单领取满29减10优惠券，参与满1件打7.6折，首购礼金减1元优惠活动，下单5件，实付低至11.42元。 领取29减10优惠券",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 2.28,
-      "price_text": "¥2.28",
-      "score": 4,
-      "tags": [
-        "1元",
-        "京东",
-        "垃圾袋"
-      ],
-      "published_at": "2026-12-17T22:15:43+08:00",
-      "published_ts": 1797516943,
-      "is_new": false
-    },
-    {
       "id": "99805aef89310137",
       "title": "12月27日预告：哈尔斯 Tritan运动水杯 玫红色 700ml 【京东】 【￥8.95】",
       "url": "https://www.meidebi.com/g-6274604.html",
@@ -656,7 +617,7 @@
       ],
       "published_at": "2026-12-27T00:14:16+08:00",
       "published_ts": 1798301656,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "4a76bae7034c811e",
@@ -674,7 +635,7 @@
       ],
       "published_at": "2026-12-26T23:21:28+08:00",
       "published_ts": 1798298488,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "68956c5aa0aaf676",
