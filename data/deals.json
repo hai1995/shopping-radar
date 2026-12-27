@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T08:17:24+08:00",
-  "count": 52,
-  "new_count": 0,
+  "generated_at": "2026-12-27T14:47:35+08:00",
+  "count": 55,
+  "new_count": 4,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -234,6 +234,25 @@
       "published_at": "2026-12-17T00:25:25+08:00",
       "published_ts": 1797438325,
       "is_new": false
+    },
+    {
+      "id": "6fd414b109ce8ec6",
+      "title": "盒边 冻干鸡胸肉猫零食 1袋（需买15袋） 【京东】 【￥1.99】",
+      "url": "https://www.meidebi.com/g-6274715.html",
+      "description": "京东售价6.99元/袋，选择“冻干鸡胸肉【必选15件】”，下单15袋参加满100元减75元活动，合计实付约29.9元，折合约1.99元/袋。",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 1.99,
+      "price_text": "¥1.99",
+      "score": 5,
+      "tags": [
+        "9.9",
+        "0元",
+        "京东"
+      ],
+      "published_at": "2026-12-27T18:21:24+08:00",
+      "published_ts": 1798366884,
+      "is_new": true
     },
     {
       "id": "ce339d5f61fa77e1",
@@ -602,6 +621,24 @@
       "is_new": false
     },
     {
+      "id": "06ed307145793402",
+      "title": "布迪思 平安喜乐入户地垫 星灰色 40×60cm×2件 【京东】 【￥6.90】",
+      "url": "https://www.meidebi.com/g-6274741.html",
+      "description": "京东星灰色两件装售价19.9元，领取满19减13元券后下单1套，两块地垫合计实付6.9元。 满19减13元",
+      "source": "没得比 · 家居家装",
+      "platform": "京东",
+      "price": 6.9,
+      "price_text": "¥6.9",
+      "score": 3,
+      "tags": [
+        "9.9",
+        "京东"
+      ],
+      "published_at": "2026-12-27T19:46:48+08:00",
+      "published_ts": 1798372008,
+      "is_new": true
+    },
+    {
       "id": "99805aef89310137",
       "title": "12月27日预告：哈尔斯 Tritan运动水杯 玫红色 700ml 【京东】 【￥8.95】",
       "url": "https://www.meidebi.com/g-6274604.html",
@@ -804,22 +841,40 @@
       "is_new": false
     },
     {
-      "id": "81ab35dc1923a6e1",
-      "title": "希宝 猫夹心酥磨牙棒 海陆盛宴 360g 【京东】 【￥6.93】",
-      "url": "https://www.meidebi.com/g-6272779.html",
-      "description": "①需要Plus券 ②需要黑五券 ③建档领满100打9折券 ④拍一件返超市卡20 ⑤需要首购礼金3，无礼金贵3块 黑五满200减20元 领取9折优惠券 凑单品1",
+      "id": "6ecddffd6845a68c",
+      "title": "蓝月亮 深层洁净亮白增艳洗衣液 薰衣草香 1kg 【京东】 【￥7.46】",
+      "url": "https://www.meidebi.com/g-6274712.html",
+      "description": "京东活动价10.46元，领取满3.01减3元优惠券，选择薰衣草香1kg装，下单1件实付7.46元。新老包装随机发货。 满3.01减3元",
       "source": "没得比 · 日用百货",
       "platform": "京东",
-      "price": 6.93,
-      "price_text": "¥6.93",
-      "score": 3,
+      "price": 7.46,
+      "price_text": "¥7.46",
+      "score": 2,
       "tags": [
-        "0元",
-        "京东"
+        "京东",
+        "洗衣液"
       ],
-      "published_at": "2026-12-18T18:43:49+08:00",
-      "published_ts": 1797590629,
-      "is_new": false
+      "published_at": "2026-12-27T17:43:43+08:00",
+      "published_ts": 1798364623,
+      "is_new": true
+    },
+    {
+      "id": "7f0bab6c3633b723",
+      "title": "简木 青悦加厚纯棉毛巾 蓝色 34×74cm 100g/条（需买2条） 【京东】 【￥7.80】",
+      "url": "https://www.meidebi.com/g-6274709.html",
+      "description": "京东售价11.8元/条，领取满20减8元优惠券，选择蓝色34×74cm款，下单2条实付15.6元，折合7.8元/条。 满20减8元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 7.8,
+      "price_text": "¥7.8",
+      "score": 2,
+      "tags": [
+        "京东",
+        "毛巾"
+      ],
+      "published_at": "2026-12-27T17:42:19+08:00",
+      "published_ts": 1798364539,
+      "is_new": true
     },
     {
       "id": "8b07a9f1e4761670",
