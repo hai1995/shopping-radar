@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T03:21:56+08:00",
+  "generated_at": "2026-12-28T07:25:15+08:00",
   "count": 56,
-  "new_count": 2,
+  "new_count": 0,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -427,7 +427,7 @@
       ],
       "published_at": "2026-12-28T06:06:38+08:00",
       "published_ts": 1798409198,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2bcf56c1492235a4",
@@ -635,7 +635,7 @@
       ],
       "published_at": "2026-12-28T06:09:32+08:00",
       "published_ts": 1798409372,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "63669c083d7adc53",
@@ -1067,6 +1067,32 @@
       "published_at": "2026-12-21T18:52:42+08:00",
       "published_ts": 1797850362,
       "is_new": false
+    }
+  ],
+  "errors": [
+    {
+      "source": "拼多多 · 9.9 专区",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
+    },
+    {
+      "source": "拼多多 · 包邮",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
+    },
+    {
+      "source": "拼多多 · 日用",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
+    },
+    {
+      "source": "拼多多 · 1元",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
+    },
+    {
+      "source": "拼多多 · 垃圾袋",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
+    },
+    {
+      "source": "拼多多 · 白菜",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
