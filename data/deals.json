@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T22:09:44+08:00",
+  "generated_at": "2026-12-28T03:21:56+08:00",
   "count": 56,
-  "new_count": 4,
+  "new_count": 2,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -252,7 +252,7 @@
       ],
       "published_at": "2026-12-28T00:17:03+08:00",
       "published_ts": 1798388223,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6fd414b109ce8ec6",
@@ -409,6 +409,25 @@
       "published_at": "2026-12-21T00:43:37+08:00",
       "published_ts": 1797785017,
       "is_new": false
+    },
+    {
+      "id": "bb39e2fcb6617d52",
+      "title": "美丽雅×京红运 加厚一次性纸杯 228mL×50只 【京东】 【￥2.90】",
+      "url": "https://www.meidebi.com/g-6274891.html",
+      "description": "京东自营下单1包实付12.9元包邮，签收8天后打开京东App，依次进入「我的」→「客户服务」→「延保服务」，申请将10元购物津贴兑换为京东E卡，返卡后折合2.9元。",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 2.9,
+      "price_text": "¥2.9",
+      "score": 4,
+      "tags": [
+        "0元",
+        "京东",
+        "一次性"
+      ],
+      "published_at": "2026-12-28T06:06:38+08:00",
+      "published_ts": 1798409198,
+      "is_new": true
     },
     {
       "id": "2bcf56c1492235a4",
@@ -601,23 +620,22 @@
       "is_new": false
     },
     {
-      "id": "64eb5caa8a7bb747",
-      "title": "稻草熊 杂物收纳篮 象牙白大号 2个装 【京东】 【￥7.45】",
-      "url": "https://www.meidebi.com/g-6272972.html",
-      "description": "京东百亿补贴活动价14.9元，选择象牙白大号2个装，领取满1元打5折优惠券，下单1组，2个收纳篮合计实付7.45元包邮。 满1元打5折",
+      "id": "230236c7e62f8e70",
+      "title": "双枪 花梨木筷子 10双装 【京东】 【￥7.95】",
+      "url": "https://www.meidebi.com/g-6274893.html",
+      "description": "京东双枪厨具旗舰店这款花梨木筷子售价15.9元，先领5折券，选择活动款10双装，下单1件实付7.95元包邮。筷子采用非洲花梨木，无漆无蜡。 满1元打5折",
       "source": "没得比 · 日用百货",
       "platform": "京东",
-      "price": 7.45,
-      "price_text": "¥7.45",
-      "score": 4,
+      "price": 7.95,
+      "price_text": "¥7.95",
+      "score": 3,
       "tags": [
         "1元",
-        "京东",
-        "收纳"
+        "京东"
       ],
-      "published_at": "2026-12-19T22:30:53+08:00",
-      "published_ts": 1797690653,
-      "is_new": false
+      "published_at": "2026-12-28T06:09:32+08:00",
+      "published_ts": 1798409372,
+      "is_new": true
     },
     {
       "id": "63669c083d7adc53",
@@ -636,7 +654,7 @@
       ],
       "published_at": "2026-12-28T00:03:11+08:00",
       "published_ts": 1798387391,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "06ed307145793402",
@@ -836,7 +854,7 @@
       ],
       "published_at": "2026-12-28T00:22:27+08:00",
       "published_ts": 1798388547,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6ecddffd6845a68c",
@@ -965,24 +983,6 @@
       "is_new": false
     },
     {
-      "id": "7ea46f6303d9a815",
-      "title": "青悦 10A抗菌全棉毛巾 34×74cm 100g/条（需买2条） 【京东】 【￥8.60】",
-      "url": "https://www.meidebi.com/g-6273099.html",
-      "description": "京东这款蓝色全棉毛巾售价12.6元/条，领取满24元减8元券后下单2条，合计实付17.2元，折合8.6元/条。 24元减8元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 8.6,
-      "price_text": "¥8.6",
-      "score": 2,
-      "tags": [
-        "京东",
-        "毛巾"
-      ],
-      "published_at": "2026-12-20T06:35:02+08:00",
-      "published_ts": 1797719702,
-      "is_new": false
-    },
-    {
       "id": "8401d380e94710b7",
       "title": "三利 童趣 儿童毛巾 【京东】 【￥6.15】",
       "url": "https://www.meidebi.com/g-6271814.html",
@@ -1015,7 +1015,7 @@
       ],
       "published_at": "2026-12-27T22:46:59+08:00",
       "published_ts": 1798382819,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "4cfeadc3c0efa201",
