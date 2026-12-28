@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T12:07:56+08:00",
-  "count": 53,
-  "new_count": 0,
+  "generated_at": "2026-12-28T21:50:30+08:00",
+  "count": 52,
+  "new_count": 5,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -28,29 +28,6 @@
       "is_new": false
     },
     {
-      "id": "cef7549b171fd404",
-      "title": "乔迁之喜、过年待客都可以用上！富强 加厚喜庆一次性纸杯 100只 【某猫】 【￥8.90】",
-      "url": "https://www.meidebi.com/m-6273277.html",
-      "description": "目前天猫旗舰店100个售价￥19.9，可使用11元优惠券，实付新低￥8.9包邮。另有家居款可用10元券，折后同价！ 乔迁之喜、过年待客都可以用上！隔热防烫，健康无味，沸水不怕软，隔热能拿住，喜庆有温度。 满11元减11元",
-      "source": "没得比 · 日用百货",
-      "platform": "天猫",
-      "price": 8.9,
-      "price_text": "¥8.9",
-      "score": 10,
-      "tags": [
-        "1元",
-        "9.9",
-        "0元",
-        "天猫",
-        "某猫",
-        "一次性",
-        "家居"
-      ],
-      "published_at": "2026-12-21T18:09:58+08:00",
-      "published_ts": 1797847798,
-      "is_new": false
-    },
-    {
       "id": "8f2647a1cd0364bb",
       "title": "半价白菜！云舍花卉 浓香型百合黄天霸 10-12花苞 【京东】 【￥8.55】",
       "url": "https://www.meidebi.com/g-6274351.html",
@@ -70,6 +47,28 @@
       "published_at": "2026-12-25T19:14:56+08:00",
       "published_ts": 1798197296,
       "is_new": false
+    },
+    {
+      "id": "36d6fbd5f1a3f5c4",
+      "title": "元旦春节假期出行必备！贝因美 一次性加大浴巾 60cm*105cm 【某猫】 【￥1.66】",
+      "url": "https://www.meidebi.com/m-6275023.html",
+      "description": "目前天猫商城贝因美洗护旗舰店单条售价￥5.99，下单6件立减可使用￥20优惠券，实付￥9.94包邮。 元旦春节假期出行必备！60cm*105cm加大加厚，超市一条就要10元！立体珍珠纹+平纹，清洁护肤一包搞定，用完就丢不占地，旅游必备好物。 领取20元优惠券",
+      "source": "没得比 · 日用百货",
+      "platform": "天猫",
+      "price": 1.66,
+      "price_text": "¥1.66",
+      "score": 8,
+      "tags": [
+        "9.9",
+        "0元",
+        "天猫",
+        "某猫",
+        "一次性",
+        "清洁"
+      ],
+      "published_at": "2026-12-28T23:20:21+08:00",
+      "published_ts": 1798471221,
+      "is_new": true
     },
     {
       "id": "7dbfbcef28890d97",
@@ -132,27 +131,6 @@
       ],
       "published_at": "2026-12-22T03:45:08+08:00",
       "published_ts": 1797882308,
-      "is_new": false
-    },
-    {
-      "id": "c5bec5d82db8c2e7",
-      "title": "88VIP：立白 小苍兰香氛洗衣液 1kg 【某猫】 【￥7.95】",
-      "url": "https://www.meidebi.com/m-6273194.html",
-      "description": "先领0.45元淘礼金，再打开淘宝App，进入「我的淘宝」→「88VIP会员中心」→「淘宝秒杀」，领取满6减3元补贴券。下拉商品详情页，从「淘宝秒杀」频道加购1件，叠加秒杀直降3.5元，实付7.95元。再用淘金币抵0.14元，到手7.81元。 0.45元淘礼金",
-      "source": "没得比 · 日用百货",
-      "platform": "淘宝",
-      "price": 7.95,
-      "price_text": "¥7.95",
-      "score": 7,
-      "tags": [
-        "1元",
-        "秒杀",
-        "淘宝",
-        "某猫",
-        "洗衣液"
-      ],
-      "published_at": "2026-12-21T04:15:27+08:00",
-      "published_ts": 1797797727,
       "is_new": false
     },
     {
@@ -392,6 +370,44 @@
       "is_new": false
     },
     {
+      "id": "e37eb87b56d8d8c8",
+      "title": "88VIP：怡飘 婴儿乳霜纸 100抽×5包（买返后） 【某猫】 【￥1.40】",
+      "url": "https://www.meidebi.com/m-6275128.html",
+      "description": "在淘宝App进入「我的淘宝」会员中心，领取淘宝秒杀满6减3元券。下拉商品详情页，从秒杀入口加购，再按页面提示从淘金币入口加购，结算时只勾选1件。叠加限量直降8元、品牌立减2元和88VIP 9.5折，参加下单返3元红包活动，每天限1单。计入红包后折合1.4元，若再用淘金币抵扣0.98元，返后折合0.42元，约0.08元/包。",
+      "source": "没得比 · 日用百货",
+      "platform": "淘宝",
+      "price": 1.4,
+      "price_text": "¥1.4",
+      "score": 4,
+      "tags": [
+        "秒杀",
+        "淘宝",
+        "某猫"
+      ],
+      "published_at": "2026-12-29T05:29:47+08:00",
+      "published_ts": 1798493387,
+      "is_new": true
+    },
+    {
+      "id": "c5ed6da5836a98b6",
+      "title": "最生活 儿童全棉小方巾 32g/条（需买6条） 【京东】 【￥5.57】",
+      "url": "https://www.meidebi.com/g-6275119.html",
+      "description": "京东最生活家居用品旗舰店售价9.9元/条，领取满59减26元店铺券，多色任选6条一起结算，实付33.4元，折合约5.57元/条。 满59减26元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 5.57,
+      "price_text": "¥5.57",
+      "score": 4,
+      "tags": [
+        "9.9",
+        "京东",
+        "家居"
+      ],
+      "published_at": "2026-12-29T05:06:18+08:00",
+      "published_ts": 1798491978,
+      "is_new": true
+    },
+    {
       "id": "bb39e2fcb6617d52",
       "title": "美丽雅×京红运 加厚一次性纸杯 228mL×50只 【京东】 【￥2.90】",
       "url": "https://www.meidebi.com/g-6274891.html",
@@ -544,23 +560,23 @@
       "is_new": false
     },
     {
-      "id": "9c359079d6024dff",
-      "title": "袋鼠 A类新疆全棉加厚毛巾 34×74cm 100g/条（需买2条） 【京东】 【￥8.80】",
-      "url": "https://www.meidebi.com/g-6273284.html",
-      "description": "京东售价11.80元/条，领取满22减6元店铺券，选择34×74cm、100g款下单2条，券后实付17.60元，折合每条8.80元。 满22减6元",
+      "id": "040bfd4d7259f1ea",
+      "title": "食品级PP材质！deli 得力 一次性杯子塑料杯 230ml*100只 【京东】 【￥5.90】",
+      "url": "https://www.meidebi.com/g-6275030.html",
+      "description": "过年了家里来客人用得上，食品级PP材质。目前得力（deli）家居生活京东自营旗舰店售价￥10.9，立减￥2，领取9-3元优惠券，实付新低￥5.9包邮 ，平常￥7.9！ deli 得力 一次性杯子塑料杯 ，杯身厚实，安全PP原料。高温灭菌处理，杯底易取设计，符合国标要求，多场景应用。 领取9减3优惠券",
       "source": "没得比 · 日用百货",
       "platform": "京东",
-      "price": 8.8,
-      "price_text": "¥8.8",
-      "score": 4,
+      "price": 5.9,
+      "price_text": "¥5.9",
+      "score": 3,
       "tags": [
-        "0元",
         "京东",
-        "毛巾"
+        "一次性",
+        "家居"
       ],
-      "published_at": "2026-12-21T18:25:09+08:00",
-      "published_ts": 1797848709,
-      "is_new": false
+      "published_at": "2026-12-28T23:27:32+08:00",
+      "published_ts": 1798471652,
+      "is_new": true
     },
     {
       "id": "230236c7e62f8e70",
@@ -764,22 +780,22 @@
       "is_new": false
     },
     {
-      "id": "50a82e96d7be29fe",
-      "title": "盒边 豆腐猫砂 2kg 【京东】 【￥9.90】",
-      "url": "https://www.meidebi.com/g-6273256.html",
-      "description": "京东此款目前活动售价13.9元，参与55减16元优惠活动，下单4件，实付低至39.6元。",
+      "id": "05eff161f2ea4a9f",
+      "title": "洁成 背心式保鲜袋 28cm×25cm×3包 共216只 【京东】 【￥6.90】",
+      "url": "https://www.meidebi.com/g-6275074.html",
+      "description": "下单领取优惠券，到手仅需6.9 领取3元优惠券",
       "source": "没得比 · 日用百货",
       "platform": "京东",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 3,
+      "price": 6.9,
+      "price_text": "¥6.9",
+      "score": 2,
       "tags": [
-        "9.9",
-        "京东"
+        "京东",
+        "保鲜袋"
       ],
-      "published_at": "2026-12-21T17:35:19+08:00",
-      "published_ts": 1797845719,
-      "is_new": false
+      "published_at": "2026-12-29T00:51:33+08:00",
+      "published_ts": 1798476693,
+      "is_new": true
     },
     {
       "id": "e00b0c56c7794f76",
@@ -908,42 +924,6 @@
       "is_new": false
     },
     {
-      "id": "333aa66863cfec85",
-      "title": "维德 黑色一次性医用外科口罩 50只/份（需买2份） 【京东】 【￥8.00】",
-      "url": "https://www.meidebi.com/g-6273183.html",
-      "description": "京东黑色款每份10.5元，先领满19减5元优惠券，下单2份实付16元，折合每份8元。每份5包，共到手10包、100只。 满19减5元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 8.0,
-      "price_text": "¥8",
-      "score": 2,
-      "tags": [
-        "京东",
-        "一次性"
-      ],
-      "published_at": "2026-12-21T03:25:14+08:00",
-      "published_ts": 1797794714,
-      "is_new": false
-    },
-    {
-      "id": "8401d380e94710b7",
-      "title": "三利 童趣 儿童毛巾 【京东】 【￥6.15】",
-      "url": "https://www.meidebi.com/g-6271814.html",
-      "description": "京东此款目前活动售价11.9元， 领取满47-23元优惠券，下单4件实付24.6元，折合单价6.15元，超萌童趣，纯棉毛巾，好价不要错过！ 满47减23元",
-      "source": "没得比 · 家居家装",
-      "platform": "京东",
-      "price": 6.15,
-      "price_text": "¥6.15",
-      "score": 2,
-      "tags": [
-        "京东",
-        "毛巾"
-      ],
-      "published_at": "2026-12-14T18:31:42+08:00",
-      "published_ts": 1797244302,
-      "is_new": false
-    },
-    {
       "id": "ac3676ea009a4ce4",
       "title": "三利 童趣儿童纯棉方巾 1条（需买4条） 【京东】 【￥6.15】",
       "url": "https://www.meidebi.com/g-6274783.html",
@@ -1010,6 +990,32 @@
       "published_at": "2026-12-21T18:52:42+08:00",
       "published_ts": 1797850362,
       "is_new": false
+    }
+  ],
+  "errors": [
+    {
+      "source": "拼多多 · 9.9 专区",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
+    },
+    {
+      "source": "拼多多 · 包邮",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
+    },
+    {
+      "source": "拼多多 · 日用",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
+    },
+    {
+      "source": "拼多多 · 1元",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
+    },
+    {
+      "source": "拼多多 · 垃圾袋",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
+    },
+    {
+      "source": "拼多多 · 白菜",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
