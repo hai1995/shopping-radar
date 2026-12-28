@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T07:25:15+08:00",
-  "count": 56,
+  "generated_at": "2026-12-28T12:07:56+08:00",
+  "count": 53,
   "new_count": 0,
   "max_price_yuan": 9.9,
   "deals": [
@@ -373,25 +373,6 @@
       "is_new": false
     },
     {
-      "id": "f1c0c8ac2df1471b",
-      "title": "米良品 万向防溅水龙头延长管 1个装 【京东】 【￥9.90】",
-      "url": "https://www.meidebi.com/g-6273155.html",
-      "description": "京东这款水龙头延长管售价14.90元，先领满10减5元优惠券，再下单1件，实付9.90元。 满10减5元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 5,
-      "tags": [
-        "9.9",
-        "0元",
-        "京东"
-      ],
-      "published_at": "2026-12-21T00:44:52+08:00",
-      "published_ts": 1797785092,
-      "is_new": false
-    },
-    {
       "id": "2d85980c67ce0e8b",
       "title": "米良品 16合1折叠螺丝刀套装 【京东】 【￥9.90】",
       "url": "https://www.meidebi.com/g-6273154.html",
@@ -579,44 +560,6 @@
       ],
       "published_at": "2026-12-21T18:25:09+08:00",
       "published_ts": 1797848709,
-      "is_new": false
-    },
-    {
-      "id": "f68d6f152e746586",
-      "title": "洁成 点断式保鲜袋 20×30cm 400只/卷（需买3卷） 【京东】 【￥6.47】",
-      "url": "https://www.meidebi.com/g-6273159.html",
-      "description": "京东这款保鲜袋售价9.80元/卷，先领满29减10元优惠券，再下单3卷，实付19.40元，折合每卷6.47元。每卷400只，3卷共1200只。 满29减10元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 6.47,
-      "price_text": "¥6.47",
-      "score": 4,
-      "tags": [
-        "0元",
-        "京东",
-        "保鲜袋"
-      ],
-      "published_at": "2026-12-21T01:05:15+08:00",
-      "published_ts": 1797786315,
-      "is_new": false
-    },
-    {
-      "id": "a78f7b618f045981",
-      "title": "青悦 A类纯棉加厚毛巾 110g 35×75cm/条（需买2条） 【京东】 【￥8.90】",
-      "url": "https://www.meidebi.com/g-6273147.html",
-      "description": "京东这款青悦纯棉毛巾售价12.90元/条。先领取满24减8元优惠券，选择蓝色110克加厚款，下单2条，券后合计实付17.80元，折合8.90元/条。 满24减8元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 8.9,
-      "price_text": "¥8.9",
-      "score": 4,
-      "tags": [
-        "0元",
-        "京东",
-        "毛巾"
-      ],
-      "published_at": "2026-12-20T21:21:46+08:00",
-      "published_ts": 1797772906,
       "is_new": false
     },
     {
@@ -1067,32 +1010,6 @@
       "published_at": "2026-12-21T18:52:42+08:00",
       "published_ts": 1797850362,
       "is_new": false
-    }
-  ],
-  "errors": [
-    {
-      "source": "拼多多 · 9.9 专区",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
-    },
-    {
-      "source": "拼多多 · 包邮",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
-    },
-    {
-      "source": "拼多多 · 日用",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
-    },
-    {
-      "source": "拼多多 · 1元",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
-    },
-    {
-      "source": "拼多多 · 垃圾袋",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
-    },
-    {
-      "source": "拼多多 · 白菜",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
