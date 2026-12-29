@@ -1,32 +1,9 @@
 {
-  "generated_at": "2026-12-29T13:28:12+08:00",
-  "count": 52,
+  "generated_at": "2026-12-29T22:22:02+08:00",
+  "count": 49,
   "new_count": 2,
   "max_price_yuan": 9.9,
   "deals": [
-    {
-      "id": "8cd92a008fb01ef8",
-      "title": "88VIP：德佑 羽绒服免洗清洁湿巾 8抽×3包（限首单） 【某猫】 【￥1.70】",
-      "url": "https://www.meidebi.com/m-6273581.html",
-      "description": "10点至24点先领0.89元淘礼金，选择8抽×3包款。点击商品页左上角“直播中”进入天猫超市直播间，停留20秒领取3元福袋红包，找到这款湿巾加入购物车。再到“我的淘宝”进入88VIP会员中心领取满6减3元秒杀券，从淘宝首页进入“淘宝秒杀”，搜索同款再次加购。回到购物车将数量改为1件，叠加首单立减1元和8%政府补贴，3包实付1.70元。 领取0.89元淘礼金",
-      "source": "没得比 · 日用百货",
-      "platform": "淘宝",
-      "price": 1.7,
-      "price_text": "¥1.7",
-      "score": 10,
-      "tags": [
-        "1元",
-        "秒杀",
-        "0元",
-        "淘宝",
-        "天猫",
-        "某猫",
-        "清洁"
-      ],
-      "published_at": "2026-12-22T19:47:44+08:00",
-      "published_ts": 1797940064,
-      "is_new": false
-    },
     {
       "id": "8f2647a1cd0364bb",
       "title": "半价白菜！云舍花卉 浓香型百合黄天霸 10-12花苞 【京东】 【￥8.55】",
@@ -133,6 +110,26 @@
       "is_new": false
     },
     {
+      "id": "a9b13679e96e90c4",
+      "title": "免水洗、不伤面料!Texlabs 泰克斯乐 羽绒服干洗清洗剂 200ml 【某猫】 【￥9.90】",
+      "url": "https://www.meidebi.com/m-6275241.html",
+      "description": "目前200ml装天猫商城texlabs泰克斯乐旗舰店售价￥19.9，叠加￥10优惠券， 实付￥9.9包邮。美国百万家庭主妇选择，泰克斯乐羽绒服干洗剂，自带刷头，洗刷一体，免水洗、不伤面料、去油去渍强效不伤衣！ 泰克斯乐集团，总部位于美国科罗拉多州。泰克斯乐集团与美国美孚(EXXON MOBIL CORPORATION)、美国杜邦(DUPONT)、德国巴斯夫(BASF SE)、德国赢创(EVONIK INDUSTRIES AG)、法国爱森",
+      "source": "没得比 · 日用百货",
+      "platform": "天猫",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 6,
+      "tags": [
+        "9.9",
+        "0元",
+        "天猫",
+        "某猫"
+      ],
+      "published_at": "2026-12-29T22:18:46+08:00",
+      "published_ts": 1798553926,
+      "is_new": true
+    },
+    {
       "id": "26b82d563e3b2bd6",
       "title": "洁成 加厚手提垃圾袋 50×65cm 50只 【京东】 【￥2.71】",
       "url": "https://www.meidebi.com/g-6273785.html",
@@ -209,7 +206,7 @@
       ],
       "published_at": "2026-12-29T17:30:36+08:00",
       "published_ts": 1798536636,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7ffb2163ad5ecf98",
@@ -329,26 +326,6 @@
       "is_new": false
     },
     {
-      "id": "03e1537efffc54b6",
-      "title": "限新客：洁云 纯水湿巾 80抽×5包 【某猫】 【￥8.41】",
-      "url": "https://www.meidebi.com/m-6273588.html",
-      "description": "先领满6减6元优惠券和3元新客福袋红包，再进入“我的淘宝”会员中心，在省钱卡页面领取满15减3元券。到天猫超市超级补贴频道搜索“洁云”，选择80抽×5包款，享24.9元超级补贴，下单1件实付11.41元。付款后返3元天猫超市红包，折合8.41元，返红包每天限1单。 满6元减6元",
-      "source": "没得比 · 日用百货",
-      "platform": "淘宝",
-      "price": 8.41,
-      "price_text": "¥8.41",
-      "score": 5,
-      "tags": [
-        "1元",
-        "淘宝",
-        "天猫",
-        "某猫"
-      ],
-      "published_at": "2026-12-22T20:04:24+08:00",
-      "published_ts": 1797941064,
-      "is_new": false
-    },
-    {
       "id": "2d85980c67ce0e8b",
       "title": "米良品 16合1折叠螺丝刀套装 【京东】 【￥9.90】",
       "url": "https://www.meidebi.com/g-6273154.html",
@@ -368,6 +345,25 @@
       "is_new": false
     },
     {
+      "id": "51d5e588d0c46e79",
+      "title": "淘金币可用！维德 活力柔护版医用外科口罩 灭菌级 独立装50只/盒 【某猫】 【￥6.25】",
+      "url": "https://www.meidebi.com/m-6275294.html",
+      "description": "如图会员中心领取淘宝秒杀6-3补贴，详情页跳转淘宝秒杀频道下单，品牌立减3元，参与88VIP 95折，立减3.6元优惠活动，实付低至6.25元。（淘金币抵扣到手6.09元）",
+      "source": "没得比 · 日用百货",
+      "platform": "淘宝",
+      "price": 6.25,
+      "price_text": "¥6.25",
+      "score": 4,
+      "tags": [
+        "秒杀",
+        "淘宝",
+        "某猫"
+      ],
+      "published_at": "2026-12-30T00:41:27+08:00",
+      "published_ts": 1798562487,
+      "is_new": true
+    },
+    {
       "id": "0f6e808849430d3f",
       "title": "全磁吸的！得力 2027新款春联磁吸对联 【某猫】 【￥9.38】",
       "url": "https://www.meidebi.com/m-6275192.html",
@@ -384,7 +380,7 @@
       ],
       "published_at": "2026-12-29T18:00:15+08:00",
       "published_ts": 1798538415,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e37eb87b56d8d8c8",
@@ -539,25 +535,6 @@
       "is_new": false
     },
     {
-      "id": "69eaf332d6520164",
-      "title": "袋鼠 新疆全棉加厚毛巾 34×74cm 120g/条（需买2条） 【京东】 【￥9.70】",
-      "url": "https://www.meidebi.com/g-6273560.html",
-      "description": "京东这款袋鼠全棉毛巾售价13.70元一条。先领满18减8元优惠券，选深灰色34×74cm款下单2条，券后实付19.40元，折合每条9.70元。 满18减8元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 9.7,
-      "price_text": "¥9.7",
-      "score": 4,
-      "tags": [
-        "0元",
-        "京东",
-        "毛巾"
-      ],
-      "published_at": "2026-12-22T18:22:07+08:00",
-      "published_ts": 1797934927,
-      "is_new": false
-    },
-    {
       "id": "040bfd4d7259f1ea",
       "title": "食品级PP材质！deli 得力 一次性杯子塑料杯 230ml*100只 【京东】 【￥5.90】",
       "url": "https://www.meidebi.com/g-6275030.html",
@@ -574,25 +551,6 @@
       ],
       "published_at": "2026-12-28T23:27:32+08:00",
       "published_ts": 1798471652,
-      "is_new": false
-    },
-    {
-      "id": "f36a2a4aa80880ee",
-      "title": "乐而雅 零触感量大日用夜用超薄棉柔护翼卫生巾 30cm 8片 3包 - 4.48元（多人团）",
-      "url": "https://www.smzdm.com/p/188554999/",
-      "description": "拼多多",
-      "source": "拼多多 · 日用",
-      "platform": "拼多多",
-      "price": 4.48,
-      "price_text": "¥4.48",
-      "score": 3,
-      "tags": [
-        "拼多多",
-        "多多",
-        "日用"
-      ],
-      "published_at": "2026-12-28T12:11:20+08:00",
-      "published_ts": 1798431080,
       "is_new": false
     },
     {
@@ -756,25 +714,6 @@
       ],
       "published_at": "2026-12-24T07:03:41+08:00",
       "published_ts": 1798067021,
-      "is_new": false
-    },
-    {
-      "id": "c0cc827de7c30f14",
-      "title": "吸油加厚厨房纸巾 280张×1提 【京东】 【￥1.39】",
-      "url": "https://www.meidebi.com/g-6273551.html",
-      "description": "京东此款目前活动售价6.39元，下单领取满5.9元减5元优惠券，下单1件，实付低至1.39元。 满5.9元减5元：京东APP-首页-特价-推荐 领取！",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 1.39,
-      "price_text": "¥1.39",
-      "score": 3,
-      "tags": [
-        "京东",
-        "纸巾",
-        "厨房"
-      ],
-      "published_at": "2026-12-22T18:07:10+08:00",
-      "published_ts": 1797934030,
       "is_new": false
     },
     {
@@ -988,6 +927,20 @@
       "published_at": "2026-12-21T18:52:42+08:00",
       "published_ts": 1797850362,
       "is_new": false
+    }
+  ],
+  "errors": [
+    {
+      "source": "拼多多 · 9.9 专区",
+      "error": "HTTPSConnectionPool(host='rsshub.woodland.cafe', port=443): Read timed out. (read timeout=15)"
+    },
+    {
+      "source": "拼多多 · 包邮",
+      "error": "HTTPSConnectionPool(host='rsshub.woodland.cafe', port=443): Read timed out. (read timeout=15)"
+    },
+    {
+      "source": "拼多多 · 日用",
+      "error": "HTTPSConnectionPool(host='rsshub.woodland.cafe', port=443): Read timed out. (read timeout=15)"
     }
   ]
 }
