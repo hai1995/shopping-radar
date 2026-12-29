@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T07:36:52+08:00",
-  "count": 53,
-  "new_count": 1,
+  "generated_at": "2026-12-29T13:28:12+08:00",
+  "count": 52,
+  "new_count": 2,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -113,27 +113,6 @@
       "is_new": false
     },
     {
-      "id": "54c1424d369852f4",
-      "title": "洁成 加厚背心式垃圾袋 50×65cm 50只/包（需买5包） 【京东】 【￥2.52】",
-      "url": "https://www.meidebi.com/g-6273453.html",
-      "description": "京东这款洁成垃圾袋售价5.90元/包，先领满29元减10元清洁用具券，再加入店铺会员享立减1元。选择50×65cm双面2丝款，下单5包叠加满1件打8折优惠，250只共实付12.60元，折合每包2.52元。 满29元减10元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 2.52,
-      "price_text": "¥2.52",
-      "score": 7,
-      "tags": [
-        "1元",
-        "0元",
-        "京东",
-        "垃圾袋",
-        "清洁"
-      ],
-      "published_at": "2026-12-22T03:45:08+08:00",
-      "published_ts": 1797882308,
-      "is_new": false
-    },
-    {
       "id": "7a5f687f15b4ecda",
       "title": "PLUS会员：京东鲜花 随机品种玫瑰 45cm以上 10枝 【京东】 【￥9.90】",
       "url": "https://www.meidebi.com/g-6273061.html",
@@ -212,6 +191,25 @@
       "published_at": "2026-12-17T00:25:25+08:00",
       "published_ts": 1797438325,
       "is_new": false
+    },
+    {
+      "id": "9975eb5606540ba8",
+      "title": "免水速洗！皇宇 羽绒服干洗剂150mL 【京东】 【￥9.90】",
+      "url": "https://www.meidebi.com/g-6275186.html",
+      "description": "目前京东商城皇宇官方旗舰店售价￥29.9，领取￥20优惠券，实付￥9.9包邮。 含活性去污因子，快速乳化各种顽固污渍，自带刷头，温和不伤衣物，免水速洗。 满29减20元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 5,
+      "tags": [
+        "9.9",
+        "0元",
+        "京东"
+      ],
+      "published_at": "2026-12-29T17:30:36+08:00",
+      "published_ts": 1798536636,
+      "is_new": true
     },
     {
       "id": "7ffb2163ad5ecf98",
@@ -368,6 +366,25 @@
       "published_at": "2026-12-21T00:43:37+08:00",
       "published_ts": 1797785017,
       "is_new": false
+    },
+    {
+      "id": "0f6e808849430d3f",
+      "title": "全磁吸的！得力 2027新款春联磁吸对联 【某猫】 【￥9.38】",
+      "url": "https://www.meidebi.com/m-6275192.html",
+      "description": "目前天猫商城得力官方旗舰店售价￥19.9 ，下单立减叠加可使用￥7优惠券，APP端下拉至详情页面至点击享大额补贴图片处进入购买，淘金币可抵扣0.52元，实付新低￥9.38包邮。 得力官旗出品，2027新款春联，是全磁吸的！没有凑数的，对联+门幅+横幅都有。 满16元减7元",
+      "source": "没得比 · 家居家装",
+      "platform": "天猫",
+      "price": 9.38,
+      "price_text": "¥9.38",
+      "score": 4,
+      "tags": [
+        "9.9",
+        "天猫",
+        "某猫"
+      ],
+      "published_at": "2026-12-29T18:00:15+08:00",
+      "published_ts": 1798538415,
+      "is_new": true
     },
     {
       "id": "e37eb87b56d8d8c8",
@@ -541,25 +558,6 @@
       "is_new": false
     },
     {
-      "id": "98aa4ae347f4fd15",
-      "title": "卡布 星空城堡 婴儿手口湿巾 80抽 【某猫】 【￥1.90】",
-      "url": "https://www.meidebi.com/m-6273418.html",
-      "description": "天猫卡布母婴专营店这款80抽手口湿巾活动价3.90元，先领2元淘礼金，再下单1包，实付1.90元。淘礼金每日限量，领完即止。 2元淘礼金",
-      "source": "没得比 · 日用百货",
-      "platform": "天猫",
-      "price": 1.9,
-      "price_text": "¥1.9",
-      "score": 4,
-      "tags": [
-        "0元",
-        "天猫",
-        "某猫"
-      ],
-      "published_at": "2026-12-22T01:30:01+08:00",
-      "published_ts": 1797874201,
-      "is_new": false
-    },
-    {
       "id": "040bfd4d7259f1ea",
       "title": "食品级PP材质！deli 得力 一次性杯子塑料杯 230ml*100只 【京东】 【￥5.90】",
       "url": "https://www.meidebi.com/g-6275030.html",
@@ -595,7 +593,7 @@
       ],
       "published_at": "2026-12-28T12:11:20+08:00",
       "published_ts": 1798431080,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "230236c7e62f8e70",
@@ -777,25 +775,6 @@
       ],
       "published_at": "2026-12-22T18:07:10+08:00",
       "published_ts": 1797934030,
-      "is_new": false
-    },
-    {
-      "id": "c9382b797b4b6889",
-      "title": "蜀中秀坊 香氛内衣洗衣液 深层洁净款 520克 整袋装 【某猫】 【￥1.19】",
-      "url": "https://www.meidebi.com/m-6273363.html",
-      "description": "天猫精选此款目前活动售价5.19元，新增淘礼金（10-24点），立减2元，实付低至1.19元",
-      "source": "没得比 · 日用百货",
-      "platform": "天猫",
-      "price": 1.19,
-      "price_text": "¥1.19",
-      "score": 3,
-      "tags": [
-        "天猫",
-        "某猫",
-        "洗衣液"
-      ],
-      "published_at": "2026-12-21T23:04:50+08:00",
-      "published_ts": 1797865490,
       "is_new": false
     },
     {
