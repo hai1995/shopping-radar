@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T18:11:03+08:00",
-  "count": 50,
-  "new_count": 3,
+  "generated_at": "2026-12-31T02:12:59+08:00",
+  "count": 48,
+  "new_count": 2,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -46,6 +46,27 @@
       "published_at": "2026-12-28T23:20:21+08:00",
       "published_ts": 1798471221,
       "is_new": false
+    },
+    {
+      "id": "bcb35bdd799738d2",
+      "title": "PLUS会员：心相印 绒立方悬挂式厨房纸 2层150抽（需首购） 【京东】 【￥1.91】",
+      "url": "https://www.meidebi.com/g-6275659.html",
+      "description": "京东PLUS会员可在京东App「领券中心」的「个护清洁」栏目领取京东超市部分商品可用的满6减5元专享券，再到商品详情页领取2元首购礼金。下单1提，补贴价9.9元，叠加优惠券、首购礼金和PLUS会员立减0.99元，实付1.91元。",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 1.91,
+      "price_text": "¥1.91",
+      "score": 7,
+      "tags": [
+        "1元",
+        "9.9",
+        "京东",
+        "厨房",
+        "清洁"
+      ],
+      "published_at": "2026-12-31T06:51:17+08:00",
+      "published_ts": 1798671077,
+      "is_new": true
     },
     {
       "id": "7dbfbcef28890d97",
@@ -130,26 +151,6 @@
       "is_new": false
     },
     {
-      "id": "64fd798a8345c81b",
-      "title": "双面加密加绒！三利 塔芙绒双面毛毯 200×230cm（需买2条） 【京东】 【￥4.95】",
-      "url": "https://www.meidebi.com/g-6272405.html",
-      "description": "目前京东商城三利毛巾浴巾旗舰店 单条售价9.95元，领取19-10元优惠券，下单2件，实付低至9.9元，折4.95元/条新低价。 A面塔芙绒，B面羊羔绒，双面加密加绒！ 领取19减10优惠券",
-      "source": "没得比 · 家居家装",
-      "platform": "京东",
-      "price": 4.95,
-      "price_text": "¥4.95",
-      "score": 6,
-      "tags": [
-        "9.9",
-        "0元",
-        "京东",
-        "毛巾"
-      ],
-      "published_at": "2026-12-17T00:25:25+08:00",
-      "published_ts": 1797438325,
-      "is_new": false
-    },
-    {
       "id": "5269f1452faf6d75",
       "title": "茶花 一次性毛巾 70×30cm 独立包装 6条装 【京东】 【￥7.90】",
       "url": "https://www.meidebi.com/g-6275525.html",
@@ -167,7 +168,7 @@
       ],
       "published_at": "2026-12-30T22:49:11+08:00",
       "published_ts": 1798642151,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9975eb5606540ba8",
@@ -303,6 +304,25 @@
       "published_at": "2026-12-21T00:43:37+08:00",
       "published_ts": 1797785017,
       "is_new": false
+    },
+    {
+      "id": "b7e1be18bf5cde6f",
+      "title": "PLUS会员：清风 厚柔系列M码抽纸 4层80抽×6包（需首购） 【京东】 【￥2.60】",
+      "url": "https://www.meidebi.com/g-6275644.html",
+      "description": "京东PLUS会员进入「领券中心」的「PLUS会员」栏目，领取京东超市部分商品可用的满6减5元券。到商品页加入店铺会员，选择4层80抽×6包体验装，下单1提，按8.6元结算，叠加优惠券和1元首购礼金，实付2.6元。",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 2.6,
+      "price_text": "¥2.6",
+      "score": 4,
+      "tags": [
+        "1元",
+        "京东",
+        "抽纸"
+      ],
+      "published_at": "2026-12-31T05:44:49+08:00",
+      "published_ts": 1798667089,
+      "is_new": true
     },
     {
       "id": "998123b044d2ce72",
@@ -476,25 +496,6 @@
       "is_new": false
     },
     {
-      "id": "c9e83cd9507f80cd",
-      "title": "臻和亦康 灭菌级医用脱脂棉签 10cm 50支×6包 【某猫】 【￥5.90】",
-      "url": "https://www.meidebi.com/m-6274039.html",
-      "description": "天猫旗舰店这款10cm医用脱脂棉签售价11.9元，领取满11减6元优惠券，选择50支×6包装下单1件，300支实付5.9元包邮，折合每包不到1元。 满11元减6元",
-      "source": "没得比 · 日用百货",
-      "platform": "天猫",
-      "price": 5.9,
-      "price_text": "¥5.9",
-      "score": 4,
-      "tags": [
-        "1元",
-        "天猫",
-        "某猫"
-      ],
-      "published_at": "2026-12-24T17:03:19+08:00",
-      "published_ts": 1798102999,
-      "is_new": false
-    },
-    {
       "id": "779ffadaff02f1d4",
       "title": "洁云 纯水湿巾 5包×80抽 【某猫】 【￥5.70】",
       "url": "https://www.meidebi.com/m-6275573.html",
@@ -511,7 +512,7 @@
       ],
       "published_at": "2026-12-31T00:35:52+08:00",
       "published_ts": 1798648552,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "faddb64e572a86e8",
@@ -529,7 +530,7 @@
       ],
       "published_at": "2026-12-30T23:50:31+08:00",
       "published_ts": 1798645831,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "040bfd4d7259f1ea",
@@ -548,25 +549,6 @@
       ],
       "published_at": "2026-12-28T23:27:32+08:00",
       "published_ts": 1798471652,
-      "is_new": false
-    },
-    {
-      "id": "f36a2a4aa80880ee",
-      "title": "乐而雅 零触感量大日用夜用超薄棉柔护翼卫生巾 30cm 8片 3包 - 4.48元（多人团）",
-      "url": "https://www.smzdm.com/p/188554999/",
-      "description": "拼多多",
-      "source": "拼多多 · 日用",
-      "platform": "拼多多",
-      "price": 4.48,
-      "price_text": "¥4.48",
-      "score": 3,
-      "tags": [
-        "拼多多",
-        "多多",
-        "日用"
-      ],
-      "published_at": "2026-12-28T12:11:20+08:00",
-      "published_ts": 1798431080,
       "is_new": false
     },
     {
@@ -712,24 +694,6 @@
       ],
       "published_at": "2026-12-25T06:27:36+08:00",
       "published_ts": 1798151256,
-      "is_new": false
-    },
-    {
-      "id": "baedbb4adb346101",
-      "title": "立白 大师香氛女士内衣洗衣皂 102g×4块 【京东】 【￥6.56】",
-      "url": "https://www.meidebi.com/g-6274011.html",
-      "description": "京东这款立白内衣洗衣皂售价9.9元，先在商品详情页领取满3.01减3元优惠券，选择102g×4块装下单1件，叠加5%国家补贴后实付6.56元，折合每块1.64元。",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 6.56,
-      "price_text": "¥6.56",
-      "score": 3,
-      "tags": [
-        "9.9",
-        "京东"
-      ],
-      "published_at": "2026-12-24T07:03:41+08:00",
-      "published_ts": 1798067021,
       "is_new": false
     },
     {
@@ -943,6 +907,32 @@
       "published_at": "2026-12-21T18:52:42+08:00",
       "published_ts": 1797850362,
       "is_new": false
+    }
+  ],
+  "errors": [
+    {
+      "source": "拼多多 · 9.9 专区",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
+    },
+    {
+      "source": "拼多多 · 包邮",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
+    },
+    {
+      "source": "拼多多 · 日用",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
+    },
+    {
+      "source": "拼多多 · 1元",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
+    },
+    {
+      "source": "拼多多 · 垃圾袋",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
+    },
+    {
+      "source": "拼多多 · 白菜",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
