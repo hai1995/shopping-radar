@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T10:22:20+08:00",
-  "count": 48,
-  "new_count": 2,
+  "generated_at": "2026-12-30T18:11:03+08:00",
+  "count": 50,
+  "new_count": 3,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -130,26 +130,6 @@
       "is_new": false
     },
     {
-      "id": "26b82d563e3b2bd6",
-      "title": "洁成 加厚手提垃圾袋 50×65cm 50只 【京东】 【￥2.71】",
-      "url": "https://www.meidebi.com/g-6273785.html",
-      "description": "京东此款目前活动售价5.97元，领取29-10元优惠券，下单拍5件，折2.71元/件，实付低至13.58元。 领取29减10优惠券",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 2.71,
-      "price_text": "¥2.71",
-      "score": 6,
-      "tags": [
-        "1元",
-        "0元",
-        "京东",
-        "垃圾袋"
-      ],
-      "published_at": "2026-12-23T17:45:02+08:00",
-      "published_ts": 1798019102,
-      "is_new": false
-    },
-    {
       "id": "64fd798a8345c81b",
       "title": "双面加密加绒！三利 塔芙绒双面毛毯 200×230cm（需买2条） 【京东】 【￥4.95】",
       "url": "https://www.meidebi.com/g-6272405.html",
@@ -168,6 +148,26 @@
       "published_at": "2026-12-17T00:25:25+08:00",
       "published_ts": 1797438325,
       "is_new": false
+    },
+    {
+      "id": "5269f1452faf6d75",
+      "title": "茶花 一次性毛巾 70×30cm 独立包装 6条装 【京东】 【￥7.90】",
+      "url": "https://www.meidebi.com/g-6275525.html",
+      "description": "京东茶花居家旗舰店售价9.9元，领取满9减2元优惠券，选择70×30cm毛巾6条装下单1件，实付7.9元包邮，折合每条约1.32元。每条独立包装，出差旅行时可按需携带。 满9减2元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 7.9,
+      "price_text": "¥7.9",
+      "score": 5,
+      "tags": [
+        "9.9",
+        "京东",
+        "毛巾",
+        "一次性"
+      ],
+      "published_at": "2026-12-30T22:49:11+08:00",
+      "published_ts": 1798642151,
+      "is_new": true
     },
     {
       "id": "9975eb5606540ba8",
@@ -321,7 +321,7 @@
       ],
       "published_at": "2026-12-30T17:43:06+08:00",
       "published_ts": 1798623786,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "51d5e588d0c46e79",
@@ -495,6 +495,43 @@
       "is_new": false
     },
     {
+      "id": "779ffadaff02f1d4",
+      "title": "洁云 纯水湿巾 5包×80抽 【某猫】 【￥5.70】",
+      "url": "https://www.meidebi.com/m-6275573.html",
+      "description": "1.领券，加购1件 我的淘宝会员中心-天猫app领5-5 2.天猫app搜：超神卡，领家清9折券 3.购物车付款88vip到手8.7元 付款后返3元猫超红包，相当于5.7元拿下。 满6元减6元",
+      "source": "没得比 · 日用百货",
+      "platform": "淘宝",
+      "price": 5.7,
+      "price_text": "¥5.7",
+      "score": 3,
+      "tags": [
+        "淘宝",
+        "天猫",
+        "某猫"
+      ],
+      "published_at": "2026-12-31T00:35:52+08:00",
+      "published_ts": 1798648552,
+      "is_new": true
+    },
+    {
+      "id": "faddb64e572a86e8",
+      "title": "布迪思 平安喜乐 入户门地垫 40×60cm 星灰 两件装 【京东】 【￥6.90】",
+      "url": "https://www.meidebi.com/g-6275558.html",
+      "description": "京东此款目前活动售价19.9元，下单领取满19减13元优惠券，下单1件，实付低至6.9元。 满19减13元",
+      "source": "没得比 · 家居家装",
+      "platform": "京东",
+      "price": 6.9,
+      "price_text": "¥6.9",
+      "score": 3,
+      "tags": [
+        "9.9",
+        "京东"
+      ],
+      "published_at": "2026-12-30T23:50:31+08:00",
+      "published_ts": 1798645831,
+      "is_new": true
+    },
+    {
       "id": "040bfd4d7259f1ea",
       "title": "食品级PP材质！deli 得力 一次性杯子塑料杯 230ml*100只 【京东】 【￥5.90】",
       "url": "https://www.meidebi.com/g-6275030.html",
@@ -511,6 +548,25 @@
       ],
       "published_at": "2026-12-28T23:27:32+08:00",
       "published_ts": 1798471652,
+      "is_new": false
+    },
+    {
+      "id": "f36a2a4aa80880ee",
+      "title": "乐而雅 零触感量大日用夜用超薄棉柔护翼卫生巾 30cm 8片 3包 - 4.48元（多人团）",
+      "url": "https://www.smzdm.com/p/188554999/",
+      "description": "拼多多",
+      "source": "拼多多 · 日用",
+      "platform": "拼多多",
+      "price": 4.48,
+      "price_text": "¥4.48",
+      "score": 3,
+      "tags": [
+        "拼多多",
+        "多多",
+        "日用"
+      ],
+      "published_at": "2026-12-28T12:11:20+08:00",
+      "published_ts": 1798431080,
       "is_new": false
     },
     {
@@ -835,7 +891,7 @@
       ],
       "published_at": "2026-12-30T17:46:26+08:00",
       "published_ts": 1798623986,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ac3676ea009a4ce4",
@@ -872,23 +928,6 @@
       "is_new": false
     },
     {
-      "id": "86e3ce5339cbd207",
-      "title": "京喜 包胶钢丝晾衣绳 5米×1条（送两头挂钩） 【京东】 【￥2.16】",
-      "url": "https://www.meidebi.com/g-6273876.html",
-      "description": "京东这款包胶钢丝晾衣绳活动价5.06元，先领满3.9减2.9元优惠券，选择5米单条装，下单1件实付2.16元，随绳附送两头挂钩。 满3.9减2.9元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 2.16,
-      "price_text": "¥2.16",
-      "score": 1,
-      "tags": [
-        "京东"
-      ],
-      "published_at": "2026-12-23T22:37:58+08:00",
-      "published_ts": 1798036678,
-      "is_new": false
-    },
-    {
       "id": "3cf0e17c5058f8ce",
       "title": "京东试用：西门子 皓彩雅白 10A正五孔插座面板 【京东】 【￥2.87】",
       "url": "https://www.meidebi.com/g-6273290.html",
@@ -904,32 +943,6 @@
       "published_at": "2026-12-21T18:52:42+08:00",
       "published_ts": 1797850362,
       "is_new": false
-    }
-  ],
-  "errors": [
-    {
-      "source": "拼多多 · 9.9 专区",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
-    },
-    {
-      "source": "拼多多 · 包邮",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
-    },
-    {
-      "source": "拼多多 · 日用",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
-    },
-    {
-      "source": "拼多多 · 1元",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
-    },
-    {
-      "source": "拼多多 · 垃圾袋",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
-    },
-    {
-      "source": "拼多多 · 白菜",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
