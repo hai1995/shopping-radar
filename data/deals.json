@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T05:41:11+08:00",
-  "count": 49,
-  "new_count": 0,
+  "generated_at": "2026-12-30T10:22:20+08:00",
+  "count": 48,
+  "new_count": 2,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -286,26 +286,6 @@
       "is_new": false
     },
     {
-      "id": "03a6050fcece0fba",
-      "title": "斑布 6D立体压花竹浆抽纸 S码 3层60抽×8包 【某猫】 【￥5.90】",
-      "url": "https://www.meidebi.com/m-6273705.html",
-      "description": "天猫斑布旗舰店这款抽纸售价29.9元，先领取2元淘礼金，选择S码3层60抽×8包装下单1件，叠加22元限时补贴，实付5.9元包邮。",
-      "source": "没得比 · 日用百货",
-      "platform": "天猫",
-      "price": 5.9,
-      "price_text": "¥5.9",
-      "score": 5,
-      "tags": [
-        "9.9",
-        "天猫",
-        "某猫",
-        "抽纸"
-      ],
-      "published_at": "2026-12-23T04:37:01+08:00",
-      "published_ts": 1797971821,
-      "is_new": false
-    },
-    {
       "id": "2d85980c67ce0e8b",
       "title": "米良品 16合1折叠螺丝刀套装 【京东】 【￥9.90】",
       "url": "https://www.meidebi.com/g-6273154.html",
@@ -323,6 +303,25 @@
       "published_at": "2026-12-21T00:43:37+08:00",
       "published_ts": 1797785017,
       "is_new": false
+    },
+    {
+      "id": "998123b044d2ce72",
+      "title": "简木 青悦 A类纯棉毛巾 120g 34×75cm 蓝色（需买2条） 【京东】 【￥9.90】",
+      "url": "https://www.meidebi.com/g-6275430.html",
+      "description": "京东这款蓝色毛巾售价13.9元一条，先领满25减8元优惠券，再下单2条，实付19.8元，折合每条9.9元。 满25减8元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 4,
+      "tags": [
+        "9.9",
+        "京东",
+        "毛巾"
+      ],
+      "published_at": "2026-12-30T17:43:06+08:00",
+      "published_ts": 1798623786,
+      "is_new": true
     },
     {
       "id": "51d5e588d0c46e79",
@@ -496,25 +495,6 @@
       "is_new": false
     },
     {
-      "id": "c8334cb1470a3406",
-      "title": "爱尔卫 加厚抽绳垃圾袋 5卷75只 45×50cm 【京东】 【￥8.80】",
-      "url": "https://www.meidebi.com/g-6273777.html",
-      "description": "京东此款11.8元，领取20-6元优惠券，拍2件到手17.6元，折8.80元一件，好价可入。 满20减6元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 8.8,
-      "price_text": "¥8.8",
-      "score": 4,
-      "tags": [
-        "0元",
-        "京东",
-        "垃圾袋"
-      ],
-      "published_at": "2026-12-23T17:33:04+08:00",
-      "published_ts": 1798018384,
-      "is_new": false
-    },
-    {
       "id": "040bfd4d7259f1ea",
       "title": "食品级PP材质！deli 得力 一次性杯子塑料杯 230ml*100只 【京东】 【￥5.90】",
       "url": "https://www.meidebi.com/g-6275030.html",
@@ -531,25 +511,6 @@
       ],
       "published_at": "2026-12-28T23:27:32+08:00",
       "published_ts": 1798471652,
-      "is_new": false
-    },
-    {
-      "id": "f36a2a4aa80880ee",
-      "title": "乐而雅 零触感量大日用夜用超薄棉柔护翼卫生巾 30cm 8片 3包 - 4.48元（多人团）",
-      "url": "https://www.smzdm.com/p/188554999/",
-      "description": "拼多多",
-      "source": "拼多多 · 日用",
-      "platform": "拼多多",
-      "price": 4.48,
-      "price_text": "¥4.48",
-      "score": 3,
-      "tags": [
-        "拼多多",
-        "多多",
-        "日用"
-      ],
-      "published_at": "2026-12-28T12:11:20+08:00",
-      "published_ts": 1798431080,
       "is_new": false
     },
     {
@@ -860,6 +821,23 @@
       "is_new": false
     },
     {
+      "id": "27509b29cc8694a9",
+      "title": "维德 洗鼻盐 30包 【京东】 【￥6.45】",
+      "url": "https://www.meidebi.com/g-6275434.html",
+      "description": "京东此款活动售价16.9元，领满23-8元优惠券，下单2件，实付12.9元/件，历史低价包邮到家。 满23减8元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 6.45,
+      "price_text": "¥6.45",
+      "score": 1,
+      "tags": [
+        "京东"
+      ],
+      "published_at": "2026-12-30T17:46:26+08:00",
+      "published_ts": 1798623986,
+      "is_new": true
+    },
+    {
       "id": "ac3676ea009a4ce4",
       "title": "三利 童趣儿童纯棉方巾 1条（需买4条） 【京东】 【￥6.15】",
       "url": "https://www.meidebi.com/g-6274783.html",
@@ -926,6 +904,32 @@
       "published_at": "2026-12-21T18:52:42+08:00",
       "published_ts": 1797850362,
       "is_new": false
+    }
+  ],
+  "errors": [
+    {
+      "source": "拼多多 · 9.9 专区",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
+    },
+    {
+      "source": "拼多多 · 包邮",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
+    },
+    {
+      "source": "拼多多 · 日用",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
+    },
+    {
+      "source": "拼多多 · 1元",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
+    },
+    {
+      "source": "拼多多 · 垃圾袋",
+      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
+    },
+    {
+      "source": "拼多多 · 白菜",
+      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
