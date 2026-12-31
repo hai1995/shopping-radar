@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T15:36:37+08:00",
-  "count": 48,
-  "new_count": 3,
+  "generated_at": "2026-12-31T23:54:50+08:00",
+  "count": 50,
+  "new_count": 4,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -24,6 +24,28 @@
       "published_at": "2026-12-25T19:14:56+08:00",
       "published_ts": 1798197296,
       "is_new": false
+    },
+    {
+      "id": "5d12aac5dd6fbd20",
+      "title": "校服清洁神器！ONEFULL 美鱼妈妈 去污渍神器校服净 320g 【某猫】 【￥9.90】",
+      "url": "https://www.meidebi.com/m-6275796.html",
+      "description": "目前天猫商城美鱼妈妈旗舰店单瓶售价￥29.9，叠加可使用￥20优惠券，实付￥9.9包邮。校服清洁神器，快释氧+深彻洁，高效灭菌，专攻黄渍发黄！简单几步，轻松焕彩校服。 ONEFULL（美鱼妈妈）是德国ONEFULL INTERNATIONAL GMBH旗下清洁用品品牌，隶属于上海星悟品牌管理有限公司，2017年创立，总部位于德国，亚洲营销中心设于上海。品牌主营家庭清洁产品，涵盖厨卫、衣物、电器、家居、除虫杀菌及皮革护理等品类，以中性环保",
+      "source": "没得比 · 日用百货",
+      "platform": "天猫",
+      "price": 9.9,
+      "price_text": "¥9.9",
+      "score": 8,
+      "tags": [
+        "9.9",
+        "0元",
+        "天猫",
+        "某猫",
+        "家居",
+        "清洁"
+      ],
+      "published_at": "2026-12-31T23:49:11+08:00",
+      "published_ts": 1798732151,
+      "is_new": true
     },
     {
       "id": "36d6fbd5f1a3f5c4",
@@ -149,6 +171,25 @@
       "published_at": "2026-12-29T22:18:46+08:00",
       "published_ts": 1798553926,
       "is_new": false
+    },
+    {
+      "id": "f2153dec17462a1f",
+      "title": "1月1日预告：乐扣乐扣 LNG525Y 双格耐热玻璃饭盒 630mL（含津贴） 【京东】 【￥8.16】",
+      "url": "https://www.meidebi.com/g-6275856.html",
+      "description": "京东售价51.9元，先领厨具满1元打5折券，1月1日零点后确认赠品栏显示10元津贴，再下单1件。用券叠加15%补贴后预计支付18.16元，计入10元津贴后折合8.16元。厨具券1月1日至3日可用，津贴支持提现，每月限4次、每年限10次。 满1元打5折",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 8.16,
+      "price_text": "¥8.16",
+      "score": 5,
+      "tags": [
+        "1元",
+        "0元",
+        "京东"
+      ],
+      "published_at": "2027-01-01T05:13:10+08:00",
+      "published_ts": 1798751590,
+      "is_new": true
     },
     {
       "id": "5269f1452faf6d75",
@@ -457,6 +498,24 @@
       "is_new": false
     },
     {
+      "id": "29346a94992a4010",
+      "title": "茶花 双头竹牙签 袋装1200支 【京东】 【￥5.90】",
+      "url": "https://www.meidebi.com/g-6275827.html",
+      "description": "京东茶花居家旗舰店售价9.9元，领取满9减4元优惠券，选择1200支袋装下单1件，实付5.9元包邮。牙签采用毛竹制成，两端均为细尖设计。 满9减4元",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 5.9,
+      "price_text": "¥5.9",
+      "score": 3,
+      "tags": [
+        "9.9",
+        "京东"
+      ],
+      "published_at": "2027-01-01T02:08:38+08:00",
+      "published_ts": 1798740518,
+      "is_new": true
+    },
+    {
       "id": "ee5bf9e62437bc9b",
       "title": "记奢 全季禅茶室内香薰 300mL/瓶（不配藤条，需买2瓶） 【京东】 【￥5.90】",
       "url": "https://www.meidebi.com/g-6275779.html",
@@ -472,7 +531,7 @@
       ],
       "published_at": "2026-12-31T23:17:03+08:00",
       "published_ts": 1798730223,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7d57af4dd451a4a3",
@@ -490,7 +549,7 @@
       ],
       "published_at": "2026-12-31T20:13:05+08:00",
       "published_ts": 1798719185,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "141eb15e517ec54d",
@@ -508,7 +567,7 @@
       ],
       "published_at": "2026-12-31T20:11:14+08:00",
       "published_ts": 1798719074,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "779ffadaff02f1d4",
@@ -677,24 +736,6 @@
       "is_new": false
     },
     {
-      "id": "68956c5aa0aaf676",
-      "title": "扩香力提升60%！网易严选 景德镇中国陶瓷博物馆IP联名款 5D爆香瓶 浴室除味香氛 400mL 【京东】 【￥8.31】",
-      "url": "https://www.meidebi.com/g-6274318.html",
-      "description": "目前单瓶京东旗舰店售价￥15.9，领取￥59-24优惠券，详情页天降限时无门槛9折，任选4件，实付￥33.24包邮，折8.31元/瓶新低价，同链接海绵宝宝IP联名款券后同价可选。 网易严选&景德镇中国陶瓷博物馆联名发布瓷香系列，四大经典名瓷与四款东方香气的碰撞，5D扩香棉片创新，面积扩大3倍，扩香力提升60%。 满59减24元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 8.31,
-      "price_text": "¥8.31",
-      "score": 3,
-      "tags": [
-        "1元",
-        "京东"
-      ],
-      "published_at": "2026-12-25T17:31:52+08:00",
-      "published_ts": 1798191112,
-      "is_new": false
-    },
-    {
       "id": "059859d92aebb073",
       "title": "云选花礼 戴安娜玫瑰10枝 赠康乃馨10枝及黄莺10枝（需凑单） 【京东】 【￥8.98】",
       "url": "https://www.meidebi.com/g-6274283.html",
@@ -803,24 +844,6 @@
       "is_new": false
     },
     {
-      "id": "8b07a9f1e4761670",
-      "title": "洁成 长柄椰壳丝锅刷 2只装 【京东】 【￥6.60】",
-      "url": "https://www.meidebi.com/g-6274220.html",
-      "description": "京东活动价9.6元，先领满9减3元清洁用具券，领券后3天内下单1件，2只实付6.6元，折合3.3元/只。 满9元减3元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 6.6,
-      "price_text": "¥6.6",
-      "score": 2,
-      "tags": [
-        "京东",
-        "清洁"
-      ],
-      "published_at": "2026-12-25T01:43:37+08:00",
-      "published_ts": 1798134217,
-      "is_new": false
-    },
-    {
       "id": "46659a9fa7335fe4",
       "title": "商超同款！象太郎 郎铁晾衣架 10个 【某猫】 【￥6.40】",
       "url": "https://www.meidebi.com/m-6273812.html",
@@ -837,6 +860,23 @@
       "published_at": "2026-12-23T18:28:33+08:00",
       "published_ts": 1798021713,
       "is_new": false
+    },
+    {
+      "id": "5572f12d5347b95f",
+      "title": "双枪 进口铁木筷子 5双 【京东】 【￥6.95】",
+      "url": "https://www.meidebi.com/g-6275799.html",
+      "description": "领取5折券，加购1件到手价6.95元，可以收藏！ 领取5折优惠券",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 6.95,
+      "price_text": "¥6.95",
+      "score": 1,
+      "tags": [
+        "京东"
+      ],
+      "published_at": "2026-12-31T23:53:54+08:00",
+      "published_ts": 1798732434,
+      "is_new": true
     },
     {
       "id": "27509b29cc8694a9",
