@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T02:12:59+08:00",
-  "count": 48,
-  "new_count": 2,
+  "generated_at": "2026-12-31T08:15:51+08:00",
+  "count": 49,
+  "new_count": 0,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -66,7 +66,7 @@
       ],
       "published_at": "2026-12-31T06:51:17+08:00",
       "published_ts": 1798671077,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7dbfbcef28890d97",
@@ -322,7 +322,7 @@
       ],
       "published_at": "2026-12-31T05:44:49+08:00",
       "published_ts": 1798667089,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "998123b044d2ce72",
@@ -549,6 +549,25 @@
       ],
       "published_at": "2026-12-28T23:27:32+08:00",
       "published_ts": 1798471652,
+      "is_new": false
+    },
+    {
+      "id": "f36a2a4aa80880ee",
+      "title": "乐而雅 零触感量大日用夜用超薄棉柔护翼卫生巾 30cm 8片 3包 - 4.48元（多人团）",
+      "url": "https://www.smzdm.com/p/188554999/",
+      "description": "拼多多",
+      "source": "拼多多 · 日用",
+      "platform": "拼多多",
+      "price": 4.48,
+      "price_text": "¥4.48",
+      "score": 3,
+      "tags": [
+        "拼多多",
+        "多多",
+        "日用"
+      ],
+      "published_at": "2026-12-28T12:11:20+08:00",
+      "published_ts": 1798431080,
       "is_new": false
     },
     {
@@ -907,32 +926,6 @@
       "published_at": "2026-12-21T18:52:42+08:00",
       "published_ts": 1797850362,
       "is_new": false
-    }
-  ],
-  "errors": [
-    {
-      "source": "拼多多 · 9.9 专区",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%209.9"
-    },
-    {
-      "source": "拼多多 · 包邮",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E5%8C%85%E9%82%AE"
-    },
-    {
-      "source": "拼多多 · 日用",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%20%E6%97%A5%E7%94%A8"
-    },
-    {
-      "source": "拼多多 · 1元",
-      "error": "403 Client Error: Forbidden for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%201%E5%85%83"
-    },
-    {
-      "source": "拼多多 · 垃圾袋",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%9E%83%E5%9C%BE%E8%A2%8B"
-    },
-    {
-      "source": "拼多多 · 白菜",
-      "error": "429 Client Error: Too Many Requests for url: https://rsshub.woodland.cafe/smzdm/keyword/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%99%BD%E8%8F%9C"
     }
   ]
 }
