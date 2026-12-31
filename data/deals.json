@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T23:54:50+08:00",
+  "generated_at": "2027-01-01T05:45:52+08:00",
   "count": 50,
-  "new_count": 4,
+  "new_count": 0,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -45,7 +45,7 @@
       ],
       "published_at": "2026-12-31T23:49:11+08:00",
       "published_ts": 1798732151,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "36d6fbd5f1a3f5c4",
@@ -189,7 +189,7 @@
       ],
       "published_at": "2027-01-01T05:13:10+08:00",
       "published_ts": 1798751590,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5269f1452faf6d75",
@@ -513,7 +513,7 @@
       ],
       "published_at": "2027-01-01T02:08:38+08:00",
       "published_ts": 1798740518,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ee5bf9e62437bc9b",
@@ -876,7 +876,7 @@
       ],
       "published_at": "2026-12-31T23:53:54+08:00",
       "published_ts": 1798732434,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "27509b29cc8694a9",
