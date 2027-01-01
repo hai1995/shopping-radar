@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T10:20:57+08:00",
-  "count": 50,
-  "new_count": 0,
+  "generated_at": "2027-01-01T18:32:32+08:00",
+  "count": 47,
+  "new_count": 1,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -109,27 +109,6 @@
       ],
       "published_at": "2026-12-26T19:21:56+08:00",
       "published_ts": 1798284116,
-      "is_new": false
-    },
-    {
-      "id": "6bfbdb1685b9ceac",
-      "title": "满婷 男女除螨皂 100g×2 【某猫】 【￥4.12】",
-      "url": "https://www.meidebi.com/m-6274431.html",
-      "description": "天猫超市此款目前活动售价9.9元，领取6-3红包，淘宝秒杀频道下单一件，参与88VIP 95折，立减2元优惠活动，实付低至4.12元。包邮",
-      "source": "没得比 · 日用百货",
-      "platform": "淘宝",
-      "price": 4.12,
-      "price_text": "¥4.12",
-      "score": 7,
-      "tags": [
-        "9.9",
-        "秒杀",
-        "淘宝",
-        "天猫",
-        "某猫"
-      ],
-      "published_at": "2026-12-26T00:10:44+08:00",
-      "published_ts": 1798215044,
       "is_new": false
     },
     {
@@ -288,26 +267,6 @@
       "is_new": false
     },
     {
-      "id": "4428cb2e656ed08d",
-      "title": "洁成 加厚背心式垃圾袋 50×65cm 50只/包（需买5包） 【京东】 【￥2.72】",
-      "url": "https://www.meidebi.com/g-6274353.html",
-      "description": "京东活动价5.9元/包，先领取满29减10元清洁用具券，领券后3天内下单5包，叠加满1件打8折优惠，实付13.6元，折合2.72元/包。5包共250只，双面厚度2丝。 满29元减10元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 2.72,
-      "price_text": "¥2.72",
-      "score": 5,
-      "tags": [
-        "0元",
-        "京东",
-        "垃圾袋",
-        "清洁"
-      ],
-      "published_at": "2026-12-25T19:20:38+08:00",
-      "published_ts": 1798197638,
-      "is_new": false
-    },
-    {
       "id": "2d85980c67ce0e8b",
       "title": "米良品 16合1折叠螺丝刀套装 【京东】 【￥9.90】",
       "url": "https://www.meidebi.com/g-6273154.html",
@@ -325,6 +284,25 @@
       "published_at": "2026-12-21T00:43:37+08:00",
       "published_ts": 1797785017,
       "is_new": false
+    },
+    {
+      "id": "45ddda0c300fb1f2",
+      "title": "首购礼金：妙洁 厨房海绵百洁布 5片装 【京东】 【￥6.71】",
+      "url": "https://www.meidebi.com/g-6275930.html",
+      "description": "京东售价7.71元，享有1元首购礼金的用户选择5片装下单1件，实付6.71元，折合约1.34元/片。",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 6.71,
+      "price_text": "¥6.71",
+      "score": 4,
+      "tags": [
+        "1元",
+        "京东",
+        "厨房"
+      ],
+      "published_at": "2027-01-01T18:48:38+08:00",
+      "published_ts": 1798800518,
+      "is_new": true
     },
     {
       "id": "b7e1be18bf5cde6f",
@@ -457,44 +435,6 @@
       ],
       "published_at": "2026-12-28T06:06:38+08:00",
       "published_ts": 1798409198,
-      "is_new": false
-    },
-    {
-      "id": "2bcf56c1492235a4",
-      "title": "袋鼠 加厚110克A类新疆全棉毛巾 34x74cm 【京东】 【￥8.80】",
-      "url": "https://www.meidebi.com/g-6274429.html",
-      "description": "京东此款11.8元，领取22-6元优惠券，拍2件到手17.6元，折8.80元一件，好价可入~ 满22减6元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 8.8,
-      "price_text": "¥8.8",
-      "score": 4,
-      "tags": [
-        "0元",
-        "京东",
-        "毛巾"
-      ],
-      "published_at": "2026-12-26T00:05:39+08:00",
-      "published_ts": 1798214739,
-      "is_new": false
-    },
-    {
-      "id": "aec4fa0612eb59ed",
-      "title": "珺北 加厚1.5丝抽绳垃圾袋 5卷75只 47×47cm 【京东】 【￥5.90】",
-      "url": "https://www.meidebi.com/g-6274331.html",
-      "description": "京东此款11.9元，领取22-12元优惠券，拍2件到手11.8元，折5.90元一件，好价可入~ 满22减12元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 5.9,
-      "price_text": "¥5.9",
-      "score": 4,
-      "tags": [
-        "0元",
-        "京东",
-        "垃圾袋"
-      ],
-      "published_at": "2026-12-25T18:02:01+08:00",
-      "published_ts": 1798192921,
       "is_new": false
     },
     {
