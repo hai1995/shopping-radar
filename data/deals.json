@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T08:25:02+08:00",
-  "count": 48,
-  "new_count": 0,
+  "generated_at": "2027-01-02T15:25:26+08:00",
+  "count": 47,
+  "new_count": 2,
   "max_price_yuan": 9.9,
   "deals": [
     {
@@ -267,25 +267,6 @@
       "is_new": false
     },
     {
-      "id": "ce339d5f61fa77e1",
-      "title": "优可舒 悬挂式洗脸巾 110抽 90g 【京东】 【￥4.35】",
-      "url": "https://www.meidebi.com/g-6274617.html",
-      "description": "微信打开京东小程序，在「特价」页面领取满4.9减4元优惠券，再进入秒杀频道，选择110抽款下单1件。秒杀价9.28元，叠加满1元打9折的政府消费券再减0.93元，实付4.35元。",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 4.35,
-      "price_text": "¥4.35",
-      "score": 5,
-      "tags": [
-        "1元",
-        "秒杀",
-        "京东"
-      ],
-      "published_at": "2026-12-27T01:23:01+08:00",
-      "published_ts": 1798305781,
-      "is_new": false
-    },
-    {
       "id": "2d85980c67ce0e8b",
       "title": "米良品 16合1折叠螺丝刀套装 【京东】 【￥9.90】",
       "url": "https://www.meidebi.com/g-6273154.html",
@@ -303,6 +284,25 @@
       "published_at": "2026-12-21T00:43:37+08:00",
       "published_ts": 1797785017,
       "is_new": false
+    },
+    {
+      "id": "a59e1e7290ed6fec",
+      "title": "珑颜璃 2027羊年双面彩印红包 30个装 【某猫】 【￥6.90】",
+      "url": "https://www.meidebi.com/m-6276107.html",
+      "description": "天猫珑颜璃旗舰店售价19.9元，领取满17元减13元优惠券，选择30个装下单1件，实付6.9元包邮，折合0.23元/个。 满17元减13元",
+      "source": "没得比 · 日用百货",
+      "platform": "天猫",
+      "price": 6.9,
+      "price_text": "¥6.9",
+      "score": 4,
+      "tags": [
+        "9.9",
+        "天猫",
+        "某猫"
+      ],
+      "published_at": "2027-01-02T19:01:48+08:00",
+      "published_ts": 1798887708,
+      "is_new": true
     },
     {
       "id": "45ddda0c300fb1f2",
@@ -455,6 +455,24 @@
       "published_at": "2026-12-28T06:06:38+08:00",
       "published_ts": 1798409198,
       "is_new": false
+    },
+    {
+      "id": "eb11977e736e9c93",
+      "title": "蔓迪 精灵瓶 5%米诺地尔酊 10mL（返超市卡） 【京东】 【￥7.90】",
+      "url": "https://www.meidebi.com/g-6276098.html",
+      "description": "从京东「超级补贴」入口选择10mL精灵瓶，加入购物车后下单1件实付9.9元，返2元超市卡后折合7.9元。部分账号另有3元立减，以结算页显示为准。",
+      "source": "没得比 · 日用百货",
+      "platform": "京东",
+      "price": 7.9,
+      "price_text": "¥7.9",
+      "score": 3,
+      "tags": [
+        "9.9",
+        "京东"
+      ],
+      "published_at": "2027-01-02T18:45:02+08:00",
+      "published_ts": 1798886702,
+      "is_new": true
     },
     {
       "id": "29346a94992a4010",
@@ -656,42 +674,6 @@
       ],
       "published_at": "2026-12-27T19:46:48+08:00",
       "published_ts": 1798372008,
-      "is_new": false
-    },
-    {
-      "id": "99805aef89310137",
-      "title": "12月27日预告：哈尔斯 Tritan运动水杯 玫红色 700ml 【京东】 【￥8.95】",
-      "url": "https://www.meidebi.com/g-6274604.html",
-      "description": "12月27日20点京东活动开始，领取满1元打5折优惠券，选择玫红色700ml款下单1件，预计到手价低至8.95元。 满1元打5折",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 8.95,
-      "price_text": "¥8.95",
-      "score": 3,
-      "tags": [
-        "1元",
-        "京东"
-      ],
-      "published_at": "2026-12-27T00:14:16+08:00",
-      "published_ts": 1798301656,
-      "is_new": false
-    },
-    {
-      "id": "4a76bae7034c811e",
-      "title": "米良品 按压式弹跳地漏防臭器 2只装 【京东】 【￥9.90】",
-      "url": "https://www.meidebi.com/g-6274595.html",
-      "description": "京东活动价14.9元，领取满10减5元优惠券，选择2只装下单1件，实付9.9元，折合4.95元/只。下单前可先核对家中洗手盆排水口的尺寸。 满10减5元",
-      "source": "没得比 · 日用百货",
-      "platform": "京东",
-      "price": 9.9,
-      "price_text": "¥9.9",
-      "score": 3,
-      "tags": [
-        "9.9",
-        "京东"
-      ],
-      "published_at": "2026-12-26T23:21:28+08:00",
-      "published_ts": 1798298488,
       "is_new": false
     },
     {
